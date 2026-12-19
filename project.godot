@@ -18,6 +18,10 @@ boot_splash/fullsize=false
 boot_splash/use_filter=false
 boot_splash/image="res://gm/splash.png"
 
+[audio]
+
+general/default_playback_type.web=0
+
 [autoload]
 
 GM="*res://gm/gm.gd"
