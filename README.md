@@ -1,5 +1,3 @@
-# S64 Games Archive
-
 Playable versions of the games Shawn Noel made as Shawn64 / S64 Games in the early and mid 2000s with Game Maker.
 
 He drew the art, wrote the code and designed the levels. The games and everything extracted from them are his
@@ -51,9 +49,17 @@ python gmport.py export                            # build the web version
 ## Building
 
 You need Python 3.10+ (and `numpy` only if a game uses MIDI music), [ffmpeg](https://ffmpeg.org) for audio
-conversion, and Godot 4.3+ or Redot with its web export templates. Set `FFMPEG`, `REDOT` and (if needed)
-`PY_NUMPY` to point at them. The original executables are not part of this repository; the converted games are
-already in `games/`, so you only need the executables to rebuild them.
+conversion, and Godot 4.3+ or Redot with its web export templates. The original executables are not part of this
+repository; the converted games are already in `games/`, so you only need the executables to rebuild them.
+
+| Variable | Purpose | Default |
+| --- | --- | --- |
+| `REDOT` | Godot or Redot executable, for `run` and `export` | `redot` or `godot` on the PATH |
+| `FFMPEG` | ffmpeg executable, for sound conversion | `ffmpeg` on the PATH |
+| `PY_NUMPY` | Python with numpy installed, for MIDI rendering | the Python running `gmport.py` |
+| `DLS_PATH` | DLS sound bank used to render MIDI music | Windows' `gm.dls` |
+| `S64_BUILD` | folder for extracted games and other build files | `../s64-games-build` |
+| `S64_SCRATCH` | project copy used by `run` and `export` | `<S64_BUILD>/scratch` |
 
 ## Music
 
