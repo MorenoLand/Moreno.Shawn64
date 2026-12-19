@@ -96,6 +96,7 @@ def build(slug, extracted=None):
         except Exception as ex:
             print('warning: code in %s does not parse (%s); replaced with an empty block' % (label, str(ex)[:60]))
             ast = gml_parse.parse('')
+        walk(ast, lambda x: x[0] == 'globalvar' and game.globalvars.update(x[1]))
         infer.collect(ast, ref if kind == 'script' else None)
         sources.append((label, kind, ref, ast))
         return ast

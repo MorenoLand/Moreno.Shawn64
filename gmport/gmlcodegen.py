@@ -43,6 +43,7 @@ class Game:
         self.script_ret = {}
         self.unknown_calls = {}
         self.global_names = set()
+        self.globalvars = set()
         self.global_arrays = set()
         self.inst_arrays = set()
         self.pausing_scripts = set()
@@ -200,6 +201,7 @@ class Ctx:
         self.depth = 0
         self.method = method
         self.uses_self_decl = declared is not None
+        self.loops = []
 
 
 class Gen:
@@ -316,6 +318,8 @@ class Gen:
             return num(CONSTANTS[n]), R
         if n in self.g.res:
             return num(self.g.resource_const(n)), R
+        if n in self.g.globalvars:
+            return self.global_ref(n), self.inf.vartype.get('global.' + n, U)
         ref, kind = self.var_ref(n)
         ty = self.inf.vartype.get(n, U)
         if kind == 'field':
@@ -357,6 +361,11 @@ class Gen:
                      'view_xport', 'view_yport', 'view_wport', 'view_hport', 'view_hspeed', 'view_vspeed',
                      'view_object'):
                 return 'GM.%s' % n, 'native'
+            if n == 'argument' and self.ctx.kind == 'script' and n not in self.ctx.locals:
+                return '[%s]' % ', '.join('argument%d' % i for i in range(16)), 'native'
+            if n in self.g.globalvars and n not in self.ctx.locals:
+                self.g.global_arrays.add(n)
+                return self.global_ref(n), 'dict'
             ref, kind = self.var_ref(n)
             if kind == 'local':
                 return ref, 'dict'
@@ -489,6 +498,8 @@ class Gen:
                 return ('lval', self.inst_member(s[0]), s[1])
             if n in GLOBAL_VARS:
                 return ('lval', GLOBAL_VARS[n][0], GLOBAL_VARS[n][1])
+            if n in self.g.globalvars:
+                return ('lval', self.global_ref(n), self.inf.vartype.get('global.' + n, U))
             ref, kind = self.var_ref(n)
             if kind == 'field':
                 return ('lval', ref, self.inf.vartype.get(n, U))
@@ -586,37 +597,37 @@ class Gen:
             return
         if k == 'while':
             out.append('%swhile %s:' % (pad, self.cond(n[1])))
-            self.stmt(n[2], ind + 1, out)
+            self.loop_body(('loop',), n[2], ind, out)
             return
         if k == 'dountil':
             out.append(pad + 'while true:')
-            self.stmt(n[1], ind + 1, out)
+            self.loop_body(('do', n[2]), n[1], ind, out)
             out.append('%s\tif %s:' % (pad, self.cond(n[2])))
             out.append(pad + '\t\tbreak')
             return
         if k == 'repeat':
             v = '_r%d' % self.nid()
             out.append('%sfor %s in range(int(%s)):' % (pad, v, self.vexpr(n[1])[0]))
-            self.stmt(n[2], ind + 1, out)
+            self.loop_body(('loop',), n[2], ind, out)
             return
         if k == 'for':
             if n[1] is not None:
                 self.stmt(n[1], ind, out)
             out.append('%swhile %s:' % (pad, self.cond(n[2])))
-            body = []
-            self.stmt(n[4], ind + 1, body)
-            step = []
+            self.loop_body(('for', n[3]), n[4], ind, out)
             if n[3] is not None:
-                self.stmt(n[3], ind + 1, step)
-            if self.has_continue(n[4]):
-                body = self.rewrite_for_continue(n, ind, step)
-                out.extend(body)
-            else:
-                out.extend(body)
-                out.extend(step)
+                self.stmt(n[3], ind + 1, out)
             return
         if k == 'with':
             self.with_stmt(n, ind, out)
+            return
+        if k == 'code':
+            v = '_x%d' % self.nid()
+            at = len(out)
+            out.append('%sfor _c%d in range(1):' % (pad, self.nid()))
+            self.loop_body(('code', v), n[1], ind, out)
+            if any(l.strip() == v + ' = true' for l in out[at:]):
+                out.insert(at, '%svar %s = false' % (pad, v))
             return
         if k == 'var':
             for name in n[1]:
@@ -628,54 +639,87 @@ class Gen:
         if k == 'return':
             out.append('%sreturn %s' % (pad, self.vexpr(n[1])[0]))
             return
-        if k == 'exit':
-            out.append(pad + ('return' if self.ctx.kind != 'script' else 'return 0.0'))
-            return
-        if k == 'break':
-            out.append(pad + 'break')
-            return
-        if k == 'continue':
-            out.append(pad + 'continue')
+        if k in ('exit', 'break', 'continue'):
+            self.jump(k, ind, out)
             return
         if k == 'switch':
             self.switch_stmt(n, ind, out)
             return
         raise ValueError('stmt %r' % (k,))
 
-    def has_continue(self, node):
-        found = []
+    def loop_body(self, entry, body, ind, out):
+        e = [entry[0], entry[1] if len(entry) > 1 else None, []]
+        self.ctx.loops.append(e)
+        self.stmt(body, ind + 1, out)
+        self.ctx.loops.pop()
+        self.after_loop(e, ind, out)
 
-        def v(x):
-            if x[0] == 'continue':
-                found.append(1)
-        walk(node, v)
-        return bool(found)
-
-    def rewrite_for_continue(self, n, ind, step):
+    def after_loop(self, e, ind, out):
         pad = '\t' * ind
-        v = '_c%d' % self.nid()
-        lines = ['%sfor %s in range(1):' % (pad + '\t', v)]
-        body = []
-        self.stmt(n[4], ind + 2, body)
-        lines.extend(body)
-        lines[0:0] = []
-        res = lines
-        res = [l.replace('\tcontinue', '\tbreak') if l.strip() == 'continue' else l for l in res]
-        res.extend(step)
-        return res
+        for a in e[2]:
+            if isinstance(a, tuple):
+                out.append('%sif %s:' % (pad, a[1]))
+                self.jump('continue', ind + 1, out)
+            else:
+                out.append('%sif %s:' % (pad, a))
+                out.append(pad + '\tbreak')
+
+    def mark(self, e, item):
+        if item not in e[2]:
+            e[2].append(item)
+
+    def jump(self, k, ind, out):
+        pad = '\t' * ind
+        L = self.ctx.loops
+        if k == 'break' and L:
+            out.append(pad + 'break')
+            return
+        if k == 'continue':
+            ti = next((i for i in range(len(L) - 1, -1, -1) if L[i][0] != 'switch'), None)
+            if ti is not None and L[ti][0] != 'code':
+                if ti == len(L) - 1:
+                    if L[ti][0] == 'for' and L[ti][1] is not None:
+                        self.stmt(L[ti][1], ind, out)
+                    elif L[ti][0] == 'do':
+                        out.append('%sif %s:' % (pad, self.cond(L[ti][1])))
+                        out.append(pad + '\tbreak')
+                    out.append(pad + 'continue')
+                    return
+                flag = L[ti + 1][1] + '_c'
+                out.append('%s%s = true' % (pad, flag))
+                out.append(pad + 'break')
+                self.mark(L[ti + 1], ('cont', flag))
+                for e in L[ti + 2:]:
+                    self.mark(e, flag)
+                return
+        ci = next((i for i in range(len(L) - 1, -1, -1) if L[i][0] == 'code'), None)
+        if ci is None:
+            out.append(pad + ('return' if self.ctx.kind != 'script' else 'return 0.0'))
+            return
+        if ci < len(L) - 1:
+            out.append('%s%s = true' % (pad, L[ci][1]))
+            for e in L[ci + 1:]:
+                self.mark(e, L[ci][1])
+        out.append(pad + 'break')
 
     def switch_stmt(self, n, ind, out):
         pad = '\t' * ind
         v = '_s%d' % self.nid()
         out.append('%svar %s = %s' % (pad, v, self.vexpr(n[1])[0]))
         out.append('%svar %s_m = false' % (pad, v))
+        at = len(out)
+        vals = [val for val, body in n[2] if val is not None]
+        if any(val is None for val, body in n[2]) and vals:
+            out.append('%svar %s_d = not (%s)' % (pad, v, ' or '.join('GM.eq(%s, %s)' % (v, self.vexpr(val)[0]) for val in vals)))
         out.append('%sfor _sw%d in range(1):' % (pad, self.nid()))
+        e = ['switch', v, []]
+        self.ctx.loops.append(e)
         for val, body in n[2]:
             if val is None:
-                out.append('%s\t%s_m = true' % (pad, v))
+                out.append('%s\tif %s_m or %s:' % (pad, v, ('%s_d' % v) if vals else 'true'))
             else:
                 out.append('%s\tif %s_m or GM.eq(%s, %s):' % (pad, v, v, self.vexpr(val)[0]))
-                out.append('%s\t\t%s_m = true' % (pad, v))
+            out.append('%s\t\t%s_m = true' % (pad, v))
             out.append('%s\tif %s_m:' % (pad, v))
             sub = []
             for s in body:
@@ -683,6 +727,10 @@ class Gen:
             if not sub:
                 sub = ['%s\t\tpass' % pad]
             out.extend(sub)
+        self.ctx.loops.pop()
+        if e[2]:
+            out.insert(at, '%svar %s_c = false' % (pad, v))
+        self.after_loop(e, ind, out)
 
     def with_stmt(self, n, ind, out):
         pad = '\t' * ind
@@ -695,5 +743,9 @@ class Gen:
         out.append('%s\t%s.other = %s' % (pad, w, outer))
         saved = self.ctx.self_expr
         self.ctx.self_expr = w
+        e = ['with', None, []]
+        self.ctx.loops.append(e)
         self.stmt(n[2], ind + 1, out)
+        self.ctx.loops.pop()
         self.ctx.self_expr = saved
+        self.after_loop(e, ind, out)

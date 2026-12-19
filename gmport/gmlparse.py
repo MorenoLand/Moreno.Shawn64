@@ -126,6 +126,9 @@ class Parser:
             return ('block', out)
         if t[0] == 'kw':
             return self.keyword_statement(t[1])
+        if t == ('id', '__codeaction'):
+            self.next()
+            return ('code', self.body())
         s = self.simple_statement()
         self.skip_semi()
         return s
@@ -219,10 +222,17 @@ class Parser:
         t = self.peek()
         if t[0] == 'kw':
             return self.keyword_statement(t[1])
-        if t == ('sym', '(') or t[0] in ('num', 'str'):
+        if t == ('sym', '++') or t == ('sym', '--'):
+            self.next()
+            return ('assign', '+=' if t[1] == '++' else '-=', self.postfix(), ('num', 1.0))
+        if t[0] in ('num', 'str'):
             return ('expr', self.expr())
+        start = self.i
         e = self.postfix()
         n = self.peek()
+        if t == ('sym', '(') and not (n[0] == 'sym' and (n[1] in ASSIGN_OPS or n[1] in ('++', '--'))):
+            self.i = start
+            return ('expr', self.expr())
         if n[0] == 'sym' and n[1] in ASSIGN_OPS:
             self.next()
             op = '=' if n[1] == ':=' else n[1]
