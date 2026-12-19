@@ -21,7 +21,7 @@ The games run in a web browser (WebAssembly) and as a normal desktop program, us
 
 On the web each game is its own download, fetched only when you pick it.
 
-Keys while playing: **F3** shows a performance overlay, **F2** switches between stretched widescreen and the
+Keys while playing: **F3** shows a performance overlay that logs every frame over 33 ms and **F4** copies that log, **F2** switches between stretched widescreen and the
 original 4:3 picture. Touch screens get on-screen buttons.
 
 ## Credits

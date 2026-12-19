@@ -4,6 +4,7 @@ var panel: Control
 var lines := []
 var tick := 0.0
 var stats := {}
+var copied := -1
 
 
 func _ready():
@@ -21,7 +22,16 @@ func toggle():
 	GM.prof_on = visible
 	if visible:
 		GM.slow_events.clear()
+		GM.drop_log.clear()
 		GM.worst_frame_ms = 0.0
+
+
+func copy_log():
+	var head = "%s | %s | %s" % [GM.data.get("title", ""), Engine.get_version_info()["string"], str(JavaScriptBridge.eval("navigator.userAgent")) if OS.has_feature("web") else OS.get_name()]
+	var text = head + "\n" + "\n".join(GM.drop_log)
+	DisplayServer.clipboard_set(text)
+	print(text)
+	copied = GM.drop_log.size()
 
 
 func _avg(a):
@@ -73,6 +83,7 @@ func _process(delta):
 	for k in range(min(4, ph.size())):
 		pl += "  %s %.2f" % [ph[k][1], ph[k][0]]
 	lines.append(pl)
+	lines.append("drops logged %d (frames > 33 ms)   F4 copies the log%s" % [GM.drop_log.size(), "   copied %d" % copied if copied >= 0 else ""])
 	lines.append("slow events (> 2 ms):")
 	for e in GM.slow_events:
 		lines.append("  %.1f ms  %s  (step %d)" % [e[0], e[1], e[2]])

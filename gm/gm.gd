@@ -73,6 +73,7 @@ var ogrid := {}
 var grid_gen := 0
 var ostamp := {}
 var grid_reset := true
+var drop_log := []
 var sgrid := {}
 var desc_set := []
 var target_of := []
@@ -517,6 +518,17 @@ func _process(delta):
 		print("[hitch-slow] ", str(slow_events.slice(-4)))
 		print("[hitch-proc] previous _process took %.1f ms and ran %d steps; engine gap before this frame %.1f ms" % [last_proc_ms, last_steps_run, last_gap_ms])
 		print("[hitch] frame %.0f ms at step %d  last step %.1f ms  last render %.1f ms  phases>2ms:%s" % [fm0, step_count, step_hist[step_hist.size() - 1] if step_hist.size() > 0 else 0.0, render_hist[render_hist.size() - 1] if render_hist.size() > 0 else 0.0, lastp])
+	if prof_on and fm0 > 33.4:
+		var ph := []
+		for k in last_phase_ms:
+			if last_phase_ms[k] >= 0.5:
+				ph.append("%s=%.1f" % [k, last_phase_ms[k]])
+		var se := []
+		for e in slow_events.slice(-3):
+			se.append("%s %.1f@%d" % [e[1], e[0], e[2]])
+		drop_log.append("step %d frame %.1f | steps %d proc %.1f gap %.1f | last step %.1f render %.1f | tps %.1f/%d inst %d room %s | %s | slow: %s" % [step_count, fm0, last_steps_run, last_proc_ms, last_gap_ms, step_hist[step_hist.size() - 1] if step_hist.size() > 0 else 0.0, render_hist[render_hist.size() - 1] if render_hist.size() > 0 else 0.0, tps_now, int(room_speed), instances.size(), rooms[int(room)]["name"], " ".join(ph), ", ".join(se)])
+		if drop_log.size() > 400:
+			drop_log.remove_at(0)
 	if fm0 > worst_frame_ms:
 		worst_frame_ms = fm0
 		worst_frame_step = step_count
