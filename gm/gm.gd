@@ -962,7 +962,8 @@ func f_floor(v):
 
 
 func f_round(v):
-	return roundf(v)
+	var r = floorf(v + 0.5)
+	return r - 1.0 if r - v == 0.5 and fmod(r, 2.0) != 0.0 else r
 
 
 func f_cos(v):
@@ -978,20 +979,6 @@ func f_ord(txt):
 	if txt.length() == 0:
 		return 0.0
 	return float(txt.unicode_at(0))
-
-
-func f_string(v):
-	if v is String:
-		return v
-	if v is Object:
-		return str(int(v.id))
-	var f = float(v)
-	if f == floorf(f) and absf(f) < 1e15:
-		return str(int(f))
-	var t = "%.2f" % f
-	if "." in t:
-		t = t.rstrip("0").rstrip(".")
-	return t
 
 
 func f_string_length(txt):
@@ -1012,7 +999,7 @@ func f_string_copy(txt, idx, cnt):
 	var i = int(idx)
 	if i < 1:
 		i = 1
-	return txt.substr(i - 1, int(cnt))
+	return "" if int(cnt) <= 0 else txt.substr(i - 1, int(cnt))
 
 
 func f_point_direction(x1, y1, x2, y2):
@@ -1561,12 +1548,13 @@ func _alarms():
 		for k in range(12):
 			var v = al[k]
 			if v >= 0.0:
-				if v > 0.0:
+				var counted = v > 0.0
+				if counted:
 					v -= 1.0
 					al[k] = v
 				if v <= 0.0:
 					al[k] = -1.0
-					if evset[int(i.object_index)].has("ev_alarm_%d" % k):
+					if counted and evset[int(i.object_index)].has("ev_alarm_%d" % k):
 						var ta = Time.get_ticks_usec()
 						_fire(i, "ev_alarm_%d" % k)
 						if prof_on:
@@ -2386,6 +2374,11 @@ func f_draw_set_blend_mode(m):
 
 func f_draw_set_font(f):
 	draw_font = int(f)
+	if draw_font < 0:
+		sys_font_name = "Arial"
+		sys_font_size = 12
+		sys_bold = false
+		sys_italic = false
 	return 0.0
 
 
@@ -2480,7 +2473,7 @@ func f_draw_text(px, py, s):
 
 
 func f_draw_text_transformed(px, py, s, xs, ys, ang):
-	if fonts.is_empty() or draw_font == -2 or draw_font >= fonts.size():
+	if fonts.is_empty() or draw_font < 0 or draw_font >= fonts.size():
 		return _draw_sys_text(px, py, s, xs, ys, ang)
 	var fi = draw_font
 	if fi < 0 or fi >= fonts.size() or fonts[fi] == null:
@@ -2887,7 +2880,7 @@ func f_action_draw_font(name, size, bold, italic):
 
 
 func f_string_width(txt):
-	if fonts.is_empty() or draw_font == -2:
+	if fonts.is_empty() or draw_font < 0:
 		return text_size_sys(txt).x
 	var fi = clampi(draw_font, 0, fonts.size() - 1)
 	var w = 0.0
@@ -2897,7 +2890,7 @@ func f_string_width(txt):
 
 
 func f_string_height(txt):
-	if fonts.is_empty() or draw_font == -2:
+	if fonts.is_empty() or draw_font < 0:
 		return text_size_sys(txt).y
 	var fi = clampi(draw_font, 0, fonts.size() - 1)
 	return float(fonts[fi]["lh"] * _text_lines(f_string(txt)).size())

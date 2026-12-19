@@ -135,11 +135,11 @@ func f_choose(a, b = null, c = null, d = null, e = null, f = null, g = null, h =
 
 
 func f_irandom(n):
-	return float(rng.randi() % int(n + 1.0))
+	return float(rng.randi_range(0, int(n)))
 
 
 func f_irandom_range(a, b):
-	return float(int(a) + rng.randi() % int(b - a + 1.0))
+	return float(rng.randi_range(int(minf(a, b)), int(maxf(a, b))))
 
 
 func f_random_range(a, b):
@@ -178,40 +178,51 @@ func f_chr(v):
 	return char(int(v))
 
 
+func f_string(v):
+	if v is String:
+		return v
+	if v is Object:
+		return str(int(v.id))
+	var f = float(v)
+	if f == floorf(f) and absf(f) < 1e15:
+		return str(int(f))
+	return "%.2f" % f
+
+
 func f_string_upper(s):
-	s = str(s)
+	s = f_string(s)
 	return s.to_upper()
 
 
 func f_string_lower(s):
-	s = str(s)
+	s = f_string(s)
 	return s.to_lower()
 
 
 func f_string_pos(sub, s):
-	sub = str(sub)
-	s = str(s)
-	s = str(s)
+	sub = f_string(sub)
+	s = f_string(s)
+	s = f_string(s)
 	return float(s.find(sub) + 1)
 
 
 func f_string_repeat(s, n):
-	s = str(s)
+	s = f_string(s)
 	return s.repeat(int(n))
 
 
 func f_string_count(sub, s):
-	sub = str(sub)
-	s = str(s)
-	s = str(s)
+	sub = f_string(sub)
+	s = f_string(s)
+	s = f_string(s)
 	return float(s.count(sub))
 
 
 func f_string_replace(s, a, b):
-	s = str(s)
-	a = str(a)
-	b = str(b)
-	s = str(s)
+	s = f_string(s)
+	a = f_string(a)
+	b = f_string(b)
+	s = f_string(s)
 	var i = s.find(a)
 	if i < 0:
 		return s
@@ -219,29 +230,29 @@ func f_string_replace(s, a, b):
 
 
 func f_string_replace_all(s, a, b):
-	s = str(s)
-	a = str(a)
-	b = str(b)
-	s = str(s)
+	s = f_string(s)
+	a = f_string(a)
+	b = f_string(b)
+	s = f_string(s)
 	return s.replace(a, b)
 
 
 func f_string_delete(s, i, n):
-	s = str(s)
-	var p = int(i) - 1
-	return s.substr(0, p) + s.substr(p + int(n))
+	s = f_string(s)
+	var p = maxi(int(i), 1) - 1
+	return s if int(n) <= 0 else s.substr(0, p) + s.substr(p + int(n))
 
 
 func f_string_insert(sub, s, i):
-	sub = str(sub)
-	s = str(s)
-	s = str(s)
-	var p = int(i) - 1
+	sub = f_string(sub)
+	s = f_string(s)
+	s = f_string(s)
+	var p = maxi(int(i), 1) - 1
 	return s.substr(0, p) + sub + s.substr(p)
 
 
 func f_string_digits(s):
-	s = str(s)
+	s = f_string(s)
 	var out = ""
 	for c in s:
 		if c >= "0" and c <= "9":
@@ -250,7 +261,7 @@ func f_string_digits(s):
 
 
 func f_string_letters(s):
-	s = str(s)
+	s = f_string(s)
 	var out = ""
 	for c in s:
 		if (c >= "a" and c <= "z") or (c >= "A" and c <= "Z"):
