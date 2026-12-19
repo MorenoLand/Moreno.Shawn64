@@ -70,9 +70,10 @@ var font_color:
 		draw_color = int(v)
 var tile_buckets := {}
 var ogrid := {}
-var grid_dirty := true
+var grid_gen := 0
+var ostamp := {}
+var grid_reset := true
 var sgrid := {}
-var grid_extra := []
 var desc_set := []
 var target_of := []
 var target_obj := {}
@@ -601,7 +602,7 @@ func make_instance(obj, px, py):
 	instances.append(inst)
 	by_id[inst.id] = inst
 	inst_by_obj[o].append(inst)
-	grid_extra.append(inst)
+	ostamp.erase(o)
 	return inst
 
 
@@ -644,6 +645,7 @@ func _flush_dead():
 	var touched := {}
 	for i in gy:
 		touched[int(i.object_index)] = true
+		_grid_remove(i)
 	instances = instances.filter(func(v): return not v._dead)
 	for o in touched:
 		inst_by_obj[o] = inst_by_obj[o].filter(func(v): return not v._dead)
@@ -1216,6 +1218,7 @@ func _precise_overlap(a, sa, ax, ay, ba, b, sb, bx, by, bb):
 		var dt = Time.get_ticks_usec() - t0
 		prec_calls += 1
 		prec_us += dt
+		col_tot_scan += dt
 		var key = "%s|%s" % [sa["name"], sb["name"]]
 		var e = prec_pairs.get(key, [0, 0])
 		e[0] += 1
@@ -1506,7 +1509,8 @@ func _enter_room(r, first):
 		if not i._dead and evset[int(i.object_index)].has("ev_other_4"):
 			_fire(i, "ev_other_4")
 	_flush_dead()
-	grid_dirty = true
+	grid_gen += 1
+	grid_reset = true
 	if prof_on:
 		var tr4 = Time.get_ticks_usec()
 		print("[room %s] teardown %.1f ms, make %d inst %.1f ms, create events %.1f ms, start events %.1f ms" % [rd["name"], (tr1 - tr0) / 1000.0, made.size(), (tr2 - tr1) / 1000.0, (tr3 - tr2) / 1000.0, (tr4 - tr3) / 1000.0])
@@ -1730,62 +1734,103 @@ func _cells_of(bb):
 	return [int(floorf(bb[0] / 128.0)), int(floorf((bb[2] - 0.001) / 128.0)), int(floorf(bb[1] / 128.0)), int(floorf((bb[3] - 0.001) / 128.0))]
 
 
-func grid_build():
-	grid_dirty = false
-	ogrid = {}
-	sgrid = {}
-	grid_extra = []
-	var spr = sprites
-	var ns = spr.size()
-	for i in instances:
-		if i._dead:
-			continue
-		var si = int(i.mask_index)
-		if si < 0:
-			si = int(i.sprite_index)
-		if si < 0 or si >= ns:
-			continue
-		var sp = spr[si]
-		if sp == null:
-			continue
-		var xs = i.image_xscale
-		var ys = i.image_yscale
-		var l = i.x + (sp["bl"] - sp["ox"]) * xs
-		var r = i.x + (sp["br"] + 1 - sp["ox"]) * xs
-		var t = i.y + (sp["bt"] - sp["oy"]) * ys
-		var b = i.y + (sp["bb"] + 1 - sp["oy"]) * ys
-		if l > r:
-			var tmp = l
-			l = r
-			r = tmp
-		if t > b:
-			var tmp2 = t
-			t = b
-			b = tmp2
-		var cx0 = int(floorf(l * 0.0078125))
-		var cx1 = int(floorf((r - 0.001) * 0.0078125))
-		var cy0 = int(floorf(t * 0.0078125))
-		var cy1 = int(floorf((b - 0.001) * 0.0078125))
-		var oi = int(i.object_index)
-		var og = ogrid.get(oi, null)
-		if og == null:
-			og = {}
-			ogrid[oi] = og
-		var solid = i.solid >= 0.5
-		for cx in range(cx0, cx1 + 1):
-			for cy in range(cy0, cy1 + 1):
-				var key = cx * 100003 + cy
-				var cell = og.get(key, null)
-				if cell == null:
-					og[key] = [i]
+func _grid_sync(oi):
+	if grid_reset:
+		grid_reset = false
+		ogrid = {}
+		sgrid = {}
+		ostamp = {}
+		for i in instances:
+			i._gc = null
+	if ostamp.get(oi, -1) == grid_gen:
+		return
+	ostamp[oi] = grid_gen
+	var tg = Time.get_ticks_usec()
+	for i in inst_by_obj.get(oi, []):
+		if not i._dead:
+			_grid_file(i)
+	col_tot_grid += Time.get_ticks_usec() - tg
+
+
+func _grid_sync_all():
+	for oi in inst_by_obj:
+		_grid_sync(oi)
+
+
+func _grid_file(i):
+	var si = int(i.mask_index)
+	if si < 0:
+		si = int(i.sprite_index)
+	var oi = int(i.object_index)
+	var solid = i.solid >= 0.5
+	var xs = i.image_xscale
+	var ys = i.image_yscale
+	var gc = i._gc
+	if gc != null and gc[0] == i.x and gc[1] == i.y and gc[2] == si and gc[3] == xs and gc[4] == ys and gc[5] == solid and gc[10] == oi:
+		return
+	var sp = sprites[si] if si >= 0 and si < sprites.size() else null
+	if sp == null:
+		_grid_remove(i)
+		i._gc = [i.x, i.y, si, xs, ys, solid, 0, -1, 0, -1, oi]
+		return
+	var l = i.x + (sp["bl"] - sp["ox"]) * xs
+	var r = i.x + (sp["br"] + 1 - sp["ox"]) * xs
+	var t = i.y + (sp["bt"] - sp["oy"]) * ys
+	var b = i.y + (sp["bb"] + 1 - sp["oy"]) * ys
+	if l > r:
+		var tmp = l
+		l = r
+		r = tmp
+	if t > b:
+		var tmp2 = t
+		t = b
+		b = tmp2
+	var cx0 = int(floorf(l * 0.0078125))
+	var cx1 = int(floorf((r - 0.001) * 0.0078125))
+	var cy0 = int(floorf(t * 0.0078125))
+	var cy1 = int(floorf((b - 0.001) * 0.0078125))
+	if gc != null and gc[5] == solid and gc[10] == oi and gc[6] == cx0 and gc[7] == cx1 and gc[8] == cy0 and gc[9] == cy1:
+		gc[0] = i.x
+		gc[1] = i.y
+		gc[2] = si
+		gc[3] = xs
+		gc[4] = ys
+		return
+	_grid_remove(i)
+	i._gc = [i.x, i.y, si, xs, ys, solid, cx0, cx1, cy0, cy1, oi]
+	var og = ogrid.get(oi, null)
+	if og == null:
+		og = {}
+		ogrid[oi] = og
+	for cx in range(cx0, cx1 + 1):
+		for cy in range(cy0, cy1 + 1):
+			var key = cx * 100003 + cy
+			var cell = og.get(key, null)
+			if cell == null:
+				og[key] = [i]
+			else:
+				cell.append(i)
+			if solid:
+				var sc = sgrid.get(key, null)
+				if sc == null:
+					sgrid[key] = [i]
 				else:
-					cell.append(i)
-				if solid:
-					var sc = sgrid.get(key, null)
-					if sc == null:
-						sgrid[key] = [i]
-					else:
-						sc.append(i)
+					sc.append(i)
+
+
+func _grid_remove(i):
+	var gc = i._gc
+	if gc == null:
+		return
+	i._gc = null
+	var og = ogrid.get(gc[10], null)
+	for cx in range(gc[6], gc[7] + 1):
+		for cy in range(gc[8], gc[9] + 1):
+			var key = cx * 100003 + cy
+			if og != null and og.has(key):
+				og[key].erase(i)
+			if gc[5] and sgrid.has(key):
+				sgrid[key].erase(i)
 
 
 func _gq(g, bb, out):
@@ -1805,37 +1850,25 @@ func _gq(g, bb, out):
 
 
 func near_objs(objs, bb):
-	if grid_dirty:
-		grid_build()
 	var out := []
 	for d in objs:
+		_grid_sync(d)
 		_gq(ogrid.get(d, null), bb, out)
-	for o in grid_extra:
-		if not o._dead and objs.has(int(o.object_index)):
-			out.append(o)
 	return out
 
 
 func near_solid(bb):
-	if grid_dirty:
-		grid_build()
+	_grid_sync_all()
 	var out := []
 	_gq(sgrid, bb, out)
-	for o in grid_extra:
-		if not o._dead and o.solid >= 0.5:
-			out.append(o)
 	return out
 
 
 func near_all(bb):
-	if grid_dirty:
-		grid_build()
+	_grid_sync_all()
 	var out := []
 	for d in ogrid:
 		_gq(ogrid[d], bb, out)
-	for o in grid_extra:
-		if not o._dead:
-			out.append(o)
 	return out
 
 
@@ -2050,7 +2083,7 @@ func summary():
 	for v in st:
 		if v > 25.0:
 			o2 += 1
-	print("[collisions avg/step] grid %.2f ms  scan %.2f ms" % [col_tot_grid / 1000.0 / max(col_tot_n, 1), col_tot_scan / 1000.0 / max(col_tot_n, 1)])
+	print("[collisions avg/step] grid build %.2f ms  precise %.2f ms" % [col_tot_grid / 1000.0 / max(col_tot_n, 1), col_tot_scan / 1000.0 / max(col_tot_n, 1)])
 	print("[summary] frames %d  avg %.1f  p50 %.1f  p99 %.1f  max %.1f  >33ms %d  >50ms %d | steps %d avg %.2f p99 %.2f max %.1f  >25ms %d" % [f.size(), _avgv(f), f[int(f.size() * 0.5)], f[int(f.size() * 0.99)], f[f.size() - 1], over33, over50, st.size(), _avgv(st), st[int(st.size() * 0.99)], st[st.size() - 1], o2])
 
 
@@ -2137,7 +2170,7 @@ func step():
 			pend_pressed[k] = true
 	var t0 = Time.get_ticks_usec()
 	_update_input()
-	grid_dirty = true
+	grid_gen += 1
 	t0 = _lap("input", t0)
 	_run("ev_stepbegin")
 	t0 = _lap("stepbegin", t0)
@@ -2152,7 +2185,7 @@ func step():
 	_run("ev_step")
 	t0 = _lap("step", t0)
 	_motion()
-	grid_dirty = true
+	grid_gen += 1
 	t0 = _lap("motion", t0)
 	_animate()
 	t0 = _lap("animate", t0)
