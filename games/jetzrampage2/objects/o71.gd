@@ -25,26 +25,26 @@ func ev_step():
 func ev_col_103():
 	(GM.f_sound_play(71.0))
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 105.0))
-	for _r34 in range(int((50.0))):
+	for _r47 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
-	for _w35 in GM.with_list((178.0), self):
-		if _w35._dead:
+	for _w48 in GM.with_list((178.0), self):
+		if _w48._dead:
 			continue
-		_w35.other = self
-		(GM.f_instance_destroy(_w35))
+		_w48.other = self
+		(GM.f_instance_destroy(_w48))
 	(GM.f_instance_destroy(self))
 func ev_col_10():
 	v_mypower = v_mypower + (-1.0)
 	if (((v_mypower < 1.0))):
 		(GM.f_instance_create((x + 0.0), (y + 0.0), 105.0))
 		(GM.f_sound_play(71.0))
-		for _r36 in range(int((50.0))):
+		for _r49 in range(int((50.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
-		for _w37 in GM.with_list((178.0), self):
-			if _w37._dead:
+		for _w50 in GM.with_list((178.0), self):
+			if _w50._dead:
 				continue
-			_w37.other = self
-			(GM.f_instance_destroy(_w37))
+			_w50.other = self
+			(GM.f_instance_destroy(_w50))
 		(GM.f_instance_destroy(self))
 func ev_draw():
 	if (((hspeed > 0.0))):

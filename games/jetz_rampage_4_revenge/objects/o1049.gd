@@ -16,11 +16,11 @@ func ev_create():
 	alarm[int(5.0)] = 150.0
 	alarm[int(6.0)] = 200.0
 	GM.vset(7.0, "v_myhealth", 100.0)
-	for _w707 in GM.with_list((1046.0), self):
-		if _w707._dead:
+	for _w738 in GM.with_list((1046.0), self):
+		if _w738._dead:
 			continue
-		_w707.other = self
-		(GM.f_instance_destroy(_w707))
+		_w738.other = self
+		(GM.f_instance_destroy(_w738))
 	GM.vset(7.0, "v_movenow", 1.0)
 	(GM.f_motion_add(self, 150.0, 7.0))
 	depth = depth - (13.0 / 60.0)
@@ -47,7 +47,7 @@ func ev_create():
 	GM.vset(7.0, "v_myhealth", 100.0)
 func ev_alarm_6():
 	if ((v_mypower < 100.0)):
-		for _r708 in range(int((3.0))):
+		for _r739 in range(int((3.0))):
 			(GM.f_sound_play(210.0))
 			v_weez = (GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 760.0))
 			GM.vsetb(v_weez, "speed", 5.0)

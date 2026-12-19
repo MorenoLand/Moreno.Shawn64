@@ -2,12 +2,12 @@ extends "res://games/jetzfusion/scripts.gd"
 func ev_col_7():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):
-			for _w601 in GM.with_list((49.0), self):
-				if _w601._dead:
+			for _w631 in GM.with_list((49.0), self):
+				if _w631._dead:
 					continue
-				_w601.other = self
-				GM.vset(_w601, "v_mytext", "Scubachef:  Ahhhh.  There are some more bombs you missed.  These ones may be harder to deactivate.  $400 reward for it thought so push enter.")
-				_w601.alarm[int(0.0)] = 15.0
+				_w631.other = self
+				GM.vset(_w631, "v_mytext", "Scubachef:  Ahhhh.  There are some more bombs you missed.  These ones may be harder to deactivate.  $400 reward for it thought so push enter.")
+				_w631.alarm[int(0.0)] = 15.0
 func ev_keypress_13():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):

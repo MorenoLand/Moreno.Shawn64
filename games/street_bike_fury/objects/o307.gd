@@ -57,25 +57,25 @@ func ev_col_240():
 	v_mypower = v_mypower - 1.0
 	if ((v_mypower < 0.0)):
 		self.ev_user(0.0)
-	for _w134 in GM.with_list((self.other), self):
-		if _w134._dead:
+	for _w142 in GM.with_list((self.other), self):
+		if _w142._dead:
 			continue
-		_w134.other = self
-		(GM.f_instance_destroy(_w134))
+		_w142.other = self
+		(GM.f_instance_destroy(_w142))
 func ev_col_20():
 	v_mypower = v_mypower - 1.0
 	if ((v_mypower < 0.0)):
 		self.ev_user(0.0)
-	for _w135 in GM.with_list((self.other), self):
-		if _w135._dead:
+	for _w143 in GM.with_list((self.other), self):
+		if _w143._dead:
 			continue
-		_w135.other = self
-		(GM.f_instance_destroy(_w135))
+		_w143.other = self
+		(GM.f_instance_destroy(_w143))
 func ev_other_10():
-	for _r136 in range(int((15.0))):
+	for _r144 in range(int((15.0))):
 		(GM.f_instance_create(((x - 50.0) + (GM.f_random(100.0))), ((y - 50.0) + (GM.f_random(100.0))), 224.0))
 	(GM.f_sound_play(8.0))
-	for _r137 in range(int((50.0))):
+	for _r145 in range(int((50.0))):
 		v_set = (GM.f_instance_create(((x - 80.0) + (GM.f_random(160.0))), ((y - 50.0) + (GM.f_random(100.0))), 249.0))
 		GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 		GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)

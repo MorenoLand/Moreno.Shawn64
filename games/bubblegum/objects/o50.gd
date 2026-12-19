@@ -11,9 +11,9 @@ func ev_alarm_0():
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 0.0))
 	await GM.f_show_message("MACHINE GUN POWERUP")
 	await GM.f_show_message("use control to shoot")
-	for _w49 in GM.with_list((76.0), self):
-		if _w49._dead:
+	for _w70 in GM.with_list((76.0), self):
+		if _w70._dead:
 			continue
-		_w49.other = self
-		GM.vset(_w49, "v_gungot", 1.0)
+		_w70.other = self
+		GM.vset(_w70, "v_gungot", 1.0)
 	(GM.f_instance_destroy(self))

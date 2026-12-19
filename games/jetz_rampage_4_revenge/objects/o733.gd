@@ -28,7 +28,7 @@ func ev_step():
 	if (GM.eq(v_wow, 0.0)):
 		(GM.f_sound_play(201.0))
 	(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
-	for _r428 in range(int((2.0))):
+	for _r451 in range(int((2.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
 func ev_other_15():
 	(self.script_copdestroy())

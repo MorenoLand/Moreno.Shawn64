@@ -29,15 +29,15 @@ func ev_step():
 	image_angle = image_angle - (hspeed / 2.0)
 func ev_col_0():
 	if ((absf(v_ranover - 0.0) < 0.00001)):
-		for _r149 in range(int((60.0))):
+		for _r157 in range(int((60.0))):
 			v_set = (GM.f_instance_create(x, y, 67.0))
 			GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 			GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
-			for _w150 in GM.with_list((v_set), self):
-				if _w150._dead:
+			for _w158 in GM.with_list((v_set), self):
+				if _w158._dead:
 					continue
-				_w150.other = self
-				(GM.f_motion_add(_w150, (GM.f_random(360.0)), (GM.f_random(15.0))))
+				_w158.other = self
+				(GM.f_motion_add(_w158, (GM.f_random(360.0)), (GM.f_random(15.0))))
 		(GM.f_motion_add(self, (45.0 + (GM.f_random(90.0))), (15.0 + (GM.f_random(5.0)))))
 		(GM.f_sound_play(15.0))
 		(GM.f_sound_play(27.0))

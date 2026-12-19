@@ -4,16 +4,16 @@ var v_wee = 0.0
 var v_what = 0.0
 var v_wow = 0.0
 func ev_create():
-	for _w709 in GM.with_list((742.0), self):
-		if _w709._dead:
+	for _w740 in GM.with_list((742.0), self):
+		if _w740._dead:
 			continue
-		_w709.other = self
-		(GM.f_instance_destroy(_w709))
-	for _w710 in GM.with_list((881.0), self):
-		if _w710._dead:
+		_w740.other = self
+		(GM.f_instance_destroy(_w740))
+	for _w741 in GM.with_list((881.0), self):
+		if _w741._dead:
 			continue
-		_w710.other = self
-		(GM.f_instance_destroy(_w710))
+		_w741.other = self
+		(GM.f_instance_destroy(_w741))
 	v_what = 1.0
 	GM.view_object[int(0.0)] = 1052.0
 	friction = 0.2
@@ -28,11 +28,11 @@ func ev_alarm_1():
 	if ((absf(GM.room - 16.0) < 0.00001)):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 722.0))
 		(GM.f_instance_create(x, y, 498.0))
-		for _r711 in range(int((45.0))):
+		for _r742 in range(int((45.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
-		for _r712 in range(int((45.0))):
+		for _r743 in range(int((45.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-		for _r713 in range(int((46.0))):
+		for _r744 in range(int((46.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 717.0))
 		(GM.f_instance_create(x, y, 1058.0))
 		(GM.f_instance_destroy(self))
@@ -42,7 +42,7 @@ func ev_alarm_0():
 func ev_step():
 	if ((absf(v_go - 1.0) < 0.00001)):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 772.0))
-		for _r714 in range(int((5.0))):
+		for _r745 in range(int((5.0))):
 			(GM.f_instance_create(((x - 100.0) + (GM.f_random(260.0))), ((y - 100.0) + (GM.f_random(260.0))), 1053.0))
 		(GM.f_instance_create(((x - 100.0) + (GM.f_random(260.0))), ((y - 100.0) + (GM.f_random(260.0))), 1059.0))
 		if ((absf((GM.f_instance_number(1056.0)) - 0.0) < 0.00001)):

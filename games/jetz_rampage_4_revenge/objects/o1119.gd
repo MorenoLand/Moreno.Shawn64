@@ -15,7 +15,7 @@ func ev_col_489():
 	vspeed = (-vspeed)
 	(GM.f_sound_play(135.0))
 func ev_col_7():
-	for _r767 in range(int((80.0))):
+	for _r801 in range(int((80.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
 	if ((absf(image_single - 0.0) < 0.00001)):
 		GM.vset(1118.0, "v_have1", 1.0)

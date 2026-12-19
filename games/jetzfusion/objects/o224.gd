@@ -47,13 +47,13 @@ func ev_alarm_0():
 func ev_col_53():
 	if (((absf(v_mypower - 2.0) < 0.00001))):
 		(GM.f_sound_play(36.0))
-		for _r301 in range(int((10.0))):
+		for _r317 in range(int((10.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
-		for _r302 in range(int((80.0))):
+		for _r318 in range(int((80.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
 		(GM.f_instance_destroy(self))
 	else:
 		(GM.f_sound_play(34.0))
-		for _r303 in range(int((15.0))):
+		for _r319 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 	v_mypower = v_mypower + (-1.0)

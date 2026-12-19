@@ -46,11 +46,11 @@ func ev_col_315():
 func ev_col_314():
 	(GM.f_mplay_message_send_guaranteed(0.0, 603.0, (((GM.f_string(GM.vb(self.other, "x"))) + "|") + (GM.f_string(GM.vb(self.other, "y"))))))
 	(self.script_sound_plays(56.0))
-	for _w48 in GM.with_list((self.other), self):
-		if _w48._dead:
+	for _w80 in GM.with_list((self.other), self):
+		if _w80._dead:
 			continue
-		_w48.other = self
-		(GM.f_instance_destroy(_w48))
+		_w80.other = self
+		(GM.f_instance_destroy(_w80))
 func ev_col_235():
 	(self.script_collisionss(0.0, 0.0, 0.0, 0.0, 0.0))
 func ev_col_213():
@@ -89,11 +89,11 @@ func ev_col_150():
 	(GM.f_mplay_message_send_guaranteed(0.0, 603.0, (((GM.f_string((GM.vb(self.other, "x") + 20.0))) + "|") + (GM.f_string((GM.vb(self.other, "y") + 20.0))))))
 	(GM.f_motion_add(self, ((GM.f_point_direction(x, y, (GM.vb(self.other, "x") + (GM.vb(self.other, "sprite_width") / 2.0)), (GM.vb(self.other, "y") + (GM.vb(self.other, "sprite_height") / 2.0)))) - 180.0), (15.0 + (GM.f_random(5.0)))))
 	(self.script_sound_plays(19.0))
-	for _w49 in GM.with_list((self.other), self):
-		if _w49._dead:
+	for _w81 in GM.with_list((self.other), self):
+		if _w81._dead:
 			continue
-		_w49.other = self
-		(GM.f_instance_destroy(_w49))
+		_w81.other = self
+		(GM.f_instance_destroy(_w81))
 func ev_col_146():
 	if ((speed < 30.0)):
 		direction = ((GM.f_point_direction(x, y, GM.vb(self.other, "x"), GM.vb(self.other, "y"))) + 120.0)

@@ -9,7 +9,7 @@ func ev_alarm_0():
 	(GM.f_instance_destroy(self))
 func ev_col_7():
 	(GM.f_sound_play(127.0))
-	for _r408 in range(int((20.0))):
+	for _r429 in range(int((20.0))):
 		v_weez = (GM.f_instance_create((x + (GM.f_random((sprite_width - 3.0)))), (y + (GM.f_random((sprite_height - 3.0)))), 593.0))
 		GM.vsetb(v_weez, "direction", (GM.f_random(360.0)))
 		GM.vsetb(v_weez, "speed", (1.0 + (GM.f_random(4.0))))

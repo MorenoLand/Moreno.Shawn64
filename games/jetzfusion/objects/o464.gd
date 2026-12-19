@@ -16,7 +16,7 @@ func ev_create():
 	(GM.f_instance_create(((x + (sprite_width / 2.0)) - 75.0), ((y + (sprite_height / 2.0)) - 75.0), 14.0))
 	(GM.f_instance_create(((x + (sprite_width / 2.0)) - 40.0), ((y + (sprite_height / 2.0)) - 40.0), 13.0))
 	(GM.f_sound_play(23.0))
-	for _r612 in range(int((50.0))):
+	for _r642 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(v_spite_height))), 26.0))
 	(GM.f_instance_create(x, 0.0, 114.0))
 	alarm[int(0.0)] = 1.0
@@ -97,7 +97,7 @@ func ev_step():
 			(self.script_dosound(v_Chainsawwav))
 		if ((((GM.view_xview[0] - sprite_width) < x))):
 			if ((((GM.view_xview[0] + 800.0) > x))):
-				for _r613 in range(int((3.0))):
+				for _r643 in range(int((3.0))):
 					(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 18.0))
 		if ((((GM.f_random(15.0)) < 1.0))):
 			if ((hspeed > 0.0)):
@@ -112,7 +112,7 @@ func ev_step():
 				(GM.f_instance_create((x + 23.0), (y + 21.0), 258.0))
 		if ((((GM.f_random(75.0)) < 1.0))):
 			(GM.f_sound_play(46.0))
-			for _r614 in range(int(((10.0 + (GM.f_random(10.0)))))):
+			for _r644 in range(int(((10.0 + (GM.f_random(10.0)))))):
 				if (((hspeed > 0.0) and (GM.vb(7.0, "x") > x))):
 					(GM.f_instance_create((x + 45.0), (y + 30.0), 470.0))
 				else:
@@ -134,20 +134,20 @@ func ev_col_166():
 		(GM.f_sound_play(34.0))
 		if (((v_mypower < 1.0))):
 			(GM.f_instance_create(0.0, 0.0, 409.0))
-			for _w615 in GM.with_list((409.0), self):
-				if _w615._dead:
+			for _w645 in GM.with_list((409.0), self):
+				if _w645._dead:
 					continue
-				_w615.other = self
-				GM.vset(_w615, "v_wrightthis", "Death Match Unlocked!")
+				_w645.other = self
+				GM.vset(_w645, "v_wrightthis", "Death Match Unlocked!")
 			gravity_direction = 270.0
 			gravity = 0.4
 			if (((absf(GM.G["photoncannon"] - 0.0) < 0.00001))):
 				(GM.f_instance_create((x + 0.0), (y + 0.0), 412.0))
-			for _r616 in range(int((3.0))):
+			for _r646 in range(int((3.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
-			for _r617 in range(int((15.0))):
+			for _r647 in range(int((15.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-			for _r618 in range(int((25.0))):
+			for _r648 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 			(GM.f_sound_play(36.0))
 			v_dienow = 1.0
@@ -158,37 +158,37 @@ func ev_col_53():
 		(GM.f_sound_play(34.0))
 		if (((v_mypower < 1.0))):
 			(GM.f_instance_create(0.0, 0.0, 409.0))
-			for _w619 in GM.with_list((409.0), self):
-				if _w619._dead:
+			for _w649 in GM.with_list((409.0), self):
+				if _w649._dead:
 					continue
-				_w619.other = self
-				GM.vset(_w619, "v_wrightthis", "Death Match Unlocked!")
+				_w649.other = self
+				GM.vset(_w649, "v_wrightthis", "Death Match Unlocked!")
 			gravity_direction = 270.0
 			gravity = 0.4
 			if (((absf(GM.G["photoncannon"] - 0.0) < 0.00001))):
 				(GM.f_instance_create((x + 0.0), (y + 0.0), 412.0))
-			for _r620 in range(int((3.0))):
+			for _r650 in range(int((3.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
-			for _r621 in range(int((15.0))):
+			for _r651 in range(int((15.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-			for _r622 in range(int((25.0))):
+			for _r652 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 			(GM.f_sound_play(36.0))
 			v_dienow = 1.0
 func ev_col_17():
 	if (((absf(v_dienow - 1.0) < 0.00001))):
-		for _r623 in range(int((75.0))):
+		for _r653 in range(int((75.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-		for _r624 in range(int((4.0))):
+		for _r654 in range(int((4.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
-		for _r625 in range(int((25.0))):
+		for _r655 in range(int((25.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 31.0))
 		(GM.f_instance_create((x + 0.0), (y + 0.0), 469.0))
-		for _w626 in GM.with_list((self.other), self):
-			if _w626._dead:
+		for _w656 in GM.with_list((self.other), self):
+			if _w656._dead:
 				continue
-			_w626.other = self
-			(GM.f_instance_destroy(_w626))
+			_w656.other = self
+			(GM.f_instance_destroy(_w656))
 		(GM.f_instance_destroy(self))
 func ev_col_14():
 	if (((absf(v_dienow - 0.0) < 0.00001))):
@@ -197,20 +197,20 @@ func ev_col_14():
 		(GM.f_sound_play(34.0))
 		if (((v_mypower < 1.0))):
 			(GM.f_instance_create(0.0, 0.0, 409.0))
-			for _w627 in GM.with_list((409.0), self):
-				if _w627._dead:
+			for _w657 in GM.with_list((409.0), self):
+				if _w657._dead:
 					continue
-				_w627.other = self
-				GM.vset(_w627, "v_wrightthis", "Death Match Unlocked!")
+				_w657.other = self
+				GM.vset(_w657, "v_wrightthis", "Death Match Unlocked!")
 			gravity_direction = 270.0
 			gravity = 0.4
 			if (((absf(GM.G["photoncannon"] - 0.0) < 0.00001))):
 				(GM.f_instance_create((x + 0.0), (y + 0.0), 412.0))
-			for _r628 in range(int((3.0))):
+			for _r658 in range(int((3.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
-			for _r629 in range(int((15.0))):
+			for _r659 in range(int((15.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-			for _r630 in range(int((25.0))):
+			for _r660 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 			(GM.f_sound_play(36.0))
 			v_dienow = 1.0

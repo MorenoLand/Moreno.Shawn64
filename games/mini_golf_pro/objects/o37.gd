@@ -7,11 +7,11 @@ var v_wee3 = 0.0
 var v_wowz = 0.0
 var v_yyy = 0.0
 func ev_create():
-	for _w6 in GM.with_list((291.0), self):
-		if _w6._dead:
+	for _w22 in GM.with_list((291.0), self):
+		if _w22._dead:
 			continue
-		_w6.other = self
-		(GM.f_instance_destroy(_w6))
+		_w22.other = self
+		(GM.f_instance_destroy(_w22))
 	v_yyy = y
 	v_endd = 0.0
 func ev_alarm_1():
@@ -56,9 +56,9 @@ func ev_alarm_0():
 		GM.vset(v_wee3, "v_showtext", "Hole In One!")
 		(GM.f_sound_play(36.0))
 		(GM.f_sound_play(19.0))
-		for _r7 in range(int((25.0))):
+		for _r23 in range(int((25.0))):
 			(GM.f_instance_create(x, y, 106.0))
-		for _r8 in range(int((50.0))):
+		for _r24 in range(int((50.0))):
 			(GM.f_instance_create(((x - 12.0) + (GM.f_random(24.0))), ((y - 12.0) + (GM.f_random(24.0))), 313.0))
 	else:
 		if (((-((GM.G["par"] - v_wowz))) > 2.0)):

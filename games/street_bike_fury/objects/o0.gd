@@ -413,23 +413,24 @@ func ev_col_171():
 	self.ev_user(5.0)
 	self.ev_user(9.0)
 func ev_col_163():
-	if ((absf(depth - (-18.0)) < 0.00001)):
-		if ((vspeed > 15.0)):
-			for _w11 in GM.with_list((self.other), self):
-				if _w11._dead:
-					continue
-				_w11.other = self
-				for _r12 in range(int((300.0))):
-					GM.vset(_w11, "v_set", (GM.f_instance_create((_w11.x + (GM.f_random(_w11.sprite_width))), (_w11.y + (GM.f_random(_w11.sprite_height))), 72.0)))
-					GM.vsetb(GM.vget(_w11, "v_set"), "direction", (GM.f_random(360.0)))
-					GM.vsetb(GM.vget(_w11, "v_set"), "speed", (GM.f_random(5.0)))
-				(GM.f_instance_destroy(_w11))
-			(GM.f_sound_play(52.0))
-			return
-		v_tilt = 0.0
-		self.ev_user(5.0)
-		self.ev_user(2.0)
-		self.ev_user(9.0)
+	for _c12 in range(1):
+		if ((absf(depth - (-18.0)) < 0.00001)):
+			if ((vspeed > 15.0)):
+				for _w13 in GM.with_list((self.other), self):
+					if _w13._dead:
+						continue
+					_w13.other = self
+					for _r14 in range(int((300.0))):
+						GM.vset(_w13, "v_set", (GM.f_instance_create((_w13.x + (GM.f_random(_w13.sprite_width))), (_w13.y + (GM.f_random(_w13.sprite_height))), 72.0)))
+						GM.vsetb(GM.vget(_w13, "v_set"), "direction", (GM.f_random(360.0)))
+						GM.vsetb(GM.vget(_w13, "v_set"), "speed", (GM.f_random(5.0)))
+					(GM.f_instance_destroy(_w13))
+				(GM.f_sound_play(52.0))
+				break
+			v_tilt = 0.0
+			self.ev_user(5.0)
+			self.ev_user(2.0)
+			self.ev_user(9.0)
 func ev_col_162():
 	depth = 6.0
 func ev_col_161():
@@ -438,30 +439,30 @@ func ev_col_161():
 	self.ev_user(5.0)
 	self.ev_user(9.0)
 func ev_col_121():
-	for _w13 in GM.with_list((self.other), self):
-		if _w13._dead:
+	for _w15 in GM.with_list((self.other), self):
+		if _w15._dead:
 			continue
-		_w13.other = self
-		(_w13.script_addmessage("Ladder Splatter!! +10", 65535.0, 10.0))
+		_w15.other = self
+		(_w15.script_addmessage("Ladder Splatter!! +10", 65535.0, 10.0))
 		GM.G["scenery"] = GM.G["scenery"] + 10.0
-		GM.vset(_w13, "v_wit", (GM.f_instance_create(_w13.x, _w13.y, 135.0)))
-		GM.vsetb(GM.vget(_w13, "v_wit"), "direction", (GM.vb(0.0, "direction") + 20.0))
-		GM.vsetb(GM.vget(_w13, "v_wit"), "speed", (GM.vb(0.0, "speed") / 3.0))
+		GM.vset(_w15, "v_wit", (GM.f_instance_create(_w15.x, _w15.y, 135.0)))
+		GM.vsetb(GM.vget(_w15, "v_wit"), "direction", (GM.vb(0.0, "direction") + 20.0))
+		GM.vsetb(GM.vget(_w15, "v_wit"), "speed", (GM.vb(0.0, "speed") / 3.0))
 		(GM.f_sound_play(36.0))
-		(GM.f_instance_destroy(_w13))
+		(GM.f_instance_destroy(_w15))
 func ev_col_87():
 	(GM.f_instance_create((x + 500.0), y, 140.0))
-	for _w14 in GM.with_list((self.other), self):
-		if _w14._dead:
+	for _w16 in GM.with_list((self.other), self):
+		if _w16._dead:
 			continue
-		_w14.other = self
-		GM.vset(_w14, "v_wit", (GM.f_instance_create((_w14.x + 20.0), (_w14.y + 32.0), 89.0)))
-		GM.vsetb(GM.vget(_w14, "v_wit"), "direction", (GM.vb(0.0, "direction") + 25.0))
-		GM.vsetb(GM.vget(_w14, "v_wit"), "speed", (GM.vb(0.0, "speed") / 1.3))
+		_w16.other = self
+		GM.vset(_w16, "v_wit", (GM.f_instance_create((_w16.x + 20.0), (_w16.y + 32.0), 89.0)))
+		GM.vsetb(GM.vget(_w16, "v_wit"), "direction", (GM.vb(0.0, "direction") + 25.0))
+		GM.vsetb(GM.vget(_w16, "v_wit"), "speed", (GM.vb(0.0, "speed") / 1.3))
 		(GM.f_sound_play(27.0))
-		(_w14.script_addmessage("Takin Out The Trash! +5", 65535.0, 5.0))
+		(_w16.script_addmessage("Takin Out The Trash! +5", 65535.0, 5.0))
 		GM.G["scenery"] = GM.G["scenery"] + 5.0
-		(GM.f_instance_destroy(_w14))
+		(GM.f_instance_destroy(_w16))
 func ev_col_77():
 	v_tilt = 0.0
 	self.ev_user(9.0)
@@ -472,7 +473,7 @@ func ev_col_77():
 	if ((vspeed > 0.0)):
 		if ((vspeed > 6.0)):
 			(GM.f_sound_play(20.0))
-			for _r15 in range(int((30.0))):
+			for _r17 in range(int((30.0))):
 				v_wee = (GM.f_instance_create(((x - 40.0) + (GM.f_random(80.0))), ((y + 20.0) + (GM.f_random(10.0))), 81.0))
 				GM.vsetb(v_wee, "direction", (GM.f_random(180.0)))
 				GM.vsetb(v_wee, "speed", (1.0 + (GM.f_random(16.0))))
@@ -483,7 +484,7 @@ func ev_col_77():
 		vspeed = (vspeed / 2.0)
 	vspeed = vspeed - 1.0
 func ev_col_76():
-	for _r16 in range(int(((speed / 4.0)))):
+	for _r18 in range(int(((speed / 4.0)))):
 		v_wee = (GM.f_instance_create(((x - 30.0) + (GM.f_random(60.0))), ((y + 10.0) + (GM.f_random(20.0))), 81.0))
 		GM.vsetb(v_wee, "direction", (90.0 + (GM.f_random(130.0))))
 		GM.vsetb(v_wee, "speed", (1.0 + (GM.f_random(7.0))))
@@ -495,40 +496,40 @@ func ev_col_76():
 		(GM.f_sound_loop(21.0))
 	alarm[int(6.0)] = 2.0
 func ev_col_63():
-	for _w17 in GM.with_list((self.other), self):
-		if _w17._dead:
+	for _w19 in GM.with_list((self.other), self):
+		if _w19._dead:
 			continue
-		_w17.other = self
-		for _r18 in range(int((40.0))):
-			GM.vset(_w17, "v_wee", (GM.f_instance_create(((_w17.x - 10.0) + (GM.f_random(20.0))), ((_w17.y - 20.0) + (GM.f_random(40.0))), 67.0)))
-			GM.vsetb(GM.vget(_w17, "v_wee"), "direction", (GM.f_random(360.0)))
-			GM.vsetb(GM.vget(_w17, "v_wee"), "speed", (1.0 + (GM.f_random(4.0))))
-			GM.vsetb(GM.vget(_w17, "v_wee"), "hspeed", GM.vb(GM.vget(_w17, "v_wee"), "hspeed") + (GM.vb(0.0, "hspeed") / 1.3))
-			GM.vsetb(GM.vget(_w17, "v_wee"), "vspeed", GM.vb(GM.vget(_w17, "v_wee"), "vspeed") + (GM.vb(0.0, "vspeed") / 1.3))
-		if ((_w17.vspeed > 15.0)):
-			(_w17.script_addmessage("SMASHED!!! +10", 65535.0, 30.0))
+		_w19.other = self
+		for _r20 in range(int((40.0))):
+			GM.vset(_w19, "v_wee", (GM.f_instance_create(((_w19.x - 10.0) + (GM.f_random(20.0))), ((_w19.y - 20.0) + (GM.f_random(40.0))), 67.0)))
+			GM.vsetb(GM.vget(_w19, "v_wee"), "direction", (GM.f_random(360.0)))
+			GM.vsetb(GM.vget(_w19, "v_wee"), "speed", (1.0 + (GM.f_random(4.0))))
+			GM.vsetb(GM.vget(_w19, "v_wee"), "hspeed", GM.vb(GM.vget(_w19, "v_wee"), "hspeed") + (GM.vb(0.0, "hspeed") / 1.3))
+			GM.vsetb(GM.vget(_w19, "v_wee"), "vspeed", GM.vb(GM.vget(_w19, "v_wee"), "vspeed") + (GM.vb(0.0, "vspeed") / 1.3))
+		if ((_w19.vspeed > 15.0)):
+			(_w19.script_addmessage("SMASHED!!! +10", 65535.0, 30.0))
 		else:
-			(_w17.script_addmessage("SPLAT!! +10", 65535.0, 10.0))
+			(_w19.script_addmessage("SPLAT!! +10", 65535.0, 10.0))
 		(GM.f_sound_play(15.0))
 		GM.G["people"] = GM.G["people"] + 10.0
-		GM.vset(_w17, "v_wit", (GM.f_instance_create(_w17.x, _w17.y, 66.0)))
-		GM.vsetb(GM.vget(_w17, "v_wit"), "direction", (GM.vb(0.0, "direction") + 20.0))
-		GM.vsetb(GM.vget(_w17, "v_wit"), "speed", (GM.vb(0.0, "speed") / 1.5))
+		GM.vset(_w19, "v_wit", (GM.f_instance_create(_w19.x, _w19.y, 66.0)))
+		GM.vsetb(GM.vget(_w19, "v_wit"), "direction", (GM.vb(0.0, "direction") + 20.0))
+		GM.vsetb(GM.vget(_w19, "v_wit"), "speed", (GM.vb(0.0, "speed") / 1.5))
 		(GM.f_sound_play(12.0))
-		(GM.f_instance_destroy(_w17))
+		(GM.f_instance_destroy(_w19))
 func ev_col_43():
 	if ((absf(depth - (-18.0)) < 0.00001)):
-		for _w19 in GM.with_list((self.other), self):
-			if _w19._dead:
+		for _w21 in GM.with_list((self.other), self):
+			if _w21._dead:
 				continue
-			_w19.other = self
-			GM.vset(_w19, "v_wit", (GM.f_instance_create(_w19.x, _w19.y, 56.0)))
-			GM.vsetb(GM.vget(_w19, "v_wit"), "direction", (GM.vb(0.0, "direction") + 35.0))
-			GM.vsetb(GM.vget(_w19, "v_wit"), "speed", (GM.vb(0.0, "speed") / 1.3))
+			_w21.other = self
+			GM.vset(_w21, "v_wit", (GM.f_instance_create(_w21.x, _w21.y, 56.0)))
+			GM.vsetb(GM.vget(_w21, "v_wit"), "direction", (GM.vb(0.0, "direction") + 35.0))
+			GM.vsetb(GM.vget(_w21, "v_wit"), "speed", (GM.vb(0.0, "speed") / 1.3))
 			(GM.f_sound_play(12.0))
-			(_w19.script_addmessage("Cone Crazy! +5", 65535.0, 5.0))
+			(_w21.script_addmessage("Cone Crazy! +5", 65535.0, 5.0))
 			GM.G["scenery"] = GM.G["scenery"] + 5.0
-			(GM.f_instance_destroy(_w19))
+			(GM.f_instance_destroy(_w21))
 func ev_col_35():
 	if (((y < (GM.vb(self.other, "y") + 60.0)) and (vspeed > (-1.0)))):
 		v_tilt = 0.0
@@ -616,11 +617,11 @@ func ev_mouse_51():
 				if (((absf(v_die - 0.0) < 0.00001) and (GM.vget(18.0, "v_powerups") > 0.0))):
 					(self.script_addmessage("FLAME ON +35", 32768.0, 3.0))
 					GM.vset(18.0, "v_powerups", GM.vget(18.0, "v_powerups") - 1.0)
-					for _w20 in GM.with_list((99.0), self):
-						if _w20._dead:
+					for _w22 in GM.with_list((99.0), self):
+						if _w22._dead:
 							continue
-						_w20.other = self
-						(GM.f_instance_destroy(_w20))
+						_w22.other = self
+						(GM.f_instance_destroy(_w22))
 					(GM.f_instance_create((x + 10000000.0), y, 99.0))
 func ev_mouse_50():
 	if (((absf(v_die - 0.0) < 0.00001) and (absf(v_tricky - 0.0) < 0.00001))):
@@ -637,46 +638,46 @@ func ev_mouse_50():
 						v_set = (GM.f_instance_create(v_xxx, v_yyy, 263.0))
 						GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 						GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
-						for _w21 in GM.with_list((v_set), self):
-							if _w21._dead:
+						for _w23 in GM.with_list((v_set), self):
+							if _w23._dead:
 								continue
-							_w21.other = self
-							(GM.f_motion_add(_w21, (((GM.f_point_direction(_w21.x, _w21.y, GM.mouse_x, GM.mouse_y)) - 15.0) + (GM.f_random(30.0))), (GM.f_random(20.0))))
+							_w23.other = self
+							(GM.f_motion_add(_w23, (((GM.f_point_direction(_w23.x, _w23.y, GM.mouse_x, GM.mouse_y)) - 15.0) + (GM.f_random(30.0))), (GM.f_random(20.0))))
 						v_set = (GM.f_instance_create(v_xxx, v_yyy, 20.0))
 						GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 						GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
 						GM.vsetb(v_set, "depth", (depth - 1.0))
-						for _w22 in GM.with_list((v_set), self):
-							if _w22._dead:
+						for _w24 in GM.with_list((v_set), self):
+							if _w24._dead:
 								continue
-							_w22.other = self
-							(GM.f_motion_add(_w22, (GM.f_point_direction(_w22.x, _w22.y, GM.mouse_x, GM.mouse_y)), (25.0 * GM.G["gspeed"])))
+							_w24.other = self
+							(GM.f_motion_add(_w24, (GM.f_point_direction(_w24.x, _w24.y, GM.mouse_x, GM.mouse_y)), (25.0 * GM.G["gspeed"])))
 						v_shotready = 0.0
 						alarm[int(4.0)] = 5.0
 						v_shotup = 10.0
 						alarm[int(5.0)] = 3.0
 					if ((absf(v_weaponon - 4.0) < 0.00001)):
 						(GM.f_sound_play(55.0))
-						for _r23 in range(int((4.0))):
+						for _r25 in range(int((4.0))):
 							v_set = (GM.f_instance_create(v_xxx, v_yyy, 263.0))
 							GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 							GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
-							for _w24 in GM.with_list((v_set), self):
-								if _w24._dead:
-									continue
-								_w24.other = self
-								(GM.f_motion_add(_w24, (((GM.f_point_direction(_w24.x, _w24.y, GM.mouse_x, GM.mouse_y)) - 15.0) + (GM.f_random(30.0))), (GM.f_random(15.0))))
-						(GM.f_effect_create_above(4.0, ((x - 20.0) + (GM.f_random(40.0))), ((y - 20.0) + (GM.f_random(40.0))), (GM.f_floor((GM.f_random(2.99999999)))), 8421504.0))
-						for _r25 in range(int((5.0))):
-							v_set = (GM.f_instance_create(v_xxx, v_yyy, 254.0))
-							GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
-							GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
-							GM.vsetb(v_set, "depth", (depth - 1.0))
 							for _w26 in GM.with_list((v_set), self):
 								if _w26._dead:
 									continue
 								_w26.other = self
-								(GM.f_motion_add(_w26, (((GM.f_point_direction(_w26.x, _w26.y, GM.mouse_x, GM.mouse_y)) - 15.0) + (GM.f_random(30.0))), (25.0 + (GM.f_random(5.0)))))
+								(GM.f_motion_add(_w26, (((GM.f_point_direction(_w26.x, _w26.y, GM.mouse_x, GM.mouse_y)) - 15.0) + (GM.f_random(30.0))), (GM.f_random(15.0))))
+						(GM.f_effect_create_above(4.0, ((x - 20.0) + (GM.f_random(40.0))), ((y - 20.0) + (GM.f_random(40.0))), (GM.f_floor((GM.f_random(2.99999999)))), 8421504.0))
+						for _r27 in range(int((5.0))):
+							v_set = (GM.f_instance_create(v_xxx, v_yyy, 254.0))
+							GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
+							GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
+							GM.vsetb(v_set, "depth", (depth - 1.0))
+							for _w28 in GM.with_list((v_set), self):
+								if _w28._dead:
+									continue
+								_w28.other = self
+								(GM.f_motion_add(_w28, (((GM.f_point_direction(_w28.x, _w28.y, GM.mouse_x, GM.mouse_y)) - 15.0) + (GM.f_random(30.0))), (25.0 + (GM.f_random(5.0)))))
 						v_shotready = 0.0
 						alarm[int(4.0)] = 25.0
 						v_shotup = 20.0
@@ -685,25 +686,25 @@ func ev_mouse_50():
 						if ((GM.G["bombs"] > 0.0)):
 							GM.G["bombs"] = GM.G["bombs"] - 1.0
 							(GM.f_sound_play(83.0))
-							for _r27 in range(int((25.0))):
+							for _r29 in range(int((25.0))):
 								v_set = (GM.f_instance_create(v_xxx, v_yyy, 263.0))
 								GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 								GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
-								for _w28 in GM.with_list((v_set), self):
-									if _w28._dead:
+								for _w30 in GM.with_list((v_set), self):
+									if _w30._dead:
 										continue
-									_w28.other = self
-									(GM.f_motion_add(_w28, (((GM.f_point_direction(_w28.x, _w28.y, GM.mouse_x, GM.mouse_y)) - 15.0) + (GM.f_random(30.0))), (GM.f_random(20.0))))
+									_w30.other = self
+									(GM.f_motion_add(_w30, (((GM.f_point_direction(_w30.x, _w30.y, GM.mouse_x, GM.mouse_y)) - 15.0) + (GM.f_random(30.0))), (GM.f_random(20.0))))
 							(GM.f_effect_create_above(4.0, ((x - 20.0) + (GM.f_random(40.0))), ((y - 20.0) + (GM.f_random(40.0))), (GM.f_floor((GM.f_random(2.99999999)))), 8421504.0))
 							v_set = (GM.f_instance_create(v_xxx, v_yyy, 264.0))
 							GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 							GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
 							GM.vsetb(v_set, "depth", (depth - 1.0))
-							for _w29 in GM.with_list((v_set), self):
-								if _w29._dead:
+							for _w31 in GM.with_list((v_set), self):
+								if _w31._dead:
 									continue
-								_w29.other = self
-								(GM.f_motion_add(_w29, (((GM.f_point_direction(_w29.x, _w29.y, GM.mouse_x, GM.mouse_y)) - 15.0) + (GM.f_random(30.0))), 25.0))
+								_w31.other = self
+								(GM.f_motion_add(_w31, (((GM.f_point_direction(_w31.x, _w31.y, GM.mouse_x, GM.mouse_y)) - 15.0) + (GM.f_random(30.0))), 25.0))
 							v_shotready = 0.0
 							alarm[int(4.0)] = 40.0
 							v_shotup = 30.0
@@ -718,20 +719,20 @@ func ev_mouse_50():
 						GM.vsetb(v_set, "depth", (depth - 1.0))
 						if not ((((GM.f_sound_isplaying(71.0)))) >= 0.5):
 							(GM.f_sound_play(71.0))
-						for _w30 in GM.with_list((v_set), self):
-							if _w30._dead:
+						for _w32 in GM.with_list((v_set), self):
+							if _w32._dead:
 								continue
-							_w30.other = self
-							(GM.f_motion_add(_w30, (((GM.f_point_direction(_w30.x, _w30.y, GM.mouse_x, GM.mouse_y)) - 5.0) + (GM.f_random(10.0))), (15.0 + (GM.f_random(10.0)))))
+							_w32.other = self
+							(GM.f_motion_add(_w32, (((GM.f_point_direction(_w32.x, _w32.y, GM.mouse_x, GM.mouse_y)) - 5.0) + (GM.f_random(10.0))), (15.0 + (GM.f_random(10.0)))))
 						alarm[int(4.0)] = 2.0
 func ev_other_21():
 	v_bikeon = 1.0
-	for _r31 in range(int((20.0))):
+	for _r33 in range(int((20.0))):
 		(GM.f_effect_create_above(4.0, ((x - 20.0) + (GM.f_random(40.0))), ((y - 20.0) + (GM.f_random(40.0))), (GM.f_floor((GM.f_random(2.99999999)))), 8421504.0))
 func ev_other_20():
 	v_bikeon = 2.0
 	v_shocks = 12.0
-	for _r32 in range(int((20.0))):
+	for _r34 in range(int((20.0))):
 		(GM.f_effect_create_above(4.0, ((x - 20.0) + (GM.f_random(40.0))), ((y - 20.0) + (GM.f_random(40.0))), (GM.f_floor((GM.f_random(2.99999999)))), 8421504.0))
 func ev_other_19():
 	if ((v_flips > ((((360.0 * 9.0)) - 90.0)))):
@@ -830,11 +831,11 @@ func ev_other_19():
 		GM.health = 100.0
 	if ((absf(v_tricky - 1.0) < 0.00001)):
 		self.ev_user(3.0)
-	for _w33 in GM.with_list((228.0), self):
-		if _w33._dead:
+	for _w35 in GM.with_list((228.0), self):
+		if _w35._dead:
 			continue
-		_w33.other = self
-		(GM.f_instance_destroy(_w33))
+		_w35.other = self
+		(GM.f_instance_destroy(_w35))
 func ev_other_18():
 	if ((absf(v_die - 0.0) < 0.00001)):
 		if ((not (((GM.f_place_meeting(self, x, (y + 8.0), 1.0))) >= 0.5) or (absf(v_tilt - 666.0) < 0.00001))):
@@ -884,13 +885,13 @@ func ev_other_16():
 func ev_other_15():
 	if ((vspeed > 0.0)):
 		if ((vspeed > (10.0 * GM.G["gspeed"]))):
-			for _r34 in range(int((5.0))):
+			for _r36 in range(int((5.0))):
 				(GM.f_effect_create_above(4.0, ((x - 20.0) + (GM.f_random(40.0))), ((y - 20.0) + (GM.f_random(40.0))), (GM.f_floor((GM.f_random(2.99999999)))), 8421504.0))
 		if ((vspeed > (20.0 * GM.G["gspeed"]))):
 			(GM.f_instance_create((x + 500.0), y, 140.0))
 			(GM.f_sound_play(9.0))
 			(GM.f_sound_play(10.0))
-			for _r35 in range(int((20.0))):
+			for _r37 in range(int((20.0))):
 				(GM.f_effect_create_above(4.0, ((x - 20.0) + (GM.f_random(40.0))), ((y - 20.0) + (GM.f_random(40.0))), (GM.f_floor((GM.f_random(2.99999999)))), 8421504.0))
 		if ((vspeed > (4.0 * GM.G["gspeed"]))):
 			v_shocks = 12.0
@@ -936,19 +937,19 @@ func ev_other_13():
 	GM.vset(v_wee, "v_offsetx", v_offsetx)
 	GM.vset(v_wee, "v_offsety", v_offsety)
 	if ((absf((GM.f_instance_number(95.0)) - 0.0) < 0.00001)):
-		for _w36 in GM.with_list((v_wee), self):
-			if _w36._dead:
+		for _w38 in GM.with_list((v_wee), self):
+			if _w38._dead:
 				continue
-			_w36.other = self
-			(GM.f_motion_add(_w36, (GM.f_random(360.0)), (10.0 + (GM.f_random(3.0)))))
+			_w38.other = self
+			(GM.f_motion_add(_w38, (GM.f_random(360.0)), (10.0 + (GM.f_random(3.0)))))
 	else:
-		for _w37 in GM.with_list((95.0), self):
-			if _w37._dead:
+		for _w39 in GM.with_list((95.0), self):
+			if _w39._dead:
 				continue
-			_w37.other = self
-			(GM.f_instance_destroy(_w37))
+			_w39.other = self
+			(GM.f_instance_destroy(_w39))
 		v_tricky = 0.0
-	for _r38 in range(int((50.0))):
+	for _r40 in range(int((50.0))):
 		v_set = (GM.f_instance_create(((x - 40.0) + (GM.f_random(80.0))), ((y - 40.0) + (GM.f_random(80.0))), 249.0))
 		GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 		GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
@@ -987,7 +988,7 @@ func ev_other_10():
 		if (((((v_tilt > 0.0) and (direction > 90.0)) and (v_tilt < 90.0)) and (direction < (360.0 - 15.0)))):
 			(GM.f_sound_play(9.0))
 			(GM.f_instance_create((x + 500.0), y, 138.0))
-			for _r39 in range(int((20.0))):
+			for _r41 in range(int((20.0))):
 				(GM.f_effect_create_above(4.0, ((x - 20.0) + (GM.f_random(40.0))), ((y - 20.0) + (GM.f_random(40.0))), (GM.f_floor((GM.f_random(2.99999999)))), 8421504.0))
 			speed = (speed / 1.5)
 	if ((vspeed > 6.0)):

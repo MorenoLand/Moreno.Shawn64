@@ -6,41 +6,41 @@ func ev_step():
 	if ((v_targethit > 5.0)):
 		GM.G["j4var11"] = GM.G["j4var11"] + 100.0
 		(GM.f_sound_play(224.0))
-		for _w462 in GM.with_list((796.0), self):
-			if _w462._dead:
+		for _w491 in GM.with_list((796.0), self):
+			if _w491._dead:
 				continue
-			_w462.other = self
-			(GM.f_instance_destroy(_w462))
-		for _w463 in GM.with_list((680.0), self):
-			if _w463._dead:
+			_w491.other = self
+			(GM.f_instance_destroy(_w491))
+		for _w492 in GM.with_list((680.0), self):
+			if _w492._dead:
 				continue
-			_w463.other = self
-			(GM.f_instance_destroy(_w463))
-		for _w464 in GM.with_list((669.0), self):
-			if _w464._dead:
+			_w492.other = self
+			(GM.f_instance_destroy(_w492))
+		for _w493 in GM.with_list((669.0), self):
+			if _w493._dead:
 				continue
-			_w464.other = self
-			(GM.f_instance_create(_w464.x, _w464.y, 798.0))
-		for _w465 in GM.with_list((669.0), self):
-			if _w465._dead:
+			_w493.other = self
+			(GM.f_instance_create(_w493.x, _w493.y, 798.0))
+		for _w494 in GM.with_list((669.0), self):
+			if _w494._dead:
 				continue
-			_w465.other = self
-			(GM.f_instance_destroy(_w465))
-		for _w466 in GM.with_list((800.0), self):
-			if _w466._dead:
+			_w494.other = self
+			(GM.f_instance_destroy(_w494))
+		for _w495 in GM.with_list((800.0), self):
+			if _w495._dead:
 				continue
-			_w466.other = self
-			(GM.f_instance_destroy(_w466))
-		for _w467 in GM.with_list((801.0), self):
-			if _w467._dead:
+			_w495.other = self
+			(GM.f_instance_destroy(_w495))
+		for _w496 in GM.with_list((801.0), self):
+			if _w496._dead:
 				continue
-			_w467.other = self
-			(GM.f_instance_destroy(_w467))
-		for _w468 in GM.with_list((794.0), self):
-			if _w468._dead:
+			_w496.other = self
+			(GM.f_instance_destroy(_w496))
+		for _w497 in GM.with_list((794.0), self):
+			if _w497._dead:
 				continue
-			_w468.other = self
-			(GM.f_instance_destroy(_w468))
+			_w497.other = self
+			(GM.f_instance_destroy(_w497))
 		(GM.f_instance_destroy(self))
 func ev_draw():
 	(GM.f_action_draw_font("Times New Roman", 36.0, 0.0, 0.0))

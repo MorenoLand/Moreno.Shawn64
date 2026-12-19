@@ -4,17 +4,17 @@ func ev_create():
 	alarm[int(0.0)] = 5.0
 	v_holdit = GM.vget(7.0, "v_myhealth")
 func ev_destroy():
-	for _w753 in GM.with_list((725.0), self):
-		if _w753._dead:
+	for _w787 in GM.with_list((725.0), self):
+		if _w787._dead:
 			continue
-		_w753.other = self
-		(GM.f_instance_destroy(_w753))
+		_w787.other = self
+		(GM.f_instance_destroy(_w787))
 func ev_alarm_0():
-	for _w754 in GM.with_list((680.0), self):
-		if _w754._dead:
+	for _w788 in GM.with_list((680.0), self):
+		if _w788._dead:
 			continue
-		_w754.other = self
-		_w754.ev_user(0.0)
+		_w788.other = self
+		_w788.ev_user(0.0)
 func ev_step():
 	GM.vset(7.0, "v_myhealth", v_holdit)
 	if (((GM.f_instance_number(998.0)) < 2.0)):

@@ -9,31 +9,31 @@ func ev_alarm_0():
 func ev_col_273():
 	pass
 func ev_col_246():
-	for _r40 in range(int((5.0))):
-		(GM.f_instance_create(x, y, 93.0))
-	(GM.f_sound_play(6.0))
-	(GM.f_instance_destroy(self))
-func ev_col_209():
-	for _r41 in range(int((5.0))):
-		(GM.f_instance_create(x, y, 93.0))
-	(GM.f_sound_play(6.0))
-	(GM.f_instance_destroy(self))
-func ev_col_207():
 	for _r42 in range(int((5.0))):
 		(GM.f_instance_create(x, y, 93.0))
 	(GM.f_sound_play(6.0))
 	(GM.f_instance_destroy(self))
+func ev_col_209():
+	for _r43 in range(int((5.0))):
+		(GM.f_instance_create(x, y, 93.0))
+	(GM.f_sound_play(6.0))
+	(GM.f_instance_destroy(self))
+func ev_col_207():
+	for _r44 in range(int((5.0))):
+		(GM.f_instance_create(x, y, 93.0))
+	(GM.f_sound_play(6.0))
+	(GM.f_instance_destroy(self))
 func ev_col_206():
-	for _w43 in GM.with_list((self.other), self):
-		if _w43._dead:
+	for _w45 in GM.with_list((self.other), self):
+		if _w45._dead:
 			continue
-		_w43.other = self
-		(GM.f_instance_destroy(_w43))
+		_w45.other = self
+		(GM.f_instance_destroy(_w45))
 	(GM.f_sound_play(41.0))
 	(GM.f_instance_destroy(self))
 func ev_col_197():
 	if ((absf(GM.vget(self.other, "v_die") - 0.0) < 0.00001)):
-		for _r44 in range(int((5.0))):
+		for _r46 in range(int((5.0))):
 			(GM.f_instance_create(x, y, 93.0))
 		(GM.f_sound_play(6.0))
 		(GM.f_instance_destroy(self))
@@ -44,7 +44,7 @@ func ev_col_76():
 	if ((absf(depth - 5.0) >= 0.00001)):
 		speed = (speed / 2.0)
 		(GM.f_sound_play(20.0))
-		for _r45 in range(int((10.0))):
+		for _r47 in range(int((10.0))):
 			v_wee = (GM.f_instance_create(((x - 40.0) + (GM.f_random(80.0))), ((y + 20.0) + (GM.f_random(10.0))), 81.0))
 			GM.vsetb(v_wee, "direction", (80.0 + (GM.f_random(40.0))))
 			GM.vsetb(v_wee, "speed", (1.0 + (GM.f_random(7.0))))

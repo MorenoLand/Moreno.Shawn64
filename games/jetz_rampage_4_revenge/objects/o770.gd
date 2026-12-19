@@ -30,11 +30,11 @@ func ev_create():
 	if ((hspeed < 0.0)):
 		GM.vsetb(v_otherz, "image_single", 1.0)
 func ev_destroy():
-	for _w440 in GM.with_list((v_otherz), self):
-		if _w440._dead:
+	for _w465 in GM.with_list((v_otherz), self):
+		if _w465._dead:
 			continue
-		_w440.other = self
-		(GM.f_instance_destroy(_w440))
+		_w465.other = self
+		(GM.f_instance_destroy(_w465))
 func ev_alarm_1():
 	(GM.f_instance_destroy(self))
 func ev_alarm_0():
@@ -64,9 +64,9 @@ func ev_col_656():
 func ev_col_502():
 	if ((absf(gravity - 0.0) < 0.00001)):
 		(GM.f_sound_play(128.0))
-		for _r441 in range(int((3.0))):
+		for _r466 in range(int((3.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-		for _r442 in range(int((2.0))):
+		for _r467 in range(int((2.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 637.0))
 		v_mypower = v_mypower - 1.0
 		if ((v_mypower < 1.0)):
@@ -86,9 +86,9 @@ func ev_col_489():
 	if ((GM.vb(self.other, "y") > 100.0)):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 772.0))
 		if ((vspeed > 4.0)):
-			for _r443 in range(int((25.0))):
+			for _r468 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-			for _r444 in range(int((25.0))):
+			for _r469 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 637.0))
 			(GM.f_sound_play(129.0))
 			friction = 0.3
@@ -102,9 +102,9 @@ func ev_other_10():
 	if ((absf((GM.f_instance_number(791.0)) - 0.0) < 0.00001)):
 		(GM.f_sound_stop(222.0))
 	(GM.f_instance_create(x, y, 498.0))
-	for _r445 in range(int((55.0))):
+	for _r470 in range(int((55.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-	for _r446 in range(int((40.0))):
+	for _r471 in range(int((40.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 637.0))
 	(GM.f_sound_play(170.0))
 	gravity = 0.6

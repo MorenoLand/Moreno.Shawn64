@@ -1,7 +1,6 @@
 extends "res://games/bounty_hunter_sx/scripts.gd"
 var v_bb = 0.0
 var v_exploding = 0.0
-var v_image_single = 0.0
 var v_movement = 0.0
 var v_myAcceleration = 0.0
 var v_myArmor = 0.0
@@ -10,7 +9,7 @@ var v_myTopSpeed = 0.0
 var v_my_direction = 0.0
 func ev_create():
 	v_bb = 1.0
-	v_image_single = GM.G["aaa"]
+	image_single = GM.G["aaa"]
 	v_my_direction = GM.G["bbb"]
 	v_myAcceleration = 0.5
 	v_myTopSpeed = 15.0
@@ -382,22 +381,22 @@ func ev_draw():
 	GM.background_hspeed[int(2.0)] = (hspeed / 4.0)
 	GM.background_vspeed[int(2.0)] = (vspeed / 4.0)
 	if ((GM.G["mycolor"] == "blue")):
-		(GM.f_draw_sprite(482.0, v_image_single, x, y))
+		(GM.f_draw_sprite(482.0, image_single, x, y))
 	else:
 		if ((GM.G["mycolor"] == "yellow")):
-			(GM.f_draw_sprite(1065.0, v_image_single, x, y))
+			(GM.f_draw_sprite(1065.0, image_single, x, y))
 		else:
 			if ((GM.G["mycolor"] == "red")):
-				(GM.f_draw_sprite(1064.0, v_image_single, x, y))
+				(GM.f_draw_sprite(1064.0, image_single, x, y))
 			else:
 				if ((GM.G["mycolor"] == "silvery")):
-					(GM.f_draw_sprite(1067.0, v_image_single, x, y))
+					(GM.f_draw_sprite(1067.0, image_single, x, y))
 				else:
 					if ((GM.G["mycolor"] == "green")):
-						(GM.f_draw_sprite(1066.0, v_image_single, x, y))
+						(GM.f_draw_sprite(1066.0, image_single, x, y))
 					else:
 						if ((GM.G["mycolor"] == "purple")):
-							(GM.f_draw_sprite(1141.0, v_image_single, x, y))
+							(GM.f_draw_sprite(1141.0, image_single, x, y))
 	if (((absf((GM.f_instance_number(1204.0)) - 1.0) < 0.00001))):
 		if ((absf(GM.room - 30.0) < 0.00001)):
 			if (((GM.f_distance_to_point(self, (GM.vb(1134.0, "x") + (GM.vb(1134.0, "sprite_width") / 2.0)), (GM.vb(1134.0, "y") + (GM.vb(1134.0, "sprite_height") / 2.0)))) < 768.0)):

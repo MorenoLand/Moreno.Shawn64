@@ -12,21 +12,21 @@ func ev_col_489():
 func ev_col_7():
 	GM.G["j4var11"] = GM.G["j4var11"] + 100.0
 	(GM.f_sound_play(224.0))
-	for _w479 in GM.with_list((680.0), self):
-		if _w479._dead:
+	for _w508 in GM.with_list((680.0), self):
+		if _w508._dead:
 			continue
-		_w479.other = self
-		_w479.ev_user(0.0)
-	for _w480 in GM.with_list((676.0), self):
-		if _w480._dead:
+		_w508.other = self
+		_w508.ev_user(0.0)
+	for _w509 in GM.with_list((676.0), self):
+		if _w509._dead:
 			continue
-		_w480.other = self
-		(GM.f_instance_destroy(_w480))
-		(GM.f_instance_create(_w480.x, _w480.y, 989.0))
+		_w509.other = self
+		(GM.f_instance_destroy(_w509))
+		(GM.f_instance_create(_w509.x, _w509.y, 989.0))
 	(GM.f_instance_destroy(self))
 func ev_other_0():
-	for _w481 in GM.with_list((680.0), self):
-		if _w481._dead:
+	for _w510 in GM.with_list((680.0), self):
+		if _w510._dead:
 			continue
-		_w481.other = self
-		_w481.ev_user(0.0)
+		_w510.other = self
+		_w510.ev_user(0.0)

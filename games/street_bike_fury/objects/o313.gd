@@ -14,24 +14,24 @@ func ev_col_0():
 	if ((absf(GM.vb(self.other, "depth") - (-18.0)) < 0.00001)):
 		if ((absf(GM.vget(self.other, "v_die") - 0.0) < 0.00001)):
 			(self.script_addtrick("KILL HIM BEFORE YOU BURN!", 0.0, 0.0))
-			for _w139 in GM.with_list((312.0), self):
-				if _w139._dead:
+			for _w147 in GM.with_list((312.0), self):
+				if _w147._dead:
 					continue
-				_w139.other = self
-				GM.vset(_w139, "v_flametime", GM.vget(_w139, "v_flametime") - 0.13)
-				_w139.alarm[int(10.0)] = 80.0
-				if ((GM.vget(_w139, "v_flametime") < 0.0)):
-					for _w140 in GM.with_list((0.0), _w139):
-						if _w140._dead:
+				_w147.other = self
+				GM.vset(_w147, "v_flametime", GM.vget(_w147, "v_flametime") - 0.13)
+				_w147.alarm[int(10.0)] = 80.0
+				if ((GM.vget(_w147, "v_flametime") < 0.0)):
+					for _w148 in GM.with_list((0.0), _w147):
+						if _w148._dead:
 							continue
-						_w140.other = _w139
-						GM.vset(_w140, "v_this", (GM.f_floor((GM.f_random(2.0)))))
-						if (GM.eq(GM.vget(_w140, "v_this"), 0.0)):
-							GM.vset(_w140, "v_this", (GM.f_instance_create(_w140.x, _w140.y, 97.0)))
-							GM.vsetb(GM.vget(_w140, "v_this"), "hspeed", ((GM.vb(_w140.other, "hspeed") - 10.0) + (GM.f_random(20.0))))
-							GM.vsetb(GM.vget(_w140, "v_this"), "vspeed", ((GM.vb(_w140.other, "vspeed") - 10.0) + (GM.f_random(20.0))))
-						GM.vset(_w140, "v_damaged", (-1.0))
-						_w140.alarm[int(10.0)] = 20.0
+						_w148.other = _w147
+						GM.vset(_w148, "v_this", (GM.f_floor((GM.f_random(2.0)))))
+						if (GM.eq(GM.vget(_w148, "v_this"), 0.0)):
+							GM.vset(_w148, "v_this", (GM.f_instance_create(_w148.x, _w148.y, 97.0)))
+							GM.vsetb(GM.vget(_w148, "v_this"), "hspeed", ((GM.vb(_w148.other, "hspeed") - 10.0) + (GM.f_random(20.0))))
+							GM.vsetb(GM.vget(_w148, "v_this"), "vspeed", ((GM.vb(_w148.other, "vspeed") - 10.0) + (GM.f_random(20.0))))
+						GM.vset(_w148, "v_damaged", (-1.0))
+						_w148.alarm[int(10.0)] = 20.0
 						GM.health = GM.health - 0.1
 			(GM.f_instance_destroy(self))
 func ev_draw():

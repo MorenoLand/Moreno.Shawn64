@@ -1,6 +1,5 @@
 extends "res://games/bounty_hunter_sx/scripts.gd"
 var v_brush_color = 0.0
-var v_image_single = 0.0
 var v_my_direction = 0.0
 var v_myhealth = 0.0
 var v_myhealths = 0.0
@@ -23,7 +22,7 @@ func ev_step():
 		(GM.f_motion_add(self, v_my_direction, 0.5))
 		speed = (GM.f_min(speed, 10.0))
 		if (((GM.f_distance_to_object(self, 482.0)) > 510.0)):
-			v_image_single = (direction / 11.25)
+			image_single = (direction / 11.25)
 			(GM.f_instance_change(self, 1084.0, 0.0))
 	if (((absf(v_shoot - 1.0) < 0.00001))):
 		if ((((GM.f_random(12.0)) < 1.0))):

@@ -68,56 +68,56 @@ func ev_create():
 	(GM.f_action_move(self, "001000000", 0.01, 0.0))
 	friction = 0.1
 func ev_destroy():
-	for _w256 in GM.with_list((102.0), self):
-		if _w256._dead:
+	for _w282 in GM.with_list((102.0), self):
+		if _w282._dead:
 			continue
-		_w256.other = self
-		(GM.f_instance_destroy(_w256))
-	for _w257 in GM.with_list((137.0), self):
-		if _w257._dead:
+		_w282.other = self
+		(GM.f_instance_destroy(_w282))
+	for _w283 in GM.with_list((137.0), self):
+		if _w283._dead:
 			continue
-		_w257.other = self
-		(GM.f_instance_destroy(_w257))
-	for _w258 in GM.with_list((128.0), self):
-		if _w258._dead:
+		_w283.other = self
+		(GM.f_instance_destroy(_w283))
+	for _w284 in GM.with_list((128.0), self):
+		if _w284._dead:
 			continue
-		_w258.other = self
-		(GM.f_instance_destroy(_w258))
-	for _w259 in GM.with_list((178.0), self):
-		if _w259._dead:
+		_w284.other = self
+		(GM.f_instance_destroy(_w284))
+	for _w285 in GM.with_list((178.0), self):
+		if _w285._dead:
 			continue
-		_w259.other = self
-		(GM.f_instance_destroy(_w259))
-	for _w260 in GM.with_list((71.0), self):
-		if _w260._dead:
+		_w285.other = self
+		(GM.f_instance_destroy(_w285))
+	for _w286 in GM.with_list((71.0), self):
+		if _w286._dead:
 			continue
-		_w260.other = self
-		(GM.f_instance_destroy(_w260))
-	for _w261 in GM.with_list((142.0), self):
-		if _w261._dead:
+		_w286.other = self
+		(GM.f_instance_destroy(_w286))
+	for _w287 in GM.with_list((142.0), self):
+		if _w287._dead:
 			continue
-		_w261.other = self
-		(GM.f_instance_destroy(_w261))
-	for _w262 in GM.with_list((120.0), self):
-		if _w262._dead:
+		_w287.other = self
+		(GM.f_instance_destroy(_w287))
+	for _w288 in GM.with_list((120.0), self):
+		if _w288._dead:
 			continue
-		_w262.other = self
-		(GM.f_instance_destroy(_w262))
-	for _w263 in GM.with_list((114.0), self):
-		if _w263._dead:
+		_w288.other = self
+		(GM.f_instance_destroy(_w288))
+	for _w289 in GM.with_list((114.0), self):
+		if _w289._dead:
 			continue
-		_w263.other = self
-		(GM.f_instance_destroy(_w263))
-	for _w264 in GM.with_list((115.0), self):
-		if _w264._dead:
+		_w289.other = self
+		(GM.f_instance_destroy(_w289))
+	for _w290 in GM.with_list((115.0), self):
+		if _w290._dead:
 			continue
-		_w264.other = self
-		(GM.f_instance_destroy(_w264))
-	for _w265 in GM.with_list((93.0), self):
-		if _w265._dead:
+		_w290.other = self
+		(GM.f_instance_destroy(_w290))
+	for _w291 in GM.with_list((93.0), self):
+		if _w291._dead:
 			continue
-		_w265.other = self
-		(GM.f_instance_destroy(_w265))
+		_w291.other = self
+		(GM.f_instance_destroy(_w291))
 func ev_step():
 	if (((GM.G["poo"] > 99.0))):
 		if (((absf(v_doitonce - 1.0) < 0.00001))):
@@ -136,24 +136,24 @@ func ev_step():
 		v_guyleft = 1.0
 	if (((speed > 16.0))):
 		speed = 16.0
-	for _r266 in range(int((10.0))):
+	for _r292 in range(int((10.0))):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 3.0))
 func ev_col_200():
 	v_watergun = 1.0
 	(GM.f_sound_play(14.0))
-	for _w267 in GM.with_list((self.other), self):
-		if _w267._dead:
+	for _w293 in GM.with_list((self.other), self):
+		if _w293._dead:
 			continue
-		_w267.other = self
-		(GM.f_instance_destroy(_w267))
+		_w293.other = self
+		(GM.f_instance_destroy(_w293))
 func ev_col_199():
 	v_bazooka = 1.0
 	(GM.f_sound_play(14.0))
-	for _w268 in GM.with_list((self.other), self):
-		if _w268._dead:
+	for _w294 in GM.with_list((self.other), self):
+		if _w294._dead:
 			continue
-		_w268.other = self
-		(GM.f_instance_destroy(_w268))
+		_w294.other = self
+		(GM.f_instance_destroy(_w294))
 func ev_col_165():
 	v_flames = 1.0
 func ev_col_103():
@@ -164,7 +164,7 @@ func ev_col_103():
 func ev_key_40():
 	if (((absf(v_start - 1.0) < 0.00001))):
 		(GM.f_motion_add(self, 270.0, 0.6))
-		for _r269 in range(int((10.0))):
+		for _r295 in range(int((10.0))):
 			(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 4.0))
 func ev_key_39():
 	if (((absf(v_start - 1.0) < 0.00001))):
@@ -173,7 +173,7 @@ func ev_key_39():
 func ev_key_38():
 	if (((absf(v_start - 1.0) < 0.00001))):
 		(GM.f_motion_add(self, 90.0, 0.6))
-		for _r270 in range(int((10.0))):
+		for _r296 in range(int((10.0))):
 			(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 3.0))
 func ev_key_37():
 	if (((absf(v_start - 1.0) < 0.00001))):

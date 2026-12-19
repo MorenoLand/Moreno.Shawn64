@@ -14,7 +14,7 @@ func ev_create():
 	y = (GM.view_yview[0] + (GM.f_random((GM.view_hview[0] - 200.0))))
 func ev_col_0():
 	if ((absf(GM.vb(self.other, "depth") - (-18.0)) < 0.00001)):
-		for _r51 in range(int((30.0))):
+		for _r55 in range(int((30.0))):
 			v_wee = (GM.f_instance_create(x, y, 62.0))
 			GM.vsetb(v_wee, "hspeed", GM.vb(v_wee, "hspeed") + (GM.vb(0.0, "hspeed") / 2.0))
 			GM.vsetb(v_wee, "vspeed", GM.vb(v_wee, "vspeed") + (GM.vb(0.0, "vspeed") / 2.0))

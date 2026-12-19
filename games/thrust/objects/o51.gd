@@ -4,17 +4,17 @@ func ev_create():
 func ev_alarm_0():
 	alarm[int(0.0)] = 450.0
 	(GM.f_sound_play(12.0))
-	for _w21 in GM.with_list((0.0), self):
-		if _w21._dead:
+	for _w26 in GM.with_list((0.0), self):
+		if _w26._dead:
 			continue
-		_w21.other = self
-		if ((absf(_w21.gravity_direction - 270.0) < 0.00001)):
+		_w26.other = self
+		if ((absf(_w26.gravity_direction - 270.0) < 0.00001)):
 			(GM.f_screen_gamma((-0.2), (-0.2), 0.2))
-			_w21.gravity_direction = 90.0
+			_w26.gravity_direction = 90.0
 		else:
-			if ((absf(_w21.gravity_direction - 90.0) < 0.00001)):
+			if ((absf(_w26.gravity_direction - 90.0) < 0.00001)):
 				(GM.f_screen_gamma(0.0, 0.0, 0.0))
-				_w21.gravity_direction = 270.0
+				_w26.gravity_direction = 270.0
 func ev_draw():
 	GM.font_align = 1.0
 	(GM.f_action_draw_font("Impact", 20.0, 0.0, 0.0))

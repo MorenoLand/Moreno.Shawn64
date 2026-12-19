@@ -8,11 +8,11 @@ func ev_destroy():
 	GM.view_hborder[0] = (400.0 - 33.0)
 	GM.view_vborder[0] = (300.0 - 33.0)
 	GM.view_object[int(0.0)] = 7.0
-	for _w623 in GM.with_list((981.0), self):
-		if _w623._dead:
+	for _w652 in GM.with_list((981.0), self):
+		if _w652._dead:
 			continue
-		_w623.other = self
-		(GM.f_instance_destroy(_w623))
+		_w652.other = self
+		(GM.f_instance_destroy(_w652))
 func ev_stepend():
 	x = (GM.mouse_x - 20.0)
 	y = (GM.mouse_y - 20.0)

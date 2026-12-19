@@ -23,19 +23,19 @@ var v_woot2 = 0.0
 var v_woot3 = 0.0
 var v_wow = 0.0
 func ev_create():
-	for _r631 in range(int((2.0))):
+	for _r660 in range(int((2.0))):
 		(GM.f_instance_create(0.0, 0.0, 1152.0))
-	for _r632 in range(int((2.0))):
+	for _r661 in range(int((2.0))):
 		(GM.f_instance_create(0.0, 0.0, 1153.0))
-	for _r633 in range(int((2.0))):
+	for _r662 in range(int((2.0))):
 		(GM.f_instance_create(0.0, 0.0, 1154.0))
-	for _r634 in range(int((2.0))):
+	for _r663 in range(int((2.0))):
 		(GM.f_instance_create(0.0, 0.0, 1155.0))
-	for _r635 in range(int((2.0))):
+	for _r664 in range(int((2.0))):
 		(GM.f_instance_create(0.0, 0.0, 1157.0))
-	for _r636 in range(int((2.0))):
+	for _r665 in range(int((2.0))):
 		(GM.f_instance_create(0.0, 0.0, 1158.0))
-	for _r637 in range(int((2.0))):
+	for _r666 in range(int((2.0))):
 		(GM.f_instance_create(0.0, 0.0, 1159.0))
 	(GM.f_sound_loop(229.0))
 	GM.view_object[int(0.0)] = 979.0
@@ -96,7 +96,7 @@ func ev_col_962():
 		(GM.f_sound_play(144.0))
 	(GM.f_move_bounce_solid(self, 0.0))
 func ev_col_656():
-	for _r638 in range(int((4.0))):
+	for _r667 in range(int((4.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
 	v_fluh = GM.vget(self.other, "v_wooper")
 	direction = ((GM.f_point_direction((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), GM.vb(v_fluh, "x"), GM.vb(v_fluh, "y"))) - 180.0)
@@ -156,7 +156,7 @@ func ev_key_17():
 					else:
 						v_woot = (GM.f_instance_create(((x + 21.0) + 36.0), ((y - 3.0) + 23.0), 1137.0))
 						v_movenow = 0.0
-					for _r639 in range(int((10.0))):
+					for _r668 in range(int((10.0))):
 						v_woot2 = (GM.f_instance_create((GM.vb(v_woot, "x") + (GM.vb(v_woot, "sprite_width") / 2.0)), (GM.vb(v_woot, "y") + (GM.vb(v_woot, "sprite_height") / 2.0)), 490.0))
 						GM.vsetb(v_woot2, "hspeed", GM.vb(v_woot2, "hspeed") + hspeed)
 						GM.vsetb(v_woot2, "vspeed", GM.vb(v_woot2, "vspeed") + vspeed)
@@ -167,7 +167,7 @@ func ev_key_17():
 					else:
 						v_woot = (GM.f_instance_create(((x - 6.0) + 0.0), ((y - 3.0) + 23.0), 1137.0))
 						v_movenow = 0.0
-					for _r640 in range(int((10.0))):
+					for _r669 in range(int((10.0))):
 						v_woot2 = (GM.f_instance_create((GM.vb(v_woot, "x") + (GM.vb(v_woot, "sprite_width") / 2.0)), (GM.vb(v_woot, "y") + (GM.vb(v_woot, "sprite_height") / 2.0)), 490.0))
 						GM.vsetb(v_woot2, "hspeed", GM.vb(v_woot2, "hspeed") + hspeed)
 						GM.vsetb(v_woot2, "vspeed", GM.vb(v_woot2, "vspeed") + vspeed)
@@ -200,7 +200,7 @@ func ev_key_17():
 				v_shotready = 0.0
 				alarm[int(0.0)] = 3.0
 			if ((absf(v_weapon - 8.0) < 0.00001)):
-				for _r641 in range(int((3.0))):
+				for _r670 in range(int((3.0))):
 					if ((absf(v_guyright - 1.0) < 0.00001)):
 						v_woot = (GM.f_instance_create(((x + 21.0) + 51.0), ((y - 3.0) + 25.0), 1142.0))
 					else:
@@ -210,14 +210,14 @@ func ev_key_17():
 			if ((absf(v_weapon - 13.0) < 0.00001)):
 				if ((absf(v_guyright - 1.0) < 0.00001)):
 					(GM.f_motion_add(self, 180.0, 2.0))
-					for _r642 in range(int((20.0))):
+					for _r671 in range(int((20.0))):
 						(GM.f_instance_create(((x + 21.0) + 51.0), ((y - 3.0) + 25.0), 1142.0))
-					for _r643 in range(int((4.0))):
+					for _r672 in range(int((4.0))):
 						(GM.f_instance_create(((x + 21.0) + 51.0), ((y - 3.0) + 25.0), 490.0))
 				else:
-					for _r644 in range(int((20.0))):
+					for _r673 in range(int((20.0))):
 						(GM.f_instance_create(((x - 6.0) + 0.0), ((y - 3.0) + 25.0), 1142.0))
-					for _r645 in range(int((4.0))):
+					for _r674 in range(int((4.0))):
 						(GM.f_instance_create(((x - 6.0) + 0.0), ((y - 3.0) + 25.0), 490.0))
 					(GM.f_motion_add(self, 0.0, 2.0))
 				v_shotready = 0.0
@@ -226,11 +226,11 @@ func ev_key_17():
 				alarm[int(0.0)] = 1.0
 func ev_other_10():
 	(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 722.0))
-	for _r646 in range(int((45.0))):
+	for _r675 in range(int((45.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
-	for _r647 in range(int((45.0))):
+	for _r676 in range(int((45.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-	for _r648 in range(int((46.0))):
+	for _r677 in range(int((46.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 717.0))
 	GM.G["j4var25"] = GM.G["j4var25"] + 1.0
 	(GM.f_instance_create(x, y, 901.0))

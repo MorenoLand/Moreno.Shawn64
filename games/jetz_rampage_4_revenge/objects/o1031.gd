@@ -24,11 +24,11 @@ func ev_step():
 			(GM.f_instance_create((x + 7.0), (y + 31.0), 691.0))
 func ev_col_656():
 	if (((GM.f_instance_number(1035.0)) > 0.0)):
-		for _w687 in GM.with_list((680.0), self):
-			if _w687._dead:
+		for _w716 in GM.with_list((680.0), self):
+			if _w716._dead:
 				continue
-			_w687.other = self
-			_w687.ev_user(0.0)
+			_w716.other = self
+			_w716.ev_user(0.0)
 func ev_col_7():
 	if (((absf((GM.f_instance_number(774.0)) - 0.0) < 0.00001) and (absf((GM.f_instance_number(680.0)) - 0.0) < 0.00001))):
 		(GM.f_instance_create(x, y, 774.0))

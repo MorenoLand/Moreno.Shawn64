@@ -7,21 +7,21 @@ func ev_create():
 func ev_step():
 	if (((v_sawed > 99.0))):
 		(self.script_missionscript(0.0, 0.0, 0.0, 0.0, 0.0))
-		for _w292 in GM.with_list((158.0), self):
-			if _w292._dead:
+		for _w308 in GM.with_list((158.0), self):
+			if _w308._dead:
 				continue
-			_w292.other = self
-			(GM.f_instance_create((_w292.x + 0.0), (_w292.y + 0.0), 217.0))
-		for _w293 in GM.with_list((170.0), self):
-			if _w293._dead:
+			_w308.other = self
+			(GM.f_instance_create((_w308.x + 0.0), (_w308.y + 0.0), 217.0))
+		for _w309 in GM.with_list((170.0), self):
+			if _w309._dead:
 				continue
-			_w293.other = self
-			(GM.f_instance_destroy(_w293))
-		for _w294 in GM.with_list((158.0), self):
-			if _w294._dead:
+			_w309.other = self
+			(GM.f_instance_destroy(_w309))
+		for _w310 in GM.with_list((158.0), self):
+			if _w310._dead:
 				continue
-			_w294.other = self
-			(GM.f_instance_destroy(_w294))
+			_w310.other = self
+			(GM.f_instance_destroy(_w310))
 		(GM.f_sound_play(48.0))
 		GM.G["money"] = GM.G["money"] + 100.0
 		(GM.f_instance_destroy(self))

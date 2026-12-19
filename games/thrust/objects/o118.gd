@@ -2,7 +2,6 @@ extends "res://games/thrust/scripts.gd"
 var v_exploded = 0.0
 var v_exploding = 0.0
 var v_havekey = 0.0
-var v_image_single = 0.0
 var v_movement = 0.0
 var v_myAcceleration = 0.0
 var v_myArmor = 0.0
@@ -15,7 +14,7 @@ var v_rotationspeed = 0.0
 var v_wee = 0.0
 var v_what = 0.0
 func ev_create():
-	v_image_single = 23.0
+	image_single = 23.0
 	v_my_direction = 90.0
 	v_myAcceleration = 0.5
 	v_myTopSpeed = 15.0
@@ -57,13 +56,13 @@ func ev_key_38():
 	if (not (GM.truth(((GM.f_instance_place(self, x, y, 77.0)))))):
 		(GM.f_motion_add(self, v_my_direction, GM.G["accel"]))
 		if ((absf(visible - 1.0) < 0.00001)):
-			for _r28 in range(int((3.0))):
+			for _r33 in range(int((3.0))):
 				v_what = (GM.f_instance_create((x + 27.5), (y + 27.5), 2.0))
-				for _w29 in GM.with_list((v_what), self):
-					if _w29._dead:
+				for _w34 in GM.with_list((v_what), self):
+					if _w34._dead:
 						continue
-					_w29.other = self
-					(GM.f_motion_add(_w29, (GM.vget(0.0, "v_my_direction") - 180.0), (1.0 + (GM.f_random(5.0)))))
+					_w34.other = self
+					(GM.f_motion_add(_w34, (GM.vget(0.0, "v_my_direction") - 180.0), (1.0 + (GM.f_random(5.0)))))
 				GM.vsetb(v_what, "gravity", 0.1)
 				GM.vsetb(v_what, "gravity_direction", 270.0)
 				GM.vsetb(v_what, "vspeed", GM.vb(v_what, "vspeed") + vspeed)
@@ -71,13 +70,13 @@ func ev_key_38():
 	else:
 		(GM.f_motion_add(self, v_my_direction, 0.3))
 		if ((absf(visible - 1.0) < 0.00001)):
-			for _r30 in range(int((3.0))):
+			for _r35 in range(int((3.0))):
 				v_what = (GM.f_instance_create((x + 27.5), (y + 27.5), 2.0))
-				for _w31 in GM.with_list((v_what), self):
-					if _w31._dead:
+				for _w36 in GM.with_list((v_what), self):
+					if _w36._dead:
 						continue
-					_w31.other = self
-					(GM.f_motion_add(_w31, (GM.vget(0.0, "v_my_direction") - 180.0), (1.0 + (GM.f_random(5.0)))))
+					_w36.other = self
+					(GM.f_motion_add(_w36, (GM.vget(0.0, "v_my_direction") - 180.0), (1.0 + (GM.f_random(5.0)))))
 				GM.vsetb(v_what, "gravity", 0.1)
 				GM.vsetb(v_what, "gravity_direction", 270.0)
 				GM.vsetb(v_what, "vspeed", GM.vb(v_what, "vspeed") + vspeed)
@@ -103,7 +102,7 @@ func ev_other_10():
 	GM.background_vspeed[int(5.0)] = 0.0
 	GM.background_vspeed[int(6.0)] = 0.0
 	GM.background_vspeed[int(7.0)] = 0.0
-	for _r32 in range(int((200.0))):
+	for _r37 in range(int((200.0))):
 		(GM.f_instance_create((x + (GM.f_random((sprite_width - 10.0)))), (y + (GM.f_random((sprite_height - 10.0)))), 8.0))
 	(GM.f_sound_stop(2.0))
 	(GM.f_sound_play(1.0))
@@ -114,7 +113,7 @@ func ev_other_4():
 func ev_other_0():
 	(self.script_outsidewrap(0.0, 0.0, 0.0, 0.0, 0.0))
 func ev_draw():
-	(GM.f_draw_sprite(0.0, v_image_single, x, y))
+	(GM.f_draw_sprite(0.0, image_single, x, y))
 	(GM.f_action_draw_font("Impact", 18.0, 0.0, 0.0))
 	(GM.f_draw_set_color(255.0))
 	GM.font_align = 1.0

@@ -24,7 +24,7 @@ func ev_col_0():
 	self.ev_user(9.0)
 func ev_other_19():
 	(GM.f_sound_play(77.0))
-	for _r154 in range(int((25.0))):
+	for _r162 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 93.0))
 	if ((absf(GM.vget(18.0, "v_hasweapon2") - 0.0) < 0.00001)):
 		GM.vset(18.0, "v_hasweapon2", 1.0)

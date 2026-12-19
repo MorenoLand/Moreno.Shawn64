@@ -1,12 +1,11 @@
 extends "res://games/bubblegum/scripts.gd"
-var v_image_single = 0.0
 func ev_step():
 	if (((absf((GM.f_keyboard_check(37.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_keyboard_check(39.0)) - 0.0) < 0.00001))):
 			(GM.f_action_move(self, "000010000", 0.0, 0.0))
-			v_image_single = 0.0
+			image_single = 0.0
 		else:
-			v_image_single = (-1.0)
+			image_single = (-1.0)
 func ev_col_9():
 	hspeed = 0.0
 func ev_col_1():

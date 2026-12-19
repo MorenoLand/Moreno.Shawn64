@@ -14,22 +14,22 @@ func ev_destroy():
 func ev_step():
 	if ((absf(v_stage - 1.0) < 0.00001)):
 		GM.vset(7.0, "v_movenow", 0.0)
-		for _w706 in GM.with_list((7.0), self):
-			if _w706._dead:
+		for _w735 in GM.with_list((7.0), self):
+			if _w735._dead:
 				continue
-			_w706.other = self
-			if ((_w706.hspeed > 0.0)):
-				GM.vset(_w706, "v_guyright", 1.0)
-				GM.vset(_w706, "v_guyleft", 0.0)
+			_w735.other = self
+			if ((_w735.hspeed > 0.0)):
+				GM.vset(_w735, "v_guyright", 1.0)
+				GM.vset(_w735, "v_guyleft", 0.0)
 			else:
-				GM.vset(_w706, "v_guyleft", 1.0)
-				GM.vset(_w706, "v_guyright", 0.0)
-			(GM.f_motion_add(_w706, (GM.f_point_direction(_w706.x, _w706.y, 1840.0, 900.0)), 0.7))
-			if ((_w706.speed > 16.0)):
-				_w706.speed = 16.0
-			if (((GM.f_distance_to_point(_w706, 1840.0, 900.0)) < 20.0)):
-				_w706.friction = 2.0
-				GM.vset(_w706, "v_guyright", 1.0)
-				GM.vset(_w706, "v_guyleft", 0.0)
+				GM.vset(_w735, "v_guyleft", 1.0)
+				GM.vset(_w735, "v_guyright", 0.0)
+			(GM.f_motion_add(_w735, (GM.f_point_direction(_w735.x, _w735.y, 1840.0, 900.0)), 0.7))
+			if ((_w735.speed > 16.0)):
+				_w735.speed = 16.0
+			if (((GM.f_distance_to_point(_w735, 1840.0, 900.0)) < 20.0)):
+				_w735.friction = 2.0
+				GM.vset(_w735, "v_guyright", 1.0)
+				GM.vset(_w735, "v_guyleft", 0.0)
 				(GM.f_instance_create(1960.0, 25.0, 894.0))
 				GM.vset(1046.0, "v_stage", 2.0)

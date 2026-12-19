@@ -9,12 +9,12 @@ func ev_mouse_4():
 	(GM.f_message_button(178.0))
 	(GM.f_mplay_session_end())
 	(GM.f_mplay_end())
-	var _s63 = ((await GM.f_show_message_ext("", "Host Game", "Join Game", "Cancel")))
-	var _s63_m = false
-	for _sw64 in range(1):
-		if _s63_m or GM.eq(_s63, 1.0):
-			_s63_m = true
-		if _s63_m:
+	var _s123 = ((await GM.f_show_message_ext("", "Host Game", "Join Game", "Cancel")))
+	var _s123_m = false
+	for _sw124 in range(1):
+		if _s123_m or GM.eq(_s123, 1.0):
+			_s123_m = true
+		if _s123_m:
 			GM.G["online"] = 1.0
 			v_str = ""
 			if GM.truth(((GM.f_mplay_init_tcpip(v_str)))):
@@ -31,9 +31,9 @@ func ev_mouse_4():
 			else:
 				await GM.f_show_message("Failed to create a session.")
 			break
-		if _s63_m or GM.eq(_s63, 2.0):
-			_s63_m = true
-		if _s63_m:
+		if _s123_m or GM.eq(_s123, 2.0):
+			_s123_m = true
+		if _s123_m:
 			GM.G["online"] = 1.0
 			v_str = (await GM.f_get_string("Give the address (or an empty string for local network).", ""))
 			if GM.truth(((GM.f_mplay_init_tcpip(v_str)))):
@@ -52,9 +52,9 @@ func ev_mouse_4():
 			else:
 				await GM.f_show_message("No session available to join.")
 			break
-		if _s63_m or GM.eq(_s63, 3.0):
-			_s63_m = true
-		if _s63_m:
+		if _s123_m or GM.eq(_s123, 3.0):
+			_s123_m = true
+		if _s123_m:
 			(GM.f_room_restart())
 			break
 func ev_other_10():

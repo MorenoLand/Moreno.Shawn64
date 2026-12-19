@@ -1,6 +1,5 @@
 extends "res://games/galaxy_arcade_2/scripts.gd"
 var v_down = 0.0
-var v_kill = 0.0
 var v_left = 0.0
 var v_right = 0.0
 var v_up = 0.0
@@ -38,42 +37,58 @@ func ev_step():
 			(GM.f_action_move(self, "010000000", 8.0, 0.0))
 			v_down = 0.0
 func ev_col_470():
-	if (((absf(v_kill - 1.0) < 0.00001))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w116 in GM.with_list((self.other), self):
+		if _w116._dead:
+			continue
+		_w116.other = self
+		if not ((((absf(GM.vget(_w116, "v_kill") - 1.0) < 0.00001)))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_sound_play(135.0))
 		(GM.f_instance_create((x + 0.0), (y + 0.0), 472.0))
-		for _w106 in GM.with_list((471.0), self):
-			if _w106._dead:
+		for _w117 in GM.with_list((471.0), self):
+			if _w117._dead:
 				continue
-			_w106.other = self
-			_w106.alarm[int(0.0)] = 25.0
+			_w117.other = self
+			_w117.alarm[int(0.0)] = 25.0
 		(GM.f_instance_destroy(self))
 func ev_col_469():
 	(GM.f_sound_play(135.0))
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 472.0))
-	for _w107 in GM.with_list((471.0), self):
-		if _w107._dead:
+	for _w118 in GM.with_list((471.0), self):
+		if _w118._dead:
 			continue
-		_w107.other = self
-		_w107.alarm[int(0.0)] = 25.0
+		_w118.other = self
+		_w118.alarm[int(0.0)] = 25.0
 	(GM.f_instance_destroy(self))
 func ev_col_465():
-	if (((absf(v_kill - 1.0) < 0.00001))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w119 in GM.with_list((self.other), self):
+		if _w119._dead:
+			continue
+		_w119.other = self
+		if not ((((absf(GM.vget(_w119, "v_kill") - 1.0) < 0.00001)))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_sound_play(135.0))
 		(GM.f_instance_create((x + 0.0), (y + 0.0), 472.0))
-		for _w108 in GM.with_list((471.0), self):
-			if _w108._dead:
+		for _w120 in GM.with_list((471.0), self):
+			if _w120._dead:
 				continue
-			_w108.other = self
-			_w108.alarm[int(0.0)] = 25.0
+			_w120.other = self
+			_w120.alarm[int(0.0)] = 25.0
 		(GM.f_instance_destroy(self))
 func ev_col_464():
 	(GM.f_sound_play(135.0))
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 472.0))
-	for _w109 in GM.with_list((471.0), self):
-		if _w109._dead:
+	for _w121 in GM.with_list((471.0), self):
+		if _w121._dead:
 			continue
-		_w109.other = self
-		_w109.alarm[int(0.0)] = 25.0
+		_w121.other = self
+		_w121.alarm[int(0.0)] = 25.0
 	(GM.f_instance_destroy(self))
 func ev_keypress_87():
 	v_up = 1.0

@@ -24,24 +24,32 @@ func ev_alarm_0():
 	self.ev_user(0.0)
 func ev_col_53():
 	if (((absf(vspeed - 0.0) < 0.00001))):
-		if (((hspeed > 0.0))):
-			for _r159 in range(int((35.0))):
-				for _w160 in GM.with_list((self.other), self):
-					if _w160._dead:
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w172 in GM.with_list((self.other), self):
+			if _w172._dead:
+				continue
+			_w172.other = self
+			if not ((((_w172.hspeed > 0.0)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
+			for _r173 in range(int((35.0))):
+				for _w174 in GM.with_list((self.other), self):
+					if _w174._dead:
 						continue
-					_w160.other = self
-					(GM.f_instance_create((_w160.x + 0.0), (_w160.y + 0.0), 35.0))
+					_w174.other = self
+					(GM.f_instance_create((_w174.x + 0.0), (_w174.y + 0.0), 35.0))
 		else:
-			for _r161 in range(int((35.0))):
-				for _w162 in GM.with_list((self.other), self):
-					if _w162._dead:
+			for _r175 in range(int((35.0))):
+				for _w176 in GM.with_list((self.other), self):
+					if _w176._dead:
 						continue
-					_w162.other = self
-					(GM.f_instance_create((_w162.x + 0.0), (_w162.y + 0.0), 48.0))
+					_w176.other = self
+					(GM.f_instance_create((_w176.x + 0.0), (_w176.y + 0.0), 48.0))
 		self.ev_user(0.0)
 func ev_col_45():
 	(GM.f_sound_play(43.0))
-	for _r163 in range(int((75.0))):
+	for _r177 in range(int((75.0))):
 		(GM.f_instance_create((x + (GM.f_random(38.0))), ((y + 32.0) + (GM.f_random(20.0))), 31.0))
 	(self.script_adddamage(0.0, 0.0, 0.0, 0.0, 0.0))
 	if ((absf(sprite_index - 99.0) < 0.00001)):

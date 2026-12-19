@@ -63,10 +63,10 @@ func ev_step():
 			v_guyleft = 1.0
 		if ((speed > 16.0)):
 			speed = 16.0
-		for _r541 in range(int((5.0))):
+		for _r562 in range(int((5.0))):
 			(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 18.0))
 	if (((v_mypower < 1.0))):
-		for _r542 in range(int((30.0))):
+		for _r563 in range(int((30.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
 		(GM.f_sound_play(23.0))
 		(GM.f_instance_create(0.0, 0.0, 453.0))
@@ -87,7 +87,7 @@ func ev_key_40():
 	if (((absf((GM.f_instance_number(452.0)) - 0.0) < 0.00001))):
 		if (((absf(v_start - 1.0) < 0.00001))):
 			(GM.f_motion_add(self, 270.0, 0.6))
-			for _r543 in range(int((5.0))):
+			for _r564 in range(int((5.0))):
 				(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 19.0))
 func ev_key_39():
 	if (((absf((GM.f_instance_number(452.0)) - 0.0) < 0.00001))):
@@ -98,7 +98,7 @@ func ev_key_38():
 	if (((absf((GM.f_instance_number(452.0)) - 0.0) < 0.00001))):
 		if (((absf(v_start - 1.0) < 0.00001))):
 			(GM.f_motion_add(self, 90.0, 0.6))
-			for _r544 in range(int((5.0))):
+			for _r565 in range(int((5.0))):
 				(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 18.0))
 func ev_key_37():
 	if (((absf((GM.f_instance_number(452.0)) - 0.0) < 0.00001))):
@@ -131,7 +131,7 @@ func ev_key_17():
 		if (not ((((GM.f_sound_isplaying(72.0)))) >= 0.5)):
 			if (((absf(v_rreload - 0.0) < 0.00001))):
 				if (((absf(v_weapon - 3.0) < 0.00001))):
-					for _r545 in range(int((8.0))):
+					for _r566 in range(int((8.0))):
 						if ((hspeed > 0.0)):
 							(GM.f_instance_create((x + 59.0), (y + 25.0), 447.0))
 						else:
@@ -215,11 +215,11 @@ func ev_draw():
 			(GM.f_draw_rectangle(x, (y - 10.0), (x + ((60.0 / 50.0) * ((v_chargeup - 50.0)))), (y - 5.0)))
 func ev_keypress_16():
 	if (((absf((GM.f_instance_number(452.0)) - 0.0) < 0.00001))):
-		for _w546 in GM.with_list((443.0), self):
-			if _w546._dead:
+		for _w567 in GM.with_list((443.0), self):
+			if _w567._dead:
 				continue
-			_w546.other = self
-			(GM.f_instance_destroy(_w546))
+			_w567.other = self
+			(GM.f_instance_destroy(_w567))
 		if ((absf(v_weapon - 4.0) < 0.00001)):
 			v_weapon = 0.0
 		v_weapon = v_weapon + 1.0

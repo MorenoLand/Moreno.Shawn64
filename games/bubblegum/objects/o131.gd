@@ -1,8 +1,7 @@
 extends "res://games/bubblegum/scripts.gd"
-var v_image_single = 0.0
 var v_what = 0.0
 func ev_create():
-	v_image_single = 1.0
+	image_single = 1.0
 	alarm[int(0.0)] = 25.0
 	v_what = 0.0
 func ev_alarm_0():

@@ -54,20 +54,21 @@ func ev_step():
 	if ((speed > 30.0)):
 		speed = 30.0
 func ev_mouse_53():
-	if ((((absf((GM.f_instance_number(182.0)) - 0.0) < 0.00001) and (absf((GM.f_instance_number(302.0)) - 0.0) < 0.00001)) and (absf(GM.G["shoot"] - 1.0) < 0.00001))):
-		if ((absf(GM.G["online"] - 1.0) < 0.00001)):
-			if not ((GM.eq(GM.G["yourplayer"], 1.0))):
-				return
-		if not ((GM.eq(GM.G["personsturn"], 1.0))):
-			return
-		if ((((((absf(GM.G["player1ready"] - 0.0) < 0.00001) or (absf(GM.G["player2ready"] - 0.0) < 0.00001)) or (absf(GM.G["player3ready"] - 0.0) < 0.00001)) or (absf(GM.G["player4ready"] - 0.0) < 0.00001)) or (absf(GM.G["player5ready"] - 0.0) < 0.00001))):
-			return
-		if ((((((absf((GM.f_instance_number(2.0)) - 0.0) < 0.00001) and (absf(speed - 0.0) < 0.00001)) and (absf(visible - 1.0) < 0.00001)) and (absf(alarm[int(5.0)] - (-1.0)) < 0.00001)) and (absf(v_gogo - 1.0) < 0.00001))):
-			v_what = (GM.f_instance_create(x, y, 2.0))
-			GM.vset(v_what, "v_implayer", v_implayer)
-			GM.vset(v_what, "v_wee2", v_wee2)
-			v_gogo = 0.0
-			alarm[int(7.0)] = 30.0
+	for _c126 in range(1):
+		if ((((absf((GM.f_instance_number(182.0)) - 0.0) < 0.00001) and (absf((GM.f_instance_number(302.0)) - 0.0) < 0.00001)) and (absf(GM.G["shoot"] - 1.0) < 0.00001))):
+			if ((absf(GM.G["online"] - 1.0) < 0.00001)):
+				if not ((GM.eq(GM.G["yourplayer"], 1.0))):
+					break
+			if not ((GM.eq(GM.G["personsturn"], 1.0))):
+				break
+			if ((((((absf(GM.G["player1ready"] - 0.0) < 0.00001) or (absf(GM.G["player2ready"] - 0.0) < 0.00001)) or (absf(GM.G["player3ready"] - 0.0) < 0.00001)) or (absf(GM.G["player4ready"] - 0.0) < 0.00001)) or (absf(GM.G["player5ready"] - 0.0) < 0.00001))):
+				break
+			if ((((((absf((GM.f_instance_number(2.0)) - 0.0) < 0.00001) and (absf(speed - 0.0) < 0.00001)) and (absf(visible - 1.0) < 0.00001)) and (absf(alarm[int(5.0)] - (-1.0)) < 0.00001)) and (absf(v_gogo - 1.0) < 0.00001))):
+				v_what = (GM.f_instance_create(x, y, 2.0))
+				GM.vset(v_what, "v_implayer", v_implayer)
+				GM.vset(v_what, "v_wee2", v_wee2)
+				v_gogo = 0.0
+				alarm[int(7.0)] = 30.0
 func ev_other_10():
 	if (GM.eq(GM.G["yourplayer"], 1.0)):
 		(GM.f_mplay_message_send_guaranteed(0.0, 10.0, (((((((GM.f_string(x)) + "|") + (GM.f_string(y))) + "|") + (GM.f_string(speed))) + "|") + (GM.f_string(direction)))))
@@ -118,7 +119,8 @@ func ev_draw():
 	if (((((absf((GM.f_instance_number(2.0)) - 0.0) < 0.00001) and (absf(speed - 0.0) < 0.00001)) and (absf(alarm[int(5.0)] - (-1.0)) < 0.00001)) and GM.eq(GM.G["personsturn"], 1.0))):
 		if ((GM.eq(GM.G["yourplayer"], 1.0) or (absf(GM.G["online"] - 0.0) < 0.00001))):
 			(GM.f_draw_sprite_ext(1.0, 0.0, x, y, 1.0, 1.0, v_wee2, 16777215.0, 1.0))
-	if ((GM.eq(GM.G["yourplayer"], 1.0) or (absf(GM.G["online"] - 0.0) < 0.00001))):
-		return
-	(GM.f_draw_set_halign(1.0))
-	(GM.f_draw_text(x, (y - 50.0), ("" + (GM.f_string(GM.G["p1name"])))))
+	for _c128 in range(1):
+		if ((GM.eq(GM.G["yourplayer"], 1.0) or (absf(GM.G["online"] - 0.0) < 0.00001))):
+			break
+		(GM.f_draw_set_halign(1.0))
+		(GM.f_draw_text(x, (y - 50.0), ("" + (GM.f_string(GM.G["p1name"])))))

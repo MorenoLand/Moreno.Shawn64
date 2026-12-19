@@ -5,16 +5,16 @@ func ev_create():
 func ev_alarm_0():
 	(GM.f_instance_destroy(self))
 func ev_draw():
-	for _w26 in GM.with_list((89.0), self):
-		if _w26._dead:
+	for _w31 in GM.with_list((89.0), self):
+		if _w31._dead:
 			continue
-		_w26.other = self
-		(GM.f_instance_create((_w26.x + 0.0), (_w26.y + 0.0), 88.0))
-	for _w27 in GM.with_list((89.0), self):
-		if _w27._dead:
+		_w31.other = self
+		(GM.f_instance_create((_w31.x + 0.0), (_w31.y + 0.0), 88.0))
+	for _w32 in GM.with_list((89.0), self):
+		if _w32._dead:
 			continue
-		_w27.other = self
-		(GM.f_instance_destroy(_w27))
+		_w32.other = self
+		(GM.f_instance_destroy(_w32))
 	GM.font_align = 1.0
 	(GM.f_action_draw_font("Impact", 20.0, 0.0, 0.0))
 	(GM.f_draw_set_color(16777215.0))

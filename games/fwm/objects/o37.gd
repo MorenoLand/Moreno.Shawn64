@@ -1,10 +1,17 @@
 extends "res://games/fwm/scripts.gd"
-var v_particalcolor3 = 0.0
 func ev_mouse_4():
-	if (((v_particalcolor3 > 0.0))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w61 in GM.with_list((1.0), self):
+		if _w61._dead:
+			continue
+		_w61.other = self
+		if not ((((GM.vget(_w61, "v_particalcolor3") > 0.0)))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_sound_play(0.0))
-		for _w21 in GM.with_list((1.0), self):
-			if _w21._dead:
+		for _w62 in GM.with_list((1.0), self):
+			if _w62._dead:
 				continue
-			_w21.other = self
-			GM.vset(_w21, "v_particalcolor3", GM.vget(_w21, "v_particalcolor3") + (-1.0))
+			_w62.other = self
+			GM.vset(_w62, "v_particalcolor3", GM.vget(_w62, "v_particalcolor3") + (-1.0))

@@ -6,6 +6,6 @@ func ev_create():
 func ev_alarm_0():
 	(GM.f_instance_destroy(self))
 func ev_col_17():
-	for _r540 in range(int((5.0))):
+	for _r561 in range(int((5.0))):
 		(GM.f_instance_create((x + 0.0), (y + 0.0), 25.0))
 	(GM.f_instance_destroy(self))

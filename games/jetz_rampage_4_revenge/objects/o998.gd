@@ -13,7 +13,7 @@ func ev_step():
 	v_wow = (GM.f_round((GM.f_random(15.0))))
 	if ((GM.eq(v_wow, 0.0) and (absf(v_shotr - 1.0) < 0.00001))):
 		(GM.f_sound_play(202.0))
-		for _r895 in range(int((15.0))):
+		for _r929 in range(int((15.0))):
 			v_weez = (GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 714.0))
 			GM.vsetb(v_weez, "speed", (18.0 + (GM.f_random(5.0))))
 			GM.vsetb(v_weez, "direction", (((GM.f_point_direction((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), (GM.vb(7.0, "x") + (GM.vb(7.0, "sprite_width") / 2.0)), (GM.vb(7.0, "y") + (GM.vb(7.0, "sprite_height") / 2.0)))) - 15.0) + (GM.f_random(30.0))))
@@ -59,35 +59,35 @@ func ev_col_502():
 	(GM.f_motion_add(self, GM.vb(self.other, "direction"), 0.1))
 	v_mypower = v_mypower - 1.0
 	if ((v_mypower < 0.0)):
-		for _r896 in range(int((20.0))):
+		for _r930 in range(int((20.0))):
 			v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 664.0))
 			GM.vsetb(v_wee, "direction", (50.0 + (GM.f_random(80.0))))
 			GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
 			GM.vsetb(v_wee, "depth", (depth - 1.0))
-		for _r897 in range(int((20.0))):
+		for _r931 in range(int((20.0))):
 			v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 653.0))
 			GM.vsetb(v_wee, "direction", (50.0 + (GM.f_random(80.0))))
 			GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
 			GM.vsetb(v_wee, "depth", (depth - 1.0))
-		for _r898 in range(int((20.0))):
+		for _r932 in range(int((20.0))):
 			v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 978.0))
 			GM.vsetb(v_wee, "direction", (40.0 + (GM.f_random(100.0))))
 			GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
 			GM.vsetb(v_wee, "depth", (depth - 1.0))
 		if ((absf(GM.room - 1.0) < 0.00001)):
-			for _w899 in GM.with_list((680.0), self):
-				if _w899._dead:
+			for _w933 in GM.with_list((680.0), self):
+				if _w933._dead:
 					continue
-				_w899.other = self
-				(GM.f_instance_destroy(_w899))
+				_w933.other = self
+				(GM.f_instance_destroy(_w933))
 			(GM.f_sound_play(224.0))
 			GM.G["j4var11"] = GM.G["j4var11"] + 200.0
 			(GM.f_sound_play(190.0))
-			for _w900 in GM.with_list((997.0), self):
-				if _w900._dead:
+			for _w934 in GM.with_list((997.0), self):
+				if _w934._dead:
 					continue
-				_w900.other = self
-				(GM.f_instance_destroy(_w900))
+				_w934.other = self
+				(GM.f_instance_destroy(_w934))
 		(GM.f_instance_destroy(self))
 func ev_col_491():
 	pass

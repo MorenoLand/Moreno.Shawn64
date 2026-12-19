@@ -17,7 +17,7 @@ func ev_create():
 	y = (GM.f_random(GM.room_height))
 func ev_col_87():
 	if (((absf(v_wow - 1.0) < 0.00001))):
-		for _r113 in range(int((10.0))):
+		for _r126 in range(int((10.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 46.0))
 		y = 0.0
 func ev_other_0():

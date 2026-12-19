@@ -9,6 +9,6 @@ func ev_alarm_0():
 	gravity_direction = 270.0
 	gravity = 0.3
 	(GM.f_sound_play(297.0))
-	for _r189 in range(int((200.0))):
+	for _r201 in range(int((200.0))):
 		(GM.f_instance_create((x + 0.0), (y + 0.0), 1204.0))
 	(GM.f_instance_destroy(self))

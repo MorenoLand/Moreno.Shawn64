@@ -2,12 +2,12 @@ extends "res://games/jetzfusion/scripts.gd"
 func ev_col_7():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):
-			for _w466 in GM.with_list((49.0), self):
-				if _w466._dead:
+			for _w487 in GM.with_list((49.0), self):
+				if _w487._dead:
 					continue
-				_w466.other = self
-				GM.vset(_w466, "v_mytext", "Alf Fly:  Good job.  Now if you can collect 10 skulls in 30 seconds I will give you $400!  Push Enter")
-				_w466.alarm[int(0.0)] = 15.0
+				_w487.other = self
+				GM.vset(_w487, "v_mytext", "Alf Fly:  Good job.  Now if you can collect 10 skulls in 30 seconds I will give you $400!  Push Enter")
+				_w487.alarm[int(0.0)] = 15.0
 func ev_keypress_13():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):

@@ -42,29 +42,29 @@ func ev_col_10():
 			(GM.f_sound_play(86.0))
 		if (((absf(v_mypower - 0.0) < 0.00001))):
 			(GM.f_instance_create(((GM.vb(0.0, "x") + (GM.vb(0.0, "sprite_width") / 2.0)) - 16.0), ((GM.vb(0.0, "y") + (GM.vb(0.0, "sprite_height") / 2.0)) - 16.0), 480.0))
-			for _w315 in GM.with_list((67.0), self):
-				if _w315._dead:
+			for _w344 in GM.with_list((67.0), self):
+				if _w344._dead:
 					continue
-				_w315.other = self
-				GM.vset(_w315, "v_currentmoney", GM.vget(_w315, "v_currentmoney") + 300.0)
-			for _w316 in GM.with_list((250.0), self):
-				if _w316._dead:
+				_w344.other = self
+				GM.vset(_w344, "v_currentmoney", GM.vget(_w344, "v_currentmoney") + 300.0)
+			for _w345 in GM.with_list((250.0), self):
+				if _w345._dead:
 					continue
-				_w316.other = self
-				(GM.f_instance_destroy(_w316))
-			for _w317 in GM.with_list((600.0), self):
-				if _w317._dead:
+				_w345.other = self
+				(GM.f_instance_destroy(_w345))
+			for _w346 in GM.with_list((600.0), self):
+				if _w346._dead:
 					continue
-				_w317.other = self
-				(GM.f_instance_destroy(_w317))
+				_w346.other = self
+				(GM.f_instance_destroy(_w346))
 			(GM.f_sound_play(88.0))
 			(GM.f_instance_create((x + 0.0), (y + 0.0), 106.0))
-			for _r318 in range(int((30.0))):
+			for _r347 in range(int((30.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 			(GM.f_instance_destroy(self))
 		else:
 			(GM.f_sound_play(12.0))
-			for _r319 in range(int((30.0))):
+			for _r348 in range(int((30.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 func ev_other_0():
 	y = y + (-10.0)

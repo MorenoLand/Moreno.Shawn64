@@ -57,35 +57,35 @@ func ev_col_502():
 	(GM.f_motion_add(self, GM.vb(self.other, "direction"), 0.1))
 	v_mypower = v_mypower - 1.0
 	if ((v_mypower < 0.0)):
-		for _r890 in range(int((20.0))):
+		for _r924 in range(int((20.0))):
 			v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 664.0))
 			GM.vsetb(v_wee, "direction", (50.0 + (GM.f_random(80.0))))
 			GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
 			GM.vsetb(v_wee, "depth", (depth - 1.0))
-		for _r891 in range(int((20.0))):
+		for _r925 in range(int((20.0))):
 			v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 653.0))
 			GM.vsetb(v_wee, "direction", (50.0 + (GM.f_random(80.0))))
 			GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
 			GM.vsetb(v_wee, "depth", (depth - 1.0))
-		for _r892 in range(int((20.0))):
+		for _r926 in range(int((20.0))):
 			v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 978.0))
 			GM.vsetb(v_wee, "direction", (40.0 + (GM.f_random(100.0))))
 			GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
 			GM.vsetb(v_wee, "depth", (depth - 1.0))
-		for _w893 in GM.with_list((680.0), self):
-			if _w893._dead:
+		for _w927 in GM.with_list((680.0), self):
+			if _w927._dead:
 				continue
-			_w893.other = self
-			(GM.f_instance_destroy(_w893))
+			_w927.other = self
+			(GM.f_instance_destroy(_w927))
 		(GM.f_sound_play(224.0))
 		GM.G["j4var11"] = GM.G["j4var11"] + 100.0
 		(GM.f_sound_play(190.0))
-		for _w894 in GM.with_list((677.0), self):
-			if _w894._dead:
+		for _w928 in GM.with_list((677.0), self):
+			if _w928._dead:
 				continue
-			_w894.other = self
-			(GM.f_instance_create(_w894.x, _w894.y, 997.0))
-			(GM.f_instance_destroy(_w894))
+			_w928.other = self
+			(GM.f_instance_create(_w928.x, _w928.y, 997.0))
+			(GM.f_instance_destroy(_w928))
 		(GM.f_instance_destroy(self))
 func ev_col_491():
 	pass

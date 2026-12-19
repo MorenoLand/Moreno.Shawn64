@@ -6,21 +6,21 @@ func ev_step():
 	if ((v_targethit > 7.0)):
 		GM.G["j4var11"] = GM.G["j4var11"] + 200.0
 		(GM.f_sound_play(224.0))
-		for _w721 in GM.with_list((796.0), self):
-			if _w721._dead:
+		for _w752 in GM.with_list((796.0), self):
+			if _w752._dead:
 				continue
-			_w721.other = self
-			(GM.f_instance_destroy(_w721))
-		for _w722 in GM.with_list((1063.0), self):
-			if _w722._dead:
+			_w752.other = self
+			(GM.f_instance_destroy(_w752))
+		for _w753 in GM.with_list((1063.0), self):
+			if _w753._dead:
 				continue
-			_w722.other = self
-			(GM.f_instance_destroy(_w722))
-		for _w723 in GM.with_list((680.0), self):
-			if _w723._dead:
+			_w753.other = self
+			(GM.f_instance_destroy(_w753))
+		for _w754 in GM.with_list((680.0), self):
+			if _w754._dead:
 				continue
-			_w723.other = self
-			_w723.ev_user(0.0)
+			_w754.other = self
+			_w754.ev_user(0.0)
 		(GM.f_instance_destroy(self))
 func ev_draw():
 	(GM.f_action_draw_font("Times New Roman", 36.0, 0.0, 0.0))

@@ -6,24 +6,24 @@ func ev_create():
 func ev_destroy():
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 1192.0))
 func ev_col_1174():
-	for _w160 in GM.with_list((self.other), self):
-		if _w160._dead:
+	for _w172 in GM.with_list((self.other), self):
+		if _w172._dead:
 			continue
-		_w160.other = self
-		(GM.f_instance_destroy(_w160))
+		_w172.other = self
+		(GM.f_instance_destroy(_w172))
 	(GM.f_sound_play(338.0))
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 1187.0))
 	(GM.f_instance_destroy(self))
 func ev_col_1170():
 	(GM.f_sound_play(341.0))
-	for _r161 in range(int((50.0))):
+	for _r173 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1181.0))
 	(GM.f_instance_destroy(self))
 func ev_col_1138():
-	for _w162 in GM.with_list((self.other), self):
-		if _w162._dead:
+	for _w174 in GM.with_list((self.other), self):
+		if _w174._dead:
 			continue
-		_w162.other = self
-		(GM.f_instance_destroy(_w162))
+		_w174.other = self
+		(GM.f_instance_destroy(_w174))
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 1187.0))
 	(GM.f_instance_destroy(self))

@@ -21,22 +21,22 @@ func ev_destroy():
 func ev_alarm_0():
 	v_bb = 1.0
 func ev_col_490():
-	for _r200 in range(int((50.0))):
+	for _r212 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 494.0))
 	(GM.f_sound_play(135.0))
 	(GM.f_instance_destroy(self))
 func ev_col_487():
-	for _r201 in range(int((50.0))):
+	for _r213 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 494.0))
 	(GM.f_sound_play(135.0))
 	(GM.f_instance_destroy(self))
 func ev_col_486():
-	for _r202 in range(int((50.0))):
+	for _r214 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 494.0))
 	(GM.f_sound_play(135.0))
 	(GM.f_instance_destroy(self))
 func ev_key_87():
-	for _r203 in range(int((5.0))):
+	for _r215 in range(int((5.0))):
 		(GM.f_instance_create((x + 25.0), (y + 25.0), 1247.0))
 	(GM.f_motion_add(self, v_my_direction, v_myAcceleration))
 	speed = (GM.f_min(speed, v_myTopSpeed))

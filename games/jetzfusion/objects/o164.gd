@@ -51,34 +51,34 @@ func ev_step():
 			(self.script_dosound(v_Chainsawwav))
 		if ((((GM.view_xview[0] - sprite_width) < x))):
 			if ((((GM.view_xview[0] + 800.0) > x))):
-				for _r636 in range(int((3.0))):
+				for _r666 in range(int((3.0))):
 					(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 18.0))
 func ev_col_17():
 	if (((absf(v_dienow - 1.0) < 0.00001))):
-		for _w637 in GM.with_list((170.0), self):
-			if _w637._dead:
+		for _w667 in GM.with_list((170.0), self):
+			if _w667._dead:
 				continue
-			_w637.other = self
-			(GM.f_instance_destroy(_w637))
-		for _w638 in GM.with_list((160.0), self):
-			if _w638._dead:
+			_w667.other = self
+			(GM.f_instance_destroy(_w667))
+		for _w668 in GM.with_list((160.0), self):
+			if _w668._dead:
 				continue
-			_w638.other = self
-			(GM.f_instance_create((_w638.x + 0.0), (_w638.y + 0.0), 246.0))
-		for _w639 in GM.with_list((160.0), self):
-			if _w639._dead:
+			_w668.other = self
+			(GM.f_instance_create((_w668.x + 0.0), (_w668.y + 0.0), 246.0))
+		for _w669 in GM.with_list((160.0), self):
+			if _w669._dead:
 				continue
-			_w639.other = self
-			(GM.f_instance_destroy(_w639))
+			_w669.other = self
+			(GM.f_instance_destroy(_w669))
 		(GM.f_instance_create((x + 0.0), (y + 40.0), 165.0))
 		(GM.f_instance_create(((x + (sprite_width / 2.0)) - 40.0), ((y + (sprite_height / 2.0)) - 40.0), 13.0))
 		(GM.f_instance_create(((x + (sprite_width / 2.0)) - 75.0), ((y + (sprite_height / 2.0)) - 75.0), 14.0))
 		(GM.f_sound_play(23.0))
-		for _r640 in range(int((10.0))):
+		for _r670 in range(int((10.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
-		for _r641 in range(int((20.0))):
+		for _r671 in range(int((20.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-		for _r642 in range(int((3.0))):
+		for _r672 in range(int((3.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
 		(GM.f_instance_destroy(self))
 	vspeed = 0.0

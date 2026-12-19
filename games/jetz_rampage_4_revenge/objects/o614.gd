@@ -16,7 +16,7 @@ func ev_step():
 	else:
 		image_speed = 0.0
 func ev_col_604():
-	for _r241 in range(int((5.0))):
+	for _r258 in range(int((5.0))):
 		v_wowzz = (GM.f_instance_create(((x + (sprite_width / 2.0)) - 2.5), ((y + (sprite_height / 2.0)) - 2.5), 599.0))
 		GM.vsetb(v_wowzz, "direction", (GM.f_random(360.0)))
 	if ((speed < 3.0)):
@@ -30,10 +30,10 @@ func ev_col_604():
 	hspeed = (hspeed / 4.0)
 func ev_other_10():
 	if (((absf(v_what - 1.0) < 0.00001))):
-		for _r242 in range(int((50.0))):
+		for _r259 in range(int((50.0))):
 			v_wowzz = (GM.f_instance_create(((x + (sprite_width / 2.0)) - 2.5), ((y + (sprite_height / 2.0)) - 2.5), 599.0))
 			GM.vsetb(v_wowzz, "direction", (GM.f_random(360.0)))
-		for _r243 in range(int((5.0))):
+		for _r260 in range(int((5.0))):
 			v_wowzz = (GM.f_instance_create((x + (sprite_width / 2.0)), ((y + (sprite_height / 2.0)) - 5.0), 608.0))
 			GM.vsetb(v_wowzz, "direction", (GM.f_random(360.0)))
 		(GM.f_sound_play(134.0))

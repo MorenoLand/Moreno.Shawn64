@@ -171,9 +171,9 @@ func script_random_powerup(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, ar
 	return 0.0
 func script_hover(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
 	if (((GM.f_position_meeting(GM.vb(583.0, "x"), GM.vb(583.0, "y"), self)))) >= 0.5:
-		GM.vset(self, "v_image_single", 1.0)
+		image_single = 1.0
 	else:
-		GM.vset(self, "v_image_single", 0.0)
+		image_single = 0.0
 	return 0.0
 func script_lives_add(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
 	if ((GM.G["lives"] < 100.0)):

@@ -60,7 +60,7 @@ func ev_col_166():
 func ev_col_103():
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 105.0))
 	(GM.f_instance_create(0.0, 0.0, 130.0))
-	for _r65 in range(int((30.0))):
+	for _r78 in range(int((30.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 134.0))
 	(GM.f_instance_destroy(self))

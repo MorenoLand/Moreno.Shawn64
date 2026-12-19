@@ -21,7 +21,7 @@ func ev_alarm_0():
 	alarm[int(0.0)] = 1.0
 func ev_col_656():
 	if ((absf(gravity - 0.0) < 0.00001)):
-		for _r124 in range(int((15.0))):
+		for _r141 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
 		v_fluh = GM.vget(self.other, "v_wooper")
 		direction = ((GM.f_point_direction((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), GM.vb(v_fluh, "x"), GM.vb(v_fluh, "y"))) - 180.0)
@@ -33,13 +33,13 @@ func ev_col_604():
 func ev_col_502():
 	if ((v_mypower > 0.0)):
 		(GM.f_sound_play(127.0))
-		for _r125 in range(int((15.0))):
+		for _r142 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
-			for _w126 in GM.with_list((self.other), self):
-				if _w126._dead:
+			for _w143 in GM.with_list((self.other), self):
+				if _w143._dead:
 					continue
-				_w126.other = self
-				(GM.f_instance_destroy(_w126))
+				_w143.other = self
+				(GM.f_instance_destroy(_w143))
 		v_mypower = v_mypower - 1.0
 	else:
 		self.ev_user(2.0)
@@ -55,7 +55,7 @@ func ev_col_491():
 		self.ev_user(1.0)
 func ev_other_12():
 	if ((absf(gravity - 0.0) < 0.00001)):
-		for _r127 in range(int((15.0))):
+		for _r144 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
 		if ((GM.vb(self.other, "hspeed") > 0.0)):
 			hspeed = (1.0 + (GM.f_random(1.0)))
@@ -71,8 +71,8 @@ func ev_other_11():
 func ev_other_10():
 	(self.script_adddamage())
 	(GM.f_sound_play(130.0))
-	for _r128 in range(int((50.0))):
+	for _r145 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-	for _r129 in range(int((35.0))):
+	for _r146 in range(int((35.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
 	(GM.f_instance_destroy(self))

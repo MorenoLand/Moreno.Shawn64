@@ -9,7 +9,7 @@ func ev_create():
 	v_yaxis2 = (GM.view_yview[0] + v_yaxis)
 func ev_step():
 	if ((y > v_yaxis2)):
-		for _r13 in range(int((3.0))):
+		for _r37 in range(int((3.0))):
 			(GM.f_instance_create(((x - 6.0) + (GM.f_random(5.0))), ((y - 6.0) + (GM.f_random(5.0))), 126.0))
 		(GM.f_instance_destroy(self))
 func ev_draw():

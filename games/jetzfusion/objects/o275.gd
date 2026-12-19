@@ -2,12 +2,12 @@ extends "res://games/jetzfusion/scripts.gd"
 func ev_col_7():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):
-			for _w373 in GM.with_list((49.0), self):
-				if _w373._dead:
+			for _w390 in GM.with_list((49.0), self):
+				if _w390._dead:
 					continue
-				_w373.other = self
-				GM.vset(_w373, "v_mytext", "MuZzLe:  COOL!  You beat it!  Lets see how you do on this next run with more tires to collect.  My record is 30 seconds again on this one.  Beat it for $200!  Push Enter")
-				_w373.alarm[int(0.0)] = 15.0
+				_w390.other = self
+				GM.vset(_w390, "v_mytext", "MuZzLe:  COOL!  You beat it!  Lets see how you do on this next run with more tires to collect.  My record is 30 seconds again on this one.  Beat it for $200!  Push Enter")
+				_w390.alarm[int(0.0)] = 15.0
 func ev_keypress_13():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):
@@ -25,21 +25,21 @@ func ev_keypress_13():
 				(GM.f_instance_create(3360.0, 200.0, 274.0))
 				(GM.f_instance_create(1200.0, 200.0, 274.0))
 				(GM.f_instance_create(1040.0, 200.0, 274.0))
-				for _w374 in GM.with_list((10.0), self):
-					if _w374._dead:
+				for _w391 in GM.with_list((10.0), self):
+					if _w391._dead:
 						continue
-					_w374.other = self
-					(GM.f_instance_destroy(_w374))
+					_w391.other = self
+					(GM.f_instance_destroy(_w391))
 				GM.vset(49.0, "v_mytext", "")
 				GM.vsetb(271.0, "visible", 0.0)
 				(GM.f_instance_create(480.0, 456.0, 276.0))
 				(GM.f_instance_create(0.0, 0.0, 170.0))
 				(GM.f_sound_play(44.0))
-				for _w375 in GM.with_list((271.0), self):
-					if _w375._dead:
+				for _w392 in GM.with_list((271.0), self):
+					if _w392._dead:
 						continue
-					_w375.other = self
-					(GM.f_instance_create((_w375.x + 0.0), (_w375.y + 0.0), 265.0))
+					_w392.other = self
+					(GM.f_instance_create((_w392.x + 0.0), (_w392.y + 0.0), 265.0))
 				(GM.f_sound_stop(25.0))
 				(GM.f_sound_stop(26.0))
 				GM.vset(7.0, "v_start", 0.0)

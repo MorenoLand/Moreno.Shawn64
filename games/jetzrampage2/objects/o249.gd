@@ -1,7 +1,6 @@
 extends "res://games/jetzrampage2/scripts.gd"
 var v_alive = 0.0
 var v_door = 0.0
-var v_image_single = 0.0
 var v_mypower = 0.0
 func ev_create():
 	v_mypower = 20.0
@@ -43,45 +42,45 @@ func ev_col_10():
 			(GM.f_sound_play(86.0))
 		if (((absf(v_mypower - 0.0) < 0.00001))):
 			(GM.f_instance_create(((GM.vb(0.0, "x") + (GM.vb(0.0, "sprite_width") / 2.0)) - 16.0), ((GM.vb(0.0, "y") + (GM.vb(0.0, "sprite_height") / 2.0)) - 16.0), 480.0))
-			for _w106 in GM.with_list((67.0), self):
-				if _w106._dead:
+			for _w125 in GM.with_list((67.0), self):
+				if _w125._dead:
 					continue
-				_w106.other = self
-				GM.vset(_w106, "v_currentmoney", GM.vget(_w106, "v_currentmoney") + 100.0)
-			for _w107 in GM.with_list((247.0), self):
-				if _w107._dead:
+				_w125.other = self
+				GM.vset(_w125, "v_currentmoney", GM.vget(_w125, "v_currentmoney") + 100.0)
+			for _w126 in GM.with_list((247.0), self):
+				if _w126._dead:
 					continue
-				_w107.other = self
-				(GM.f_instance_create((_w107.x + 0.0), (_w107.y + 0.0), 478.0))
-			for _w108 in GM.with_list((1884.0), self):
-				if _w108._dead:
+				_w126.other = self
+				(GM.f_instance_create((_w126.x + 0.0), (_w126.y + 0.0), 478.0))
+			for _w127 in GM.with_list((1884.0), self):
+				if _w127._dead:
 					continue
-				_w108.other = self
-				(GM.f_instance_destroy(_w108))
-			for _w109 in GM.with_list((250.0), self):
-				if _w109._dead:
+				_w127.other = self
+				(GM.f_instance_destroy(_w127))
+			for _w128 in GM.with_list((250.0), self):
+				if _w128._dead:
 					continue
-				_w109.other = self
-				(GM.f_instance_destroy(_w109))
-			for _w110 in GM.with_list((247.0), self):
-				if _w110._dead:
+				_w128.other = self
+				(GM.f_instance_destroy(_w128))
+			for _w129 in GM.with_list((247.0), self):
+				if _w129._dead:
 					continue
-				_w110.other = self
-				(GM.f_instance_destroy(_w110))
+				_w129.other = self
+				(GM.f_instance_destroy(_w129))
 			(GM.f_sound_play(88.0))
 			x = (x - 10.0)
 			y = y
-			for _r111 in range(int((30.0))):
+			for _r130 in range(int((30.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 			(self.script_person_died(0.0, 0.0, 0.0, 0.0, 0.0))
 			if ((absf(direction - 0.0) < 0.00001)):
-				v_image_single = 0.0
+				image_single = 0.0
 			else:
-				v_image_single = 1.0
+				image_single = 1.0
 			(GM.f_action_move(self, "000010000", 0.0, 0.0))
 		else:
 			(GM.f_sound_play(12.0))
-			for _r112 in range(int((30.0))):
+			for _r131 in range(int((30.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 func ev_other_0():
 	y = y + (-10.0)

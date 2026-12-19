@@ -20,7 +20,7 @@ func ev_step():
 func ev_col_302():
 	if (((absf(sprite_index - 350.0) < 0.00001))):
 		(GM.f_sound_play(28.0))
-		for _r565 in range(int((25.0))):
+		for _r587 in range(int((25.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 33.0))
 		hspeed = 0.0
 		v_wowz = 1.0
@@ -31,18 +31,18 @@ func ev_col_302():
 		image_speed = 0.0
 func ev_col_138():
 	(GM.f_instance_create(0.0, 0.0, 10.0))
-	for _w566 in GM.with_list((300.0), self):
-		if _w566._dead:
+	for _w588 in GM.with_list((300.0), self):
+		if _w588._dead:
 			continue
-		_w566.other = self
-		(GM.f_instance_destroy(_w566))
+		_w588.other = self
+		(GM.f_instance_destroy(_w588))
 	(GM.f_sound_play(44.0))
 	(GM.f_sound_play(74.0))
-	for _w567 in GM.with_list((170.0), self):
-		if _w567._dead:
+	for _w589 in GM.with_list((170.0), self):
+		if _w589._dead:
 			continue
-		_w567.other = self
-		(GM.f_instance_destroy(_w567))
+		_w589.other = self
+		(GM.f_instance_destroy(_w589))
 	(GM.f_instance_destroy(self))
 func ev_key_17():
 	if ((GM.eq(v_wee, 1.0))):

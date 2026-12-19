@@ -1,15 +1,23 @@
 extends "res://games/jetzrampage/scripts.gd"
 func ev_create():
 	alarm[int(0.0)] = 50.0
-	if (((hspeed > 0.0))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w28 in GM.with_list((0.0), self):
+		if _w28._dead:
+			continue
+		_w28.other = self
+		if not ((((_w28.hspeed > 0.0)))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_action_move(self, "000001000", (GM.vb(0.0, "hspeed") + 12.0), 0.0))
 		vspeed = GM.vb(0.0, "vspeed")
-		for _r25 in range(int((20.0))):
+		for _r29 in range(int((20.0))):
 			(GM.f_instance_create((x + 1.0), (y + 1.0), 11.0))
 	else:
 		(GM.f_action_move(self, "000100000", ((-GM.vb(0.0, "hspeed")) + 12.0), 0.0))
 		vspeed = GM.vb(0.0, "vspeed")
-		for _r26 in range(int((20.0))):
+		for _r30 in range(int((20.0))):
 			(GM.f_instance_create((x + 1.0), (y + 1.0), 14.0))
 func ev_alarm_0():
 	(GM.f_instance_destroy(self))

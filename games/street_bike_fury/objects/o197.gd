@@ -69,7 +69,7 @@ func ev_alarm_7():
 		if (((v_dir >= 90.0) and (v_dir <= 270.0))):
 			v_xxx = (x + (GM.f_lengthdir_x(34.0, (v_rotate + 105.0))))
 			v_yyy = (y + (GM.f_lengthdir_y(34.0, (v_rotate + 105.0))))
-		for _r82 in range(int((8.0))):
+		for _r88 in range(int((8.0))):
 			v_set = (GM.f_instance_create(v_xxx, v_yyy, 206.0))
 			GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 			GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
@@ -213,7 +213,7 @@ func ev_col_76():
 	if ((absf(depth - 5.0) >= 0.00001)):
 		vspeed = (vspeed / 2.0)
 		(GM.f_sound_play(20.0))
-		for _r83 in range(int((30.0))):
+		for _r89 in range(int((30.0))):
 			v_wee = (GM.f_instance_create(((x - 40.0) + (GM.f_random(80.0))), ((y + 20.0) + (GM.f_random(10.0))), 81.0))
 			GM.vsetb(v_wee, "direction", (GM.f_random(180.0)))
 			GM.vsetb(v_wee, "speed", (1.0 + (GM.f_random(7.0))))
@@ -300,11 +300,11 @@ func ev_other_13():
 		GM.vsetb(v_wee, "hspeed", GM.vb(v_wee, "hspeed") + hspeed)
 		GM.vsetb(v_wee, "vspeed", GM.vb(v_wee, "vspeed") + vspeed)
 		GM.vsetb(v_wee, "depth", depth)
-		for _w84 in GM.with_list((v_wee), self):
-			if _w84._dead:
+		for _w90 in GM.with_list((v_wee), self):
+			if _w90._dead:
 				continue
-			_w84.other = self
-			(GM.f_motion_add(_w84, (GM.f_random(360.0)), (10.0 + (GM.f_random(3.0)))))
+			_w90.other = self
+			(GM.f_motion_add(_w90, (GM.f_random(360.0)), (10.0 + (GM.f_random(3.0)))))
 		(GM.f_instance_create(x, y, 224.0))
 		v_xxx = (x + (GM.f_lengthdir_x(35.0, (v_rotate + 199.0))))
 		v_yyy = (y + (GM.f_lengthdir_y(35.0, (v_rotate + 199.0))))
@@ -317,7 +317,7 @@ func ev_other_13():
 		GM.vsetb(v_set2, "vspeed", GM.vb(v_set2, "vspeed") + vspeed)
 		GM.vsetb(v_set2, "hspeed", GM.vb(v_set2, "hspeed") + hspeed)
 		(GM.f_instance_create(x, y, 140.0))
-		for _r85 in range(int((20.0))):
+		for _r91 in range(int((20.0))):
 			v_set = (GM.f_instance_create(((x - 30.0) + (GM.f_random(60.0))), ((y - 20.0) + (GM.f_random(40.0))), 249.0))
 			GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 			GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)

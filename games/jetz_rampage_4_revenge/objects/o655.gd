@@ -99,7 +99,7 @@ func ev_other_10():
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 498.0))
 	(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 545.0))
 	(GM.f_sound_play(154.0))
-	for _r282 in range(int((5.0))):
+	for _r299 in range(int((5.0))):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 657.0))
 	(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 659.0))
 	(GM.f_instance_destroy(self))

@@ -100,7 +100,7 @@ func ev_step():
 			(self.script_dosound(v_Chainsawwav))
 		if ((((GM.view_xview[0] - sprite_width) < x))):
 			if ((((GM.view_xview[0] + 800.0) > x))):
-				for _r337 in range(int((3.0))):
+				for _r354 in range(int((3.0))):
 					(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 18.0))
 		if ((((GM.f_random(15.0)) < 1.0))):
 			GM.G["helpvar1"] = direction
@@ -117,18 +117,18 @@ func ev_step():
 				(GM.f_instance_create((x + 23.0), (y + 21.0), 258.0))
 func ev_col_250():
 	if (((absf(v_dienow - 1.0) < 0.00001))):
-		for _r338 in range(int((10.0))):
+		for _r355 in range(int((10.0))):
 			(GM.f_instance_create(((x + (-8.0)) + (GM.f_random(sprite_width))), ((y + (-8.0)) + (GM.f_random(sprite_height))), 23.0))
-		for _w339 in GM.with_list((250.0), self):
-			if _w339._dead:
+		for _w356 in GM.with_list((250.0), self):
+			if _w356._dead:
 				continue
-			_w339.other = self
-			(GM.f_instance_create((_w339.x + 0.0), (_w339.y + 0.0), 256.0))
-		for _w340 in GM.with_list((self.other), self):
-			if _w340._dead:
+			_w356.other = self
+			(GM.f_instance_create((_w356.x + 0.0), (_w356.y + 0.0), 256.0))
+		for _w357 in GM.with_list((self.other), self):
+			if _w357._dead:
 				continue
-			_w340.other = self
-			(GM.f_instance_destroy(_w340))
+			_w357.other = self
+			(GM.f_instance_destroy(_w357))
 		(GM.f_instance_destroy(self))
 func ev_col_166():
 	if (((absf(v_dienow - 0.0) < 0.00001))):
@@ -138,11 +138,11 @@ func ev_col_166():
 		if (((v_mypower < 1.0))):
 			if (((absf(GM.G["taser"] - 0.0) < 0.00001))):
 				(GM.f_instance_create((x + 0.0), (y + 0.0), 411.0))
-			for _r341 in range(int((3.0))):
+			for _r358 in range(int((3.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
-			for _r342 in range(int((15.0))):
+			for _r359 in range(int((15.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-			for _r343 in range(int((25.0))):
+			for _r360 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 			(GM.f_sound_play(36.0))
 			v_dienow = 1.0
@@ -154,11 +154,11 @@ func ev_col_53():
 		if (((v_mypower < 1.0))):
 			if (((absf(GM.G["taser"] - 0.0) < 0.00001))):
 				(GM.f_instance_create((x + 0.0), (y + 0.0), 411.0))
-			for _r344 in range(int((3.0))):
+			for _r361 in range(int((3.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
-			for _r345 in range(int((15.0))):
+			for _r362 in range(int((15.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-			for _r346 in range(int((25.0))):
+			for _r363 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 			(GM.f_sound_play(36.0))
 			v_dienow = 1.0
@@ -170,11 +170,11 @@ func ev_col_14():
 		if (((v_mypower < 1.0))):
 			if (((absf(GM.G["taser"] - 0.0) < 0.00001))):
 				(GM.f_instance_create((x + 0.0), (y + 0.0), 411.0))
-			for _r347 in range(int((3.0))):
+			for _r364 in range(int((3.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
-			for _r348 in range(int((15.0))):
+			for _r365 in range(int((15.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-			for _r349 in range(int((25.0))):
+			for _r366 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 			(GM.f_sound_play(36.0))
 			v_dienow = 1.0

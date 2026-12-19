@@ -25,7 +25,7 @@ func ev_step():
 		(GM.f_sound_stop(26.0))
 		(GM.f_instance_create(200.0, (-40.0), 262.0))
 		(GM.f_instance_destroy(self))
-	for _r352 in range(int((7.0))):
+	for _r369 in range(int((7.0))):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 18.0))
 func ev_other_1():
 	(self.script_outsidestayin(0.0, 0.0, 0.0, 0.0, 0.0))

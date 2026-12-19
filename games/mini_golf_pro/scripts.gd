@@ -12,23 +12,23 @@ func script_collisionss(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argum
 				(GM.f_sound_play(0.0))
 				GM.vset(self, "v_dir", (GM.f_point_direction(x, y, GM.vb(self.other, "x"), GM.vb(self.other, "y"))))
 				GM.vset(self, "v_force", ((((((GM.f_lengthdir_x(1.0, GM.vget(self, "v_dir"))) * hspeed)) + (((GM.f_lengthdir_y(1.0, GM.vget(self, "v_dir"))) * vspeed)))) * GM.vget(self, "v_mass")))
-				for _w65 in GM.with_list((self.other), self):
-					if _w65._dead:
+				for _w145 in GM.with_list((self.other), self):
+					if _w145._dead:
 						continue
-					_w65.other = self
-					GM.vset(_w65, "v_dir", (GM.f_point_direction(_w65.x, _w65.y, GM.vb(_w65.other, "x"), GM.vb(_w65.other, "y"))))
-					GM.vset(_w65, "v_force", ((((((GM.f_lengthdir_x(1.0, GM.vget(_w65, "v_dir"))) * _w65.hspeed)) + (((GM.f_lengthdir_y(1.0, GM.vget(_w65, "v_dir"))) * _w65.vspeed)))) * GM.vget(_w65, "v_mass")))
-					(GM.f_motion_add(_w65, GM.vget(_w65, "v_dir"), ((-((GM.vget(_w65, "v_force") + GM.vget(_w65.other, "v_force")))) / GM.vget(_w65, "v_mass"))))
+					_w145.other = self
+					GM.vset(_w145, "v_dir", (GM.f_point_direction(_w145.x, _w145.y, GM.vb(_w145.other, "x"), GM.vb(_w145.other, "y"))))
+					GM.vset(_w145, "v_force", ((((((GM.f_lengthdir_x(1.0, GM.vget(_w145, "v_dir"))) * _w145.hspeed)) + (((GM.f_lengthdir_y(1.0, GM.vget(_w145, "v_dir"))) * _w145.vspeed)))) * GM.vget(_w145, "v_mass")))
+					(GM.f_motion_add(_w145, GM.vget(_w145, "v_dir"), ((-((GM.vget(_w145, "v_force") + GM.vget(_w145.other, "v_force")))) / GM.vget(_w145, "v_mass"))))
 				(GM.f_motion_add(self, GM.vget(self, "v_dir"), ((-((GM.vget(self, "v_force") + GM.vget(self.other, "v_force")))) / GM.vget(self, "v_mass"))))
 				while (((GM.f_place_meeting(self, x, y, self.other)))) >= 0.5:
 					x = x - (GM.f_lengthdir_x((1.0 / GM.vget(self, "v_mass")), GM.vget(self, "v_dir")))
 					y = y - (GM.f_lengthdir_y((1.0 / GM.vget(self, "v_mass")), GM.vget(self, "v_dir")))
-					for _w66 in GM.with_list((self.other), self):
-						if _w66._dead:
+					for _w146 in GM.with_list((self.other), self):
+						if _w146._dead:
 							continue
-						_w66.other = self
-						_w66.x = _w66.x - (GM.f_lengthdir_x((1.0 / GM.vget(_w66, "v_mass")), GM.vget(_w66, "v_dir")))
-						_w66.y = _w66.y - (GM.f_lengthdir_y((1.0 / GM.vget(_w66, "v_mass")), GM.vget(_w66, "v_dir")))
+						_w146.other = self
+						_w146.x = _w146.x - (GM.f_lengthdir_x((1.0 / GM.vget(_w146, "v_mass")), GM.vget(_w146, "v_dir")))
+						_w146.y = _w146.y - (GM.f_lengthdir_y((1.0 / GM.vget(_w146, "v_mass")), GM.vget(_w146, "v_dir")))
 	return 0.0
 func script_script_initlines(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
 	GM.G["maxline"] = 4.0
@@ -364,35 +364,35 @@ func script_receivemessage(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, ar
 		if not ((GM.eq(GM.G["holeon"], GM.vget(self, "v_val")))):
 			(self.script_donextlevel())
 	if (GM.eq(GM.vget(self, "v_messid"), 81.0)):
-		for _w67 in GM.with_list((243.0), self):
-			if _w67._dead:
+		for _w147 in GM.with_list((243.0), self):
+			if _w147._dead:
 				continue
-			_w67.other = self
-			(GM.f_instance_destroy(_w67))
+			_w147.other = self
+			(GM.f_instance_destroy(_w147))
 	if (GM.eq(GM.vget(self, "v_messid"), 82.0)):
-		for _w68 in GM.with_list((248.0), self):
-			if _w68._dead:
+		for _w148 in GM.with_list((248.0), self):
+			if _w148._dead:
 				continue
-			_w68.other = self
-			(GM.f_instance_destroy(_w68))
+			_w148.other = self
+			(GM.f_instance_destroy(_w148))
 	if (GM.eq(GM.vget(self, "v_messid"), 83.0)):
-		for _w69 in GM.with_list((249.0), self):
-			if _w69._dead:
+		for _w149 in GM.with_list((249.0), self):
+			if _w149._dead:
 				continue
-			_w69.other = self
-			(GM.f_instance_destroy(_w69))
+			_w149.other = self
+			(GM.f_instance_destroy(_w149))
 	if (GM.eq(GM.vget(self, "v_messid"), 84.0)):
-		for _w70 in GM.with_list((250.0), self):
-			if _w70._dead:
+		for _w150 in GM.with_list((250.0), self):
+			if _w150._dead:
 				continue
-			_w70.other = self
-			(GM.f_instance_destroy(_w70))
+			_w150.other = self
+			(GM.f_instance_destroy(_w150))
 	if (GM.eq(GM.vget(self, "v_messid"), 85.0)):
-		for _w71 in GM.with_list((251.0), self):
-			if _w71._dead:
+		for _w151 in GM.with_list((251.0), self):
+			if _w151._dead:
 				continue
-			_w71.other = self
-			(GM.f_instance_destroy(_w71))
+			_w151.other = self
+			(GM.f_instance_destroy(_w151))
 	if (GM.eq(GM.vget(self, "v_messid"), 700.0)):
 		GM.G["p1name"] = GM.vget(self, "v_val")
 	if (GM.eq(GM.vget(self, "v_messid"), 701.0)):
@@ -523,31 +523,31 @@ func script_receivemessage(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, ar
 	return 0.0
 func script_donextlevel(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
 	if ((absf((GM.f_instance_number(95.0)) - 0.0) < 0.00001)):
-		for _w72 in GM.with_list((243.0), self):
-			if _w72._dead:
+		for _w152 in GM.with_list((243.0), self):
+			if _w152._dead:
 				continue
-			_w72.other = self
-			(GM.f_instance_destroy(_w72))
-		for _w73 in GM.with_list((248.0), self):
-			if _w73._dead:
+			_w152.other = self
+			(GM.f_instance_destroy(_w152))
+		for _w153 in GM.with_list((248.0), self):
+			if _w153._dead:
 				continue
-			_w73.other = self
-			(GM.f_instance_destroy(_w73))
-		for _w74 in GM.with_list((249.0), self):
-			if _w74._dead:
+			_w153.other = self
+			(GM.f_instance_destroy(_w153))
+		for _w154 in GM.with_list((249.0), self):
+			if _w154._dead:
 				continue
-			_w74.other = self
-			(GM.f_instance_destroy(_w74))
-		for _w75 in GM.with_list((250.0), self):
-			if _w75._dead:
+			_w154.other = self
+			(GM.f_instance_destroy(_w154))
+		for _w155 in GM.with_list((250.0), self):
+			if _w155._dead:
 				continue
-			_w75.other = self
-			(GM.f_instance_destroy(_w75))
-		for _w76 in GM.with_list((251.0), self):
-			if _w76._dead:
+			_w155.other = self
+			(GM.f_instance_destroy(_w155))
+		for _w156 in GM.with_list((251.0), self):
+			if _w156._dead:
 				continue
-			_w76.other = self
-			(GM.f_instance_destroy(_w76))
+			_w156.other = self
+			(GM.f_instance_destroy(_w156))
 		(GM.f_instance_create(0.0, 0.0, 95.0))
 	return 0.0
 func script_restartroom(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
@@ -597,11 +597,11 @@ func script_map_load(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument
 			(GM.f_room_goto(65.0))
 	return 0.0
 func script_map_designer(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
-	for _w77 in GM.with_list((271.0), self):
-		if _w77._dead:
+	for _w157 in GM.with_list((271.0), self):
+		if _w157._dead:
 			continue
-		_w77.other = self
-		_w77.visible = 0.0
+		_w157.other = self
+		_w157.visible = 0.0
 	(self.script_console_map_designer("s64golf"))
 	return 0.0
 func script_N_Menu_AddItem(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
@@ -1035,12 +1035,12 @@ func script_console_color(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, arg
 	return 0.0
 func script_console_draw(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
 	if ((absf(GM.view_current - 0.0) < 0.00001)):
-		for _w78 in GM.with_list((GM.vget(self, "v_DISPLAY")), self):
-			if _w78._dead:
+		for _w158 in GM.with_list((GM.vget(self, "v_DISPLAY")), self):
+			if _w158._dead:
 				continue
-			_w78.other = self
-			_w78.image_alpha = GM.vget(318.0, "v_alpha")
-			_w78.image_blend = GM.vget(318.0, "v_bgcolor")
+			_w158.other = self
+			_w158.image_alpha = GM.vget(318.0, "v_alpha")
+			_w158.image_blend = GM.vget(318.0, "v_bgcolor")
 		GM.vset(self, "v_logItem", (GM.f_floor((((GM.mouse_y - (((GM.vb(GM.vget(self, "v_display_id"), "y") + GM.vget(self, "v_displayOffsetY")) + GM.vget(self, "v_logItemOffset"))))) / GM.vget(self, "v_displayVert")))))
 		if ((GM.vget(self, "v_logItem") < 0.0)):
 			GM.vset(self, "v_logItem", 0.0)
@@ -1211,21 +1211,23 @@ func script_console_init(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 	(GM.f_instance_create(0.0, 0.0, GM.vget(self, "v_RUNNER")))
 	return 0.0
 func script_console_room(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
-	var _s79 = (GM.vget(318.0, "v_roomSet"))
-	var _s79_m = false
-	for _sw80 in range(1):
-		if _s79_m or GM.eq(_s79, (-2.0)):
-			_s79_m = true
-		if _s79_m:
+	var _s159 = (GM.vget(318.0, "v_roomSet"))
+	var _s159_m = false
+	var _s159_d = not (GM.eq(_s159, (-2.0)) or GM.eq(_s159, (-1.0)))
+	for _sw160 in range(1):
+		if _s159_m or GM.eq(_s159, (-2.0)):
+			_s159_m = true
+		if _s159_m:
 			break
-		if _s79_m or GM.eq(_s79, (-1.0)):
-			_s79_m = true
-		if _s79_m:
+		if _s159_m or GM.eq(_s159, (-1.0)):
+			_s159_m = true
+		if _s159_m:
 			(GM.f_room_set_width(GM.vget(318.0, "v_roomLast"), GM.vget(318.0, "v_roomWidth")))
 			(GM.f_room_set_height(GM.vget(318.0, "v_roomLast"), GM.vget(318.0, "v_roomHeight")))
 			break
-		_s79_m = true
-		if _s79_m:
+		if _s159_m or _s159_d:
+			_s159_m = true
+		if _s159_m:
 			(GM.f_room_set_view_enabled(GM.vget(318.0, "v_roomLast"), 1.0))
 			(GM.f_room_set_view(GM.vget(318.0, "v_roomLast"), GM.vget(318.0, "v_roomSet"), 1.0, 0.0, 0.0, GM.vget(318.0, "v_roomWidth"), GM.vget(318.0, "v_roomHeight"), 0.0, 0.0, GM.vget(318.0, "v_roomWidth"), GM.vget(318.0, "v_roomHeight"), 0.0, 0.0, 0.0, 0.0, -4.0))
 			break
@@ -1451,29 +1453,29 @@ func script_console_clean(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, arg
 	var l_count = 0.0
 	l_count = 0.0
 	while ((l_count < GM.vget(self, "v_deleteNumber"))):
-		var _s81 = (GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 0.0)))
-		var _s81_m = false
-		for _sw82 in range(1):
-			if _s81_m or GM.eq(_s81, 0.0):
-				_s81_m = true
-			if _s81_m:
-				for _w83 in GM.with_list((GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))), self):
-					if _w83._dead:
+		var _s161 = (GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 0.0)))
+		var _s161_m = false
+		for _sw162 in range(1):
+			if _s161_m or GM.eq(_s161, 0.0):
+				_s161_m = true
+			if _s161_m:
+				for _w163 in GM.with_list((GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))), self):
+					if _w163._dead:
 						continue
-					_w83.other = self
-					if (GM.eq(_w83.sprite_index, GM.aget(GM.vget(318.0, "v_deleteItem"), GM.k2(l_count, 1.0)))):
-						(GM.f_instance_destroy(_w83))
+					_w163.other = self
+					if (GM.eq(_w163.sprite_index, GM.aget(GM.vget(318.0, "v_deleteItem"), GM.k2(l_count, 1.0)))):
+						(GM.f_instance_destroy(_w163))
 				(GM.f_sprite_delete(GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))))
 				break
-			if _s81_m or GM.eq(_s81, 1.0):
-				_s81_m = true
-			if _s81_m:
+			if _s161_m or GM.eq(_s161, 1.0):
+				_s161_m = true
+			if _s161_m:
 				(GM.f_sound_stop(GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))))
 				(GM.f_sound_delete(GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))))
 				break
-			if _s81_m or GM.eq(_s81, 2.0):
-				_s81_m = true
-			if _s81_m:
+			if _s161_m or GM.eq(_s161, 2.0):
+				_s161_m = true
+			if _s161_m:
 				GM.vset(self, "v_subcount", 0.0)
 				while ((GM.vget(self, "v_subcount") < 8.0)):
 					if (GM.eq(GM.background_index[int(GM.vget(self, "v_subcount"))], GM.aget(GM.vget(318.0, "v_deleteItem"), GM.k2(l_count, 1.0)))):
@@ -1481,34 +1483,34 @@ func script_console_clean(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, arg
 					GM.vset(self, "v_subcount", GM.vget(self, "v_subcount") + 1.0)
 				(GM.f_background_delete(GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))))
 				break
-			if _s81_m or GM.eq(_s81, 3.0):
-				_s81_m = true
-			if _s81_m:
+			if _s161_m or GM.eq(_s161, 3.0):
+				_s161_m = true
+			if _s161_m:
 				(GM.f_font_delete(GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))))
 				break
-			if _s81_m or GM.eq(_s81, 4.0):
-				_s81_m = true
-			if _s81_m:
+			if _s161_m or GM.eq(_s161, 4.0):
+				_s161_m = true
+			if _s161_m:
 				(GM.f_path_delete(GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))))
 				break
-			if _s81_m or GM.eq(_s81, 5.0):
-				_s81_m = true
-			if _s81_m:
+			if _s161_m or GM.eq(_s161, 5.0):
+				_s161_m = true
+			if _s161_m:
 				(self.script_console_script_delete(GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))))
 				break
-			if _s81_m or GM.eq(_s81, 6.0):
-				_s81_m = true
-			if _s81_m:
+			if _s161_m or GM.eq(_s161, 6.0):
+				_s161_m = true
+			if _s161_m:
 				(GM.f_timeline_delete(GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))))
 				break
-			if _s81_m or GM.eq(_s81, 7.0):
-				_s81_m = true
-			if _s81_m:
-				for _w84 in GM.with_list((GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))), self):
-					if _w84._dead:
+			if _s161_m or GM.eq(_s161, 7.0):
+				_s161_m = true
+			if _s161_m:
+				for _w164 in GM.with_list((GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))), self):
+					if _w164._dead:
 						continue
-					_w84.other = self
-					(GM.f_instance_destroy(_w84))
+					_w164.other = self
+					(GM.f_instance_destroy(_w164))
 				(GM.f_object_delete(GM.aget(GM.vget(self, "v_deleteItem"), GM.k2(l_count, 1.0))))
 				break
 		l_count = GM.add(l_count, 1.0)
@@ -1521,22 +1523,22 @@ func script_realString(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argume
 	while ((l_count < 127.0)):
 		argument0 = (GM.f_string_replace_all(argument0, (GM.f_chr(l_count)), ""))
 		l_count = GM.add(l_count, 1.0)
-		var _s85 = (l_count)
-		var _s85_m = false
-		for _sw86 in range(1):
-			if _s85_m or GM.eq(_s85, 45.0):
-				_s85_m = true
-			if _s85_m:
+		var _s165 = (l_count)
+		var _s165_m = false
+		for _sw166 in range(1):
+			if _s165_m or GM.eq(_s165, 45.0):
+				_s165_m = true
+			if _s165_m:
 				l_count = 47.0
 				break
-			if _s85_m or GM.eq(_s85, 48.0):
-				_s85_m = true
-			if _s85_m:
+			if _s165_m or GM.eq(_s165, 48.0):
+				_s165_m = true
+			if _s165_m:
 				l_count = 58.0
 				break
-			if _s85_m or GM.eq(_s85, 94.0):
-				_s85_m = true
-			if _s85_m:
+			if _s165_m or GM.eq(_s165, 94.0):
+				_s165_m = true
+			if _s165_m:
 				l_count = 95.0
 				break
 	return (GM.f_real(argument0))
@@ -1697,21 +1699,21 @@ func script_console_create(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, ar
 	return (GM.f_instance_create(0.0, 0.0, 318.0))
 	return 0.0
 func script_console_destroy(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
-	for _w87 in GM.with_list((GM.vget(318.0, "v_RUNNER")), self):
-		if _w87._dead:
+	for _w167 in GM.with_list((GM.vget(318.0, "v_RUNNER")), self):
+		if _w167._dead:
 			continue
-		_w87.other = self
-		(GM.f_instance_destroy(_w87))
-	for _w88 in GM.with_list((GM.vget(318.0, "v_DISPLAY")), self):
-		if _w88._dead:
+		_w167.other = self
+		(GM.f_instance_destroy(_w167))
+	for _w168 in GM.with_list((GM.vget(318.0, "v_DISPLAY")), self):
+		if _w168._dead:
 			continue
-		_w88.other = self
-		(GM.f_instance_destroy(_w88))
-	for _w89 in GM.with_list((GM.vget(318.0, "v_SCRIPT")), self):
-		if _w89._dead:
+		_w168.other = self
+		(GM.f_instance_destroy(_w168))
+	for _w169 in GM.with_list((GM.vget(318.0, "v_SCRIPT")), self):
+		if _w169._dead:
 			continue
-		_w89.other = self
-		(GM.f_instance_destroy(_w89))
+		_w169.other = self
+		(GM.f_instance_destroy(_w169))
 	(GM.f_object_delete(GM.vget(318.0, "v_RUNNER")))
 	(GM.f_object_delete(GM.vget(318.0, "v_DISPLAY")))
 	(GM.f_object_delete(GM.vget(318.0, "v_SCRIPT")))
@@ -1720,11 +1722,11 @@ func script_console_destroy(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, a
 		(self.script_console_dll_windowProcedure(0.0))
 		(GM.f_external_free(GM.vget(318.0, "v_dll")))
 	(GM.f_sprite_delete(GM.vget(318.0, "v_displaySprite")))
-	for _w90 in GM.with_list((318.0), self):
-		if _w90._dead:
+	for _w170 in GM.with_list((318.0), self):
+		if _w170._dead:
 			continue
-		_w90.other = self
-		(GM.f_instance_destroy(_w90))
+		_w170.other = self
+		(GM.f_instance_destroy(_w170))
 	(GM.f_object_set_persistent(318.0, 0.0))
 	(GM.f_object_set_depth(318.0, 0.0))
 	(GM.f_object_event_clear(318.0, 0.0, 0.0))
@@ -1760,11 +1762,11 @@ func script_console_display(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, a
 				GM.vset(318.0, "v_mouse", 0.0)
 				(GM.f_window_set_cursor(-1.0))
 			GM.vset(318.0, "v_display_step", 0.0)
-			for _w91 in GM.with_list((GM.vget(318.0, "v_DISPLAY")), self):
-				if _w91._dead:
+			for _w171 in GM.with_list((GM.vget(318.0, "v_DISPLAY")), self):
+				if _w171._dead:
 					continue
-				_w91.other = self
-				(GM.f_instance_destroy(_w91))
+				_w171.other = self
+				(GM.f_instance_destroy(_w171))
 		GM.vset(318.0, "v_display", (1.0 if not ((GM.vget(318.0, "v_display")) >= 0.5) else 0.0))
 		GM.keyboard_string = ""
 		GM.vset(318.0, "v_text", "")
@@ -1819,12 +1821,13 @@ func script_console_external_command(argument0 = 0.0, argument1 = 0.0, argument2
 		return 0.0
 	return 0.0
 func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
-	var _s92 = ((GM.f_string_replace_all((GM.f_string_replace_all((GM.f_string_replace_all(argument0, ")", "")), "(", "")), ";", "")))
-	var _s92_m = false
-	for _sw93 in range(1):
-		if _s92_m or GM.eq(_s92, "controls"):
-			_s92_m = true
-		if _s92_m:
+	var _s172 = ((GM.f_string_replace_all((GM.f_string_replace_all((GM.f_string_replace_all(argument0, ")", "")), "(", "")), ";", "")))
+	var _s172_m = false
+	var _s172_d = not (GM.eq(_s172, "controls") or GM.eq(_s172, "console_about") or GM.eq(_s172, "console_clear") or GM.eq(_s172, "cls") or GM.eq(_s172, "console_color") or GM.eq(_s172, "console_commands") or GM.eq(_s172, "cc") or GM.eq(_s172, "console_create") or GM.eq(_s172, "console_destroy") or GM.eq(_s172, "console_disable") or GM.eq(_s172, "console_display") or GM.eq(_s172, "cd") or GM.eq(_s172, "console_draw") or GM.eq(_s172, "console_enable") or GM.eq(_s172, "console_entry") or GM.eq(_s172, "console_error") or GM.eq(_s172, "ce") or GM.eq(_s172, "console_error_clear") or GM.eq(_s172, "cec") or GM.eq(_s172, "console_event_set") or GM.eq(_s172, "console_external_command") or GM.eq(_s172, "console_init") or GM.eq(_s172, "console_log") or GM.eq(_s172, "cl") or GM.eq(_s172, "console_run") or GM.eq(_s172, "cr") or GM.eq(_s172, "console_run_file") or GM.eq(_s172, "crf") or GM.eq(_s172, "console_run_program") or GM.eq(_s172, "crp") or GM.eq(_s172, "console_mplay_open") or GM.eq(_s172, "console_mplay_close") or GM.eq(_s172, "console_mplay_parse") or GM.eq(_s172, "console_mplay_receive") or GM.eq(_s172, "console_pack_add") or GM.eq(_s172, "console_pack_close") or GM.eq(_s172, "console_pack_contents") or GM.eq(_s172, "console_pack_open") or GM.eq(_s172, "console_pack_unpack") or GM.eq(_s172, "console_script") or GM.eq(_s172, "console_script_delete") or GM.eq(_s172, "console_script_set") or GM.eq(_s172, "console_step") or GM.eq(_s172, "cs") or GM.eq(_s172, "console_step_add") or GM.eq(_s172, "csa") or GM.eq(_s172, "console_step_clear") or GM.eq(_s172, "csc") or GM.eq(_s172, "console_step_draw") or GM.eq(_s172, "console_step_edit") or GM.eq(_s172, "cse") or GM.eq(_s172, "console_step_remove") or GM.eq(_s172, "csr") or GM.eq(_s172, "console_dll_about") or GM.eq(_s172, "console_dll_commands") or GM.eq(_s172, "cdc") or GM.eq(_s172, "console_dll_getDialog") or GM.eq(_s172, "console_dll_getFileDrop") or GM.eq(_s172, "console_dll_init") or GM.eq(_s172, "console_dll_messageBox") or GM.eq(_s172, "console_dll_mouseWheel") or GM.eq(_s172, "console_dll_openFileDialog") or GM.eq(_s172, "console_dll_pack") or GM.eq(_s172, "console_dll_setDragAccept") or GM.eq(_s172, "console_dll_systemParametersInfo") or GM.eq(_s172, "console_dll_systrayGetInput") or GM.eq(_s172, "console_dll_systrayLoadIcon") or GM.eq(_s172, "console_dll_systrayNotify") or GM.eq(_s172, "console_dll_systraySetToolTip") or GM.eq(_s172, "console_dll_unpack") or GM.eq(_s172, "console_dll_windowExists") or GM.eq(_s172, "console_dll_windowFind") or GM.eq(_s172, "console_dll_windowGetClassName") or GM.eq(_s172, "console_dll_windowGetForeground") or GM.eq(_s172, "console_dll_windowMinimized") or GM.eq(_s172, "console_dll_windowProcedure") or GM.eq(_s172, "console_dll_windowSetForeground") or GM.eq(_s172, "console_dll_windowSetPos") or GM.eq(_s172, "console_dll_windowShow"))
+	for _sw173 in range(1):
+		if _s172_m or GM.eq(_s172, "controls"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("Basic keyboard and mouse controls for the console"))
 			(self.script_console_log("Left/Right Arrows : Moves the text cursor on the typing field", 3.0))
 			(self.script_console_log("Up/Down Arrows : Scrolls through previous console entries.", 3.0))
@@ -1840,29 +1843,29 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("F12 : Toggles the display of the console window.", 3.0))
 			(self.script_console_log("Alt+F4 : Causes the console to close.  Same as entering game_end(); in console.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_about"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_about"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_about();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Displays information about Shaltif's Command Console", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_clear"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_clear"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "cls"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "cls"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_clear(); - Abbrev: cls();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Clears the current command console display.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_color"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_color"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_color();"))
 			(self.script_console_log("Argument0: REAL - The console header to color.", 7.0))
 			(self.script_console_log("Argument1: REAL - The hue of the color", 7.0))
@@ -1874,22 +1877,22 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Argument2 is the saturation value (0-255).  Usually, this should be 255.", 3.0))
 			(self.script_console_log("Any changes take effect immediately.  All previous entries will also have there color changed.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_commands"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_commands"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "cc"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "cc"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_commands(); - Abbrev: cc();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Displays a list of most of the console commands available.", 3.0))
 			(self.script_console_log("All commands listed here can be found in the console_help() function for more information.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_create"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_create"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_create();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -1898,9 +1901,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Usually, this is at the very beginning of a GM application, in a room create event.", 3.0))
 			(self.script_console_log("NEVER enter this function directly into the console.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_destroy"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_destroy"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_destroy();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -1909,9 +1912,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("All script handles will be cleared, but not the actual scripts.  So make sure to remove them before calling this.", 3.0))
 			(self.script_console_log("NEVER enter this function directly into the console.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_disable"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_disable"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_disable();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -1919,40 +1922,40 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("To re-enable, you will need to call console_enable(); somwhere in your program.", 3.0))
 			(self.script_console_log("You can still call console commands within your program.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_display"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_display"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "cd"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "cd"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_display(); - Abbrev: cd();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Toggles the display of the console window either on or off.", 3.0))
 			(self.script_console_log("As an alternative, you can use press F12 on the keyboard.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_draw"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_draw"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_draw();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Draws the console.  This is used internally by the console.", 3.0))
 			(self.script_console_log("You should NEVER call this function, anywhere.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_enable"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_enable"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_enable();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("If the console is disabled, this function will re-enable it.", 3.0))
 			(self.script_console_log("Read up on console_disable() for more information.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_entry"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_entry"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_entry();"))
 			(self.script_console_log("Argument0: STRING - Text to add to the entry list.", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -1960,34 +1963,34 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("This allows you to press the up or down keys to recall previous entries.", 3.0))
 			(self.script_console_log("The text entered as the argument will be placed on the list, which can then later be recalled by the console user.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_error"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_error"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "ce"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "ce"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_error(); - Abbrev: ce();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("If an error occurred, this will display (or log) the full error message.", 3.0))
 			(self.script_console_log("This will NOT clear the error_last state or variable, for that use console_error_clear();", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_error_clear"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_error_clear"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "cec"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "cec"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_error_clear(); - Abbrev: cec();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("If an error occurred, this can be used to clear the last error message.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_event_set"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_event_set"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_event_set();"))
 			(self.script_console_log("Argument0: REAL - Index to an object.", 7.0))
 			(self.script_console_log("Argument1: REAL - The main event to set.", 7.0))
@@ -1999,9 +2002,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("For event codes, check the GM Manual under event_perform().", 3.0))
 			(self.script_console_log("NEVER use this directly in the console window.  Only for SCCOM purposes.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_external_command"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_external_command"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_external_command();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: REAL - Whether the external_commands.sccom file was detected (1) or not (0).", 7.0))
@@ -2010,9 +2013,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("After the file has been executed, it will delete the external_commands.sccom.", 3.0))
 			(self.script_console_log("This gives the user the ability to remotely control the console from another appliaction", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_init"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_init"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_init();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -2020,13 +2023,13 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("console_create() automatically calls this function.", 3.0))
 			(self.script_console_log("So, you NEVER should have to use this script manually.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_log"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_log"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "cl"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "cl"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_log(); - Abbrev: cl();"))
 			(self.script_console_log("Argument0: STRING - Text to add to the console log", 7.0))
 			(self.script_console_log("Argument1: REAL - The header type for the log", 7.0))
@@ -2037,13 +2040,13 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Values are: 0 = LOG; 1 = RUN; 2 = ERR; 3 = COM; 4 = VAR; 5 = FOP; 6 = FCL; 7 = MIS; 8 = ONL;", 3.0))
 			(self.script_console_log("Note that the second argument is optional, the default value is 0.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_run"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_run"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "cr"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "cr"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_run(); - Abbrev: cr();"))
 			(self.script_console_log("Argument0: STRING - The code segment you want to execute.", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -2052,13 +2055,13 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Note that any code directly entered into the console is passed through this function.", 3.0))
 			(self.script_console_log("So, you only need to use this if you wish to directly pass code through the console without directly entering it yourself.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_run_file"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_run_file"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "crf"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "crf"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_run_file(); - Abbrev: crf();"))
 			(self.script_console_log("Argument0: STRING - The filename of an SCCOM to execute.", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -2066,13 +2069,13 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("You can either pass the filename directly, or pass c_dialog as your argument to bring up a browse window.", 3.0))
 			(self.script_console_log("This will only accept files with the .sccom extention.  Also, you can use it anytime, even inside .sccom files.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_run_program"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_run_program"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "crp"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "crp"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_run_program(); - Abbrev: crp();"))
 			(self.script_console_log("Argument0: STRING - The program (or file) to run.", 7.0))
 			(self.script_console_log("Argument1: STRING - The parameters to send to the program.", 7.0))
@@ -2083,9 +2086,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("If you pass a -1 for Argument2, then this function uses execute_shell() internally.", 3.0))
 			(self.script_console_log("Otherwise, it uses execute_program() to get the job done.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_mplay_open"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_mplay_open"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_mplay_open();"))
 			(self.script_console_log("Argument0: REAL - Whether to use TCP/IP (1) or IPX (0)", 7.0))
 			(self.script_console_log("Argument1: STRING - The ip address for TCP/IP connections", 7.0))
@@ -2097,9 +2100,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("For the screen name, you can't use spaces, * or / characters.", 3.0))
 			(self.script_console_log("If an error occurs, it will log it in the console log.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_mplay_close"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_mplay_close"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_mplay_close();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -2107,27 +2110,27 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Should be used after an mplay connection has been established.", 3.0))
 			(self.script_console_log("Designed to work only if mplay connection was made using console_mplay_open();", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_mplay_parse"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_mplay_parse"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_mplay_parse();"))
 			(self.script_console_log("Argument0: STRING - The console mplay command to parse.", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Used internally by the console to parse console mplay commands.", 3.0))
 			(self.script_console_log("Console run will automtically call this is needed.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_mplay_receive"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_mplay_receive"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_mplay_receive();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Used internally by the console for receiving online commands", 3.0))
 			(self.script_console_log("Should never be used outside of the internal workings of the console.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_pack_add"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_pack_add"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_pack_add();"))
 			(self.script_console_log("Argument0: STRING - A filename to a file to add to the currently open pack file.", 7.0))
 			(self.script_console_log("Return: REAL - 1 if successful, 0 if failed, or -1 if there isn't currently an open pack", 7.0))
@@ -2135,18 +2138,18 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("For argument0, you may pass c_dialog to bring up a dialog window for selecting a file.", 3.0))
 			(self.script_console_log("You can add as many files as you want to a pack file.  Just remember that the more you store, the longer it takes to open.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_pack_close"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_pack_close"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_pack_close();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: REAL - Whether successful (1) or failed (0)", 7.0))
 			(self.script_console_log("When your done adding files to a pack file, use this function to actually close the pack.", 3.0))
 			(self.script_console_log("MAKE SURE to call this, otherwise your pack fill fail to unpack later on.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_pack_contents"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_pack_contents"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_pack_contents();"))
 			(self.script_console_log("Argument0: STRING - A filename to a pack file.", 7.0))
 			(self.script_console_log("Argument1: REAL - Whether to display the pack's contents in the console window.", 7.0))
@@ -2156,9 +2159,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("The filenames are stored in the console.array[] array.", 3.0))
 			(self.script_console_log("Make sure to use the return value when checking the console.array[] so you don't accidently go out-of-bounds on the array.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_pack_open"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_pack_open"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_pack_open();"))
 			(self.script_console_log("Argument0: STRING - A filename to save as an .scpak file.", 7.0))
 			(self.script_console_log("Return: REAL - 1 if successful, 0 if invalid filename, and -1 if the console dll isn't found.", 7.0))
@@ -2170,9 +2173,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Once you open a pack file, use console_pack_add() to actually add files to the pack.", 3.0))
 			(self.script_console_log("When you are done making the pack file, MAKE SURE to close it using console_pack_close();", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_pack_unpack"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_pack_unpack"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_pack_unpack();"))
 			(self.script_console_log("Argument0: STRING - A filename of a pack file.", 7.0))
 			(self.script_console_log("Argument1: STRING - Either a specific filename to unpack, or 0 to unpack all files contained.", 7.0))
@@ -2182,9 +2185,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Using argument1, you can unpack specific files or everything that's in the pack.", 3.0))
 			(self.script_console_log("Unpacking larger files may take some time, so be patient.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_script"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_script"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_script();"))
 			(self.script_console_log("Argument0: REAL - A console script index", 7.0))
 			(self.script_console_log("Argument1-15: REAL/STRING/NULL - The arguments to pass to the script", 7.0))
@@ -2192,18 +2195,18 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("This will execute a user defined console script set by console_script_set();", 3.0))
 			(self.script_console_log("All indexes must start with the scr. prefix.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_script_delete"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_script_delete"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_script_delete();"))
 			(self.script_console_log("Argument0: REAL - A console script index", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("This will clear and remove a console script from memory.", 3.0))
 			(self.script_console_log("Once a console script is removed, it can't be used anymore unless re-set by console_script_set();", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_script_set"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_script_set"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_script_set();"))
 			(self.script_console_log("Argument0: REAL - A variable name which will store the script index.", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -2212,26 +2215,26 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("All indexes must start with the scr. prefix.", 3.0))
 			(self.script_console_log("NEVER use this directly in the console window.  Only for SCCOM purposes.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_step"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_step"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "cs"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "cs"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_step(); - Abbrev: cs();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Used to toggle the console step window display.", 3.0))
 			(self.script_console_log("The console step allows you to check the value of variables and expressions in real time.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_step_add"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_step_add"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "csa"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "csa"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_step_add(); - Abbrev: csa();"))
 			(self.script_console_log("Argument0: STRING - A variable or expression to add to the console step.", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -2240,34 +2243,34 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Just start the string with a 0; then make sure that you set the variable sret to the desired values you want to see.", 3.0))
 			(self.script_console_log("ex: '0; if (fps = room_speed) { sret = 1; } else { sret = 0; };' would set sret to 1 or 0 depending on the conditional.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_step_clear"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_step_clear"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "csc"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "csc"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_step_clear(); - Abbrev: csc();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Clears all entries in the console step.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_step_draw"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_step_draw"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_step_draw();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("This draws the step console.  Used internally by the console.", 3.0))
 			(self.script_console_log("You NEVER should need to call this directly.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_step_edit"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_step_edit"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "cse"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "cse"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_step_edit(); - Abbrev: cse();"))
 			(self.script_console_log("Argument0: REAL - The console slot to edit.", 7.0))
 			(self.script_console_log("Argument1: STRING - The variable or expression to edit", 7.0))
@@ -2275,44 +2278,44 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("This allows you to edit the value stored in a console step slot.", 3.0))
 			(self.script_console_log("You should only select slots that currently store information.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_step_remove"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_step_remove"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "csr"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "csr"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_step_remove(); - Abbrev: csr();"))
 			(self.script_console_log("Argument0: REAL - The console step slot to remove", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Use this when you want to remove the evaluation of an expression from the console step window.", 3.0))
 			(self.script_console_log("The argument is the slot you want to remove.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_about"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_about"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_about();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Displays an about dialog for the command console dll.", 3.0))
 			(self.script_console_log("Nothing fancy, just a 'for your information' type deal.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_commands"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_commands"):
+			_s172_m = true
+		if _s172_m:
 			pass
-		if _s92_m or GM.eq(_s92, "cdc"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "cdc"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_commands(); - Abbrev: cdc();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("Shows a list of all the dll console commands.", 3.0))
 			(self.script_console_log("You can also get more information on each command by using console_help().", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_getDialog"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_getDialog"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_getDialog();"))
 			(self.script_console_log("Argument0: STRING - The label text for dialog box.", 7.0))
 			(self.script_console_log("Argument1: STRING - Message text for dialog box.", 7.0))
@@ -2321,9 +2324,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Similar to the GML function get_string();", 3.0))
 			(self.script_console_log("Display's a WinAPI get string message box for getting user input.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_getFileDrop"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_getFileDrop"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_getFileDrop();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: REAL - The number of files dropped.", 7.0))
@@ -2333,9 +2336,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("This will only work if you set the GM application drag accept to true first.", 3.0))
 			(self.script_console_log("Also, the windowProcedure needs to be turned on as well.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_init"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_init"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_init();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: REAL - Alternate window handle", 7.0))
@@ -2345,9 +2348,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("The console will still operate normally if the DLL isn't present.", 3.0))
 			(self.script_console_log("It returns the global or alternate window handle (this isn't the same as window_handle())", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_messageBox"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_messageBox"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_messageBox();"))
 			(self.script_console_log("Argument0: STRING - Message contained inside the message dialog.", 7.0))
 			(self.script_console_log("Argument1: STRING - Message box label or caption.", 7.0))
@@ -2359,9 +2362,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Arg3: 0 = No Icon; 1 = Information; 2 = Error; 3 = Exclamation; 4 = Question", 3.0))
 			(self.script_console_log("Returns: 0 = No Button; 1 = OK; 2 = CANCEL; 3 = YES; 4 = NO; 5 = RETRY; 6 = ABORT; 7 = IGNORE", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_mouseWheel"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_mouseWheel"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_mouseWheel();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: REAL - How many 'clicks' the mouse wheel moved.", 7.0))
@@ -2369,9 +2372,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("The return is in multiple of 120...meaning, a single 'click' of movement will return 120.  Two clicks will return 240, etc", 3.0))
 			(self.script_console_log("If the mouse is pulled toward the user, it will be negative.  If pushed away from the user, it will be positive.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_openFileDialog"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_openFileDialog"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_openFileDialog();"))
 			(self.script_console_log("Argument0: STRING - The file filter(s) to use.", 7.0))
 			(self.script_console_log("Argument1: STRING - The default filename.", 7.0))
@@ -2382,9 +2385,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("The return value is the number of files select (0 if none).", 3.0))
 			(self.script_console_log("You can get the actual filenames loaded from the console.array[].", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_pack"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_pack"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_pack();"))
 			(self.script_console_log("Argument0: STRING - Filename (and path) to pack into another file.", 7.0))
 			(self.script_console_log("Argument1: STRING - Filename (and path) to save Argument0 into.", 7.0))
@@ -2396,9 +2399,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("You can unpack the files inside a packed filed using console_dll_unpack();", 3.0))
 			(self.script_console_log("The functions console_pack_open(); console_pack_add(); console_pack_close(); and console_pack_unpack(); were created to make this process easier.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_setDragAccept"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_setDragAccept"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_setDragAccept();"))
 			(self.script_console_log("Argument0: REAL - Whether the GM application accepts drag and dropped files on the window.", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -2406,9 +2409,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("You should set the console_dll_windowProcedure(); before calling this function.", 3.0))
 			(self.script_console_log("Once set, use console_dll_getFileDrop(); to get any dropped files.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_systemParametersInfo"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_systemParametersInfo"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_systemParametersInfo();"))
 			(self.script_console_log("Argument0: REAL - Whether to pull information (0) or set information (1).", 7.0))
 			(self.script_console_log("Argument1: REAL - When pulling info, this sets which side to return.  Otherwise, this sets the left portion of the work area.", 7.0))
@@ -2421,9 +2424,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("When pulling, Argument1 is the side (0 - 3) of the rectangle.  0 = left (x); 1 = top (y); 2 = width; 3 = height;", 3.0))
 			(self.script_console_log("When setting, Argument1-4 set the dimentions of the work area.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_systrayGetInput"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_systrayGetInput"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_systrayGetInput();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: REAL - The mouse input pressed.", 7.0))
@@ -2432,9 +2435,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("1, Right mouse button down.  2, Right mouse button down.  3, Right mouse button double clicked.", 3.0))
 			(self.script_console_log("A value of 0 means that no button was pressed.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_systrayLoadIcon"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_systrayLoadIcon"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_systrayLoadIcon();"))
 			(self.script_console_log("Argument0: STRING - Filename (and path) to an icon file.", 7.0))
 			(self.script_console_log("Return: REAL - Whether successful (1) or not (0)", 7.0))
@@ -2442,9 +2445,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("This should be used before console_dll_systemNotify();", 3.0))
 			(self.script_console_log("You can load a new icon at anytime, however, it won't display until you notify the systray again.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_systrayNotify"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_systrayNotify"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_systrayNotify();"))
 			(self.script_console_log("Argument0: REAL - Message to notify system tray.", 7.0))
 			(self.script_console_log("Return: REAL - Whether successful (1) or not (0)", 7.0))
@@ -2455,18 +2458,18 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("When modifing an existing system tray icon (for your application) pass a 0.", 3.0))
 			(self.script_console_log("To remove your system tray icon from the system tray, pass a -1.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_systraySetToolTip"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_systraySetToolTip"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_systraySetToolTip();"))
 			(self.script_console_log("Argument0: STRING - Text to display in the system tray tooltip.", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
 			(self.script_console_log("This will set the system tray tooltip to the text placed as Argument0.", 3.0))
 			(self.script_console_log("You will need to call console_dll_systrayNotify(); to actually update the system tray icon with the new information.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_unpack"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_unpack"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_unpack();"))
 			(self.script_console_log("Argument0: STRING - The filename (and path) to a packed file for opening.", 7.0))
 			(self.script_console_log("Argument1: STRING - Filename (and path) to save unpacked contents into.", 7.0))
@@ -2478,17 +2481,17 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Generally, when you pack a file, you store the byte positions and sizes somewhere for later unpacking.", 3.0))
 			(self.script_console_log("The functions console_pack_open(); console_pack_add(); console_pack_close(); and console_pack_unpack(); were created to make this process easier.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_windowExists"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_windowExists"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_windowExists();"))
 			(self.script_console_log("Argument0: REAL - A window handle", 7.0))
 			(self.script_console_log("Return: REAL - Whether a window with the specified handle exists (1) or not (0).", 7.0))
 			(self.script_console_log("It's recommended that you check to make sure a window actually exists before you use it's handle in the various other functions.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_windowFind"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_windowFind"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_windowFind();"))
 			(self.script_console_log("Argument0: STRING - A classname for finding a window handle.", 7.0))
 			(self.script_console_log("Argument1: STRING - The window title (optional).", 7.0))
@@ -2499,9 +2502,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Ex:  windowHandle = console_dll_windowFind('TApplication',filename_change_ext(filename_name(parameter_string(0)),''));", 3.0))
 			(self.script_console_log("Btw, the above example is how you get the 'alternate' window  handle for your GM application.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_windowGetClassName"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_windowGetClassName"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_windowGetClassName();"))
 			(self.script_console_log("Argument0: REAL - A window handle", 7.0))
 			(self.script_console_log("Return: STRING - The classname of the specified window.", 7.0))
@@ -2509,26 +2512,26 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("If you don't know the window handle of another application, try using console_dll_windowGetForeground() to get the window handle.", 3.0))
 			(self.script_console_log("Then, just place the application you want to get the window handle from in focus.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_windowGetForeground"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_windowGetForeground"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_windowGetForeground();"))
 			(self.script_console_log("No Arguments", 7.0))
 			(self.script_console_log("Return: REAL - The window handle of the currently focused window.", 7.0))
 			(self.script_console_log("This function is used to get the window handle of the currently active or focused window.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_windowMinimized"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_windowMinimized"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_windowMinimized"))
 			(self.script_console_log("Argument0: REAL - A window handle", 7.0))
 			(self.script_console_log("Return: REAL - Whether the window is minimized (1) or not (0)", 7.0))
 			(self.script_console_log("Will return the current minimized state of the passed window handle", 3.0))
 			(self.script_console_log("If you pass nothing or 0, it will use the current application's window handle", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_windowProcedure"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_windowProcedure"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_windowProcedure"))
 			(self.script_console_log("Argument0: REAL - Whether to turn on (1) or off (0) the sub window procedure.", 7.0))
 			(self.script_console_log("Return: NULL", 7.0))
@@ -2536,17 +2539,17 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("These include console_dll_mouseWheel(), all the console_dll_systray_ functions, and the console_dll_getFileDrop() function.", 3.0))
 			(self.script_console_log("Generally, this should be set to true after you initialize the DLL and then turned off on close.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_windowSetForeground"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_windowSetForeground"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_windowSetForeground();"))
 			(self.script_console_log("Argument0: REAL - A window handle.", 7.0))
 			(self.script_console_log("Return: REAL - If successful, a non-zero value will return.  Otherwise, it will return 0.", 7.0))
 			(self.script_console_log("Used to set another, or the current window to the foreground or active window.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_windowSetPos"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_windowSetPos"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_windowSetPos();"))
 			(self.script_console_log("Argument0: REAL - The Zorder location of the window (0 - 3)", 7.0))
 			(self.script_console_log("Argument1: REAL - X position of the window (in pixels)", 7.0))
@@ -2562,9 +2565,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("The last argument is optional.", 3.0))
 			(self.script_console_log("If no handle is specified, the current GM application's handle will be used.", 3.0))
 			break
-		if _s92_m or GM.eq(_s92, "console_dll_windowShow"):
-			_s92_m = true
-		if _s92_m:
+		if _s172_m or GM.eq(_s172, "console_dll_windowShow"):
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("console_dll_windowShow();"))
 			(self.script_console_log("Argument0: REAL - The method of showing the window (0 - 10)", 7.0))
 			(self.script_console_log("Argument1: REAL - A window handle.", 7.0))
@@ -2575,8 +2578,9 @@ func script_console_help(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argu
 			(self.script_console_log("Argument1 is optional.  If you don't pass a window handle, the current GM application's hande will be used.", 3.0))
 			(self.script_console_log("DO NOT pass window_handle(), as this function doesn't work properly with that GM handle.", 3.0))
 			break
-		_s92_m = true
-		if _s92_m:
+		if _s172_m or _s172_d:
+			_s172_m = true
+		if _s172_m:
 			(self.script_console_log("Invalid argument, running help on console_help()", 2.0))
 			(self.script_console_log("console_help(); - Abbrev: ch();"))
 			(self.script_console_log("Argument0: STRING - Console Command to get help on", 7.0))
@@ -2834,43 +2838,43 @@ func script_console_mplay_parse(argument0 = 0.0, argument1 = 0.0, argument2 = 0.
 	var l_title = 0.0
 	l_title = (GM.f_string_delete(argument0, (GM.f_string_pos((GM.f_chr(32.0)), argument0)), (GM.f_string_length(argument0))))
 	l_message = (GM.f_string_delete(argument0, 1.0, (GM.f_string_pos((GM.f_chr(32.0)), argument0))))
-	var _s94 = (l_title)
-	var _s94_m = false
-	for _sw95 in range(1):
-		if _s94_m or GM.eq(_s94, "/"):
-			_s94_m = true
-		if _s94_m:
+	var _s174 = (l_title)
+	var _s174_m = false
+	for _sw175 in range(1):
+		if _s174_m or GM.eq(_s174, "/"):
+			_s174_m = true
+		if _s174_m:
 			pass
-		if _s94_m or GM.eq(_s94, "/say"):
-			_s94_m = true
-		if _s94_m:
+		if _s174_m or GM.eq(_s174, "/say"):
+			_s174_m = true
+		if _s174_m:
 			(GM.f_mplay_data_write(1.0, GM.add(GM.add(GM.vget(318.0, "v_mplayName"), ": "), l_message)))
 			break
-		if _s94_m or GM.eq(_s94, "/me"):
-			_s94_m = true
-		if _s94_m:
+		if _s174_m or GM.eq(_s174, "/me"):
+			_s174_m = true
+		if _s174_m:
 			(GM.f_mplay_data_write(1.0, GM.add(GM.add(GM.add(GM.add("*", GM.vget(318.0, "v_mplayName")), " "), l_message), "*")))
 			break
-		if _s94_m or GM.eq(_s94, "/kick"):
-			_s94_m = true
-		if _s94_m:
+		if _s174_m or GM.eq(_s174, "/kick"):
+			_s174_m = true
+		if _s174_m:
 			(GM.f_mplay_data_write(0.0, GM.add(GM.add(GM.add((GM.f_chr(0.0)), l_message), (GM.f_chr(1.0))), GM.vget(318.0, "v_mplayName"))))
 			break
-		if _s94_m or GM.eq(_s94, "/run"):
-			_s94_m = true
-		if _s94_m:
+		if _s174_m or GM.eq(_s174, "/run"):
+			_s174_m = true
+		if _s174_m:
 			(self.script_console_log(argument0, 1.0))
 			(GM.f_mplay_data_write(0.0, GM.add(GM.add(GM.add((GM.f_chr(1.0)), l_message), "//Run by "), GM.vget(318.0, "v_mplayName"))))
 			break
-		if _s94_m or GM.eq(_s94, "/ping"):
-			_s94_m = true
-		if _s94_m:
+		if _s174_m or GM.eq(_s174, "/ping"):
+			_s174_m = true
+		if _s174_m:
 			(self.script_console_log(argument0, 1.0))
 			(GM.f_mplay_data_write(0.0, GM.add(GM.add(GM.add(GM.add(GM.add((GM.f_chr(2.0)), l_message), (GM.f_chr(1.0))), GM.vget(318.0, "v_mplayName")), (GM.f_chr(2.0))), (GM.f_string(GM.current_time())))))
 			break
-		if _s94_m or GM.eq(_s94, "/list"):
-			_s94_m = true
-		if _s94_m:
+		if _s174_m or GM.eq(_s174, "/list"):
+			_s174_m = true
+		if _s174_m:
 			(self.script_console_log(argument0, 1.0))
 			var l_count = 0.0
 			var l_number = 0.0
@@ -2880,25 +2884,25 @@ func script_console_mplay_parse(argument0 = 0.0, argument1 = 0.0, argument2 = 0.
 				(self.script_console_log((GM.f_mplay_player_name(l_count)), 7.0))
 				l_count = GM.add(l_count, 1.0)
 			break
-		if _s94_m or GM.eq(_s94, "/send"):
-			_s94_m = true
-		if _s94_m:
+		if _s174_m or GM.eq(_s174, "/send"):
+			_s174_m = true
+		if _s174_m:
 			(self.script_console_log(argument0, 1.0))
 			(GM.f_mplay_data_write(0.0, GM.add(GM.add(GM.add((GM.f_chr(4.0)), l_message), (GM.f_chr(1.0))), GM.vget(318.0, "v_mplayName"))))
 			break
-		if _s94_m or GM.eq(_s94, "/code"):
-			_s94_m = true
-		if _s94_m:
+		if _s174_m or GM.eq(_s174, "/code"):
+			_s174_m = true
+		if _s174_m:
 			(GM.f_mplay_data_write(0.0, GM.add((GM.f_chr(5.0)), l_message)))
 			break
-		if _s94_m or GM.eq(_s94, "/date"):
-			_s94_m = true
-		if _s94_m:
+		if _s174_m or GM.eq(_s174, "/date"):
+			_s174_m = true
+		if _s174_m:
 			(GM.f_mplay_data_write(0.0, GM.add(GM.add(GM.add((GM.f_chr(6.0)), l_message), (GM.f_chr(1.0))), GM.vget(318.0, "v_mplayName"))))
 			break
-		if _s94_m or GM.eq(_s94, "/help"):
-			_s94_m = true
-		if _s94_m:
+		if _s174_m or GM.eq(_s174, "/help"):
+			_s174_m = true
+		if _s174_m:
 			(self.script_console_log("Console Online Commands"))
 			(self.script_console_log("/ [MESSAGE] or /say [MESSAGE] - Show or say text to all users.", 7.0))
 			(self.script_console_log("/run [NAME] [CODE] - Run code in another users' console.", 7.0))
@@ -2920,61 +2924,61 @@ func script_console_mplay_receive(argument0 = 0.0, argument1 = 0.0, argument2 = 
 		GM.aset(GM.vget(318.0, "v_mplayLast"), 0.0, l_message)
 		l_title = (GM.f_string_char_at(l_message, 1.0))
 		l_message = (GM.f_string_delete(l_message, 1.0, 1.0))
-		var _s96 = (l_title)
-		var _s96_m = false
-		for _sw97 in range(1):
-			if _s96_m or GM.eq(_s96, (GM.f_chr(0.0))):
-				_s96_m = true
-			if _s96_m:
+		var _s176 = (l_title)
+		var _s176_m = false
+		for _sw177 in range(1):
+			if _s176_m or GM.eq(_s176, (GM.f_chr(0.0))):
+				_s176_m = true
+			if _s176_m:
 				if (((GM.f_string_delete(l_message, (GM.f_string_pos((GM.f_chr(32.0)), l_message)), (GM.f_string_length(l_message)))) == GM.vget(318.0, "v_mplayName"))):
 					(self.script_console_log(("Kicked by " + (GM.f_string_delete(l_message, 1.0, (GM.f_string_pos((GM.f_chr(1.0)), l_message))))), 7.0))
 					(self.script_console_mplay_close())
 					return 0.0
 				break
-			if _s96_m or GM.eq(_s96, (GM.f_chr(1.0))):
-				_s96_m = true
-			if _s96_m:
+			if _s176_m or GM.eq(_s176, (GM.f_chr(1.0))):
+				_s176_m = true
+			if _s176_m:
 				if ((((GM.f_string_delete(l_message, (GM.f_string_pos((GM.f_chr(32.0)), l_message)), (GM.f_string_length(l_message)))) == GM.vget(318.0, "v_mplayName")) and not ((GM.vget(318.0, "v_mplayBlock")) >= 0.5))):
 					(self.script_console_run((GM.f_string_delete(l_message, 1.0, (GM.f_string_pos((GM.f_chr(32.0)), l_message))))))
 				break
-			if _s96_m or GM.eq(_s96, (GM.f_chr(2.0))):
-				_s96_m = true
-			if _s96_m:
+			if _s176_m or GM.eq(_s176, (GM.f_chr(2.0))):
+				_s176_m = true
+			if _s176_m:
 				if (((GM.f_string_delete(l_message, (GM.f_string_pos((GM.f_chr(1.0)), l_message)), (GM.f_string_length(l_message)))) == GM.vget(318.0, "v_mplayName"))):
 					(GM.f_mplay_data_write(0.0, ((GM.f_chr(3.0)) + (GM.f_string_delete(l_message, 1.0, (GM.f_string_pos((GM.f_chr(1.0)), l_message)))))))
 				break
-			if _s96_m or GM.eq(_s96, (GM.f_chr(3.0))):
-				_s96_m = true
-			if _s96_m:
+			if _s176_m or GM.eq(_s176, (GM.f_chr(3.0))):
+				_s176_m = true
+			if _s176_m:
 				if (((GM.f_string_delete(l_message, (GM.f_string_pos((GM.f_chr(2.0)), l_message)), (GM.f_string_length(l_message)))) == GM.vget(318.0, "v_mplayName"))):
 					(self.script_console_log((GM.f_string((GM.current_time() - (GM.f_real((GM.f_string_delete(l_message, 1.0, (GM.f_string_pos((GM.f_chr(2.0)), l_message))))))))), 7.0))
 				break
-			if _s96_m or GM.eq(_s96, (GM.f_chr(4.0))):
-				_s96_m = true
-			if _s96_m:
+			if _s176_m or GM.eq(_s176, (GM.f_chr(4.0))):
+				_s176_m = true
+			if _s176_m:
 				if (((GM.f_string_delete(l_message, (GM.f_string_pos((GM.f_chr(32.0)), l_message)), (GM.f_string_length(l_message)))) == GM.vget(318.0, "v_mplayName"))):
 					var l_temp = 0.0
 					l_temp = (GM.f_string_delete(l_message, 1.0, (GM.f_string_pos((GM.f_chr(32.0)), l_message))))
 					(self.script_console_log((((GM.f_string_delete(l_message, 1.0, (GM.f_string_pos((GM.f_chr(1.0)), l_message)))) + " sends: ") + (GM.f_string_delete(l_temp, (GM.f_string_pos((GM.f_chr(1.0)), l_temp)), (GM.f_string_length(l_temp))))), 8.0))
 				break
-			if _s96_m or GM.eq(_s96, (GM.f_chr(5.0))):
-				_s96_m = true
-			if _s96_m:
+			if _s176_m or GM.eq(_s176, (GM.f_chr(5.0))):
+				_s176_m = true
+			if _s176_m:
 				if (((GM.f_string_delete(l_message, (GM.f_string_pos((GM.f_chr(32.0)), l_message)), (GM.f_string_length(l_message)))) == GM.vget(318.0, "v_mplayName"))):
 					var l_file = 0.0
 					l_file = (GM.f_file_text_open_write(GM.add(GM.vget(318.0, "v_directory"), "code.txt")))
 					(GM.f_file_text_write_string(l_file, (GM.f_string_delete(l_message, 1.0, (GM.f_string_pos((GM.f_chr(32.0)), l_message))))))
 					(GM.f_file_text_close(l_file))
 				break
-			if _s96_m or GM.eq(_s96, (GM.f_chr(6.0))):
-				_s96_m = true
-			if _s96_m:
+			if _s176_m or GM.eq(_s176, (GM.f_chr(6.0))):
+				_s176_m = true
+			if _s176_m:
 				if (((GM.f_string_delete(l_message, (GM.f_string_pos((GM.f_chr(32.0)), l_message)), (GM.f_string_length(l_message)))) == GM.vget(318.0, "v_mplayName"))):
 					(GM.f_mplay_data_write(0.0, GM.add(GM.add(GM.add(GM.add(GM.add(GM.add(GM.add(GM.add(GM.add(GM.add((((((GM.f_chr(7.0)) + (GM.f_string_delete(l_message, 1.0, (GM.f_string_pos((GM.f_chr(1.0)), l_message))))) + (GM.f_chr(2.0))) + (GM.f_string(GM.vget(self, "v_current_year")))) + " "), GM.aget(GM.vget(318.0, "v_month"), GM.vget(self, "v_current_month"))), ", "), (GM.f_string(GM.vget(self, "v_current_day")))), ": ["), (self.script_string_time(GM.vget(self, "v_current_hour")))), ":"), (self.script_string_time(GM.vget(self, "v_current_minute")))), ":"), (self.script_string_time(GM.vget(self, "v_current_second")))), "]")))
 				break
-			if _s96_m or GM.eq(_s96, (GM.f_chr(7.0))):
-				_s96_m = true
-			if _s96_m:
+			if _s176_m or GM.eq(_s176, (GM.f_chr(7.0))):
+				_s176_m = true
+			if _s176_m:
 				if (((GM.f_string_delete(l_message, (GM.f_string_pos((GM.f_chr(2.0)), l_message)), (GM.f_string_length(l_message)))) == GM.vget(318.0, "v_mplayName"))):
 					(self.script_console_log((GM.f_string_delete(l_message, 1.0, (GM.f_string_pos((GM.f_chr(2.0)), l_message)))), 7.0))
 				break
@@ -3302,11 +3306,11 @@ func script_returns(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3
 func script_console_step(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
 	if ((GM.vget(318.0, "v_display"))) >= 0.5:
 		if ((GM.vget(318.0, "v_display_step"))) >= 0.5:
-			for _w98 in GM.with_list((GM.vget(318.0, "v_display_step_id")), self):
-				if _w98._dead:
+			for _w178 in GM.with_list((GM.vget(318.0, "v_display_step_id")), self):
+				if _w178._dead:
 					continue
-				_w98.other = self
-				(GM.f_instance_destroy(_w98))
+				_w178.other = self
+				(GM.f_instance_destroy(_w178))
 		else:
 			GM.vset(318.0, "v_display_step_id", (GM.f_instance_create(0.0, 0.0, GM.vget(318.0, "v_DISPLAY"))))
 			GM.vsetb(GM.vget(318.0, "v_display_step_id"), "image_index", 1.0)
@@ -3427,30 +3431,30 @@ func script_console_map_designerExit(argument0 = 0.0, argument1 = 0.0, argument2
 		if (((GM.f_sprite_exists(GM.aget(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectList"), GM.k2(l_count, 1.0)))))) >= 0.5:
 			(GM.f_sprite_delete(GM.aget(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectList"), GM.k2(l_count, 1.0))))
 		l_count = GM.add(l_count, 1.0)
-	for _w99 in GM.with_list((GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_grid")), self):
-		if _w99._dead:
+	for _w179 in GM.with_list((GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_grid")), self):
+		if _w179._dead:
 			continue
-		_w99.other = self
-		(GM.f_instance_destroy(_w99))
+		_w179.other = self
+		(GM.f_instance_destroy(_w179))
 	(GM.f_sprite_delete(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridSprite")))
 	(GM.f_object_delete(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_grid")))
-	for _w100 in GM.with_list((GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_mouse")), self):
-		if _w100._dead:
+	for _w180 in GM.with_list((GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_mouse")), self):
+		if _w180._dead:
 			continue
-		_w100.other = self
-		(GM.f_instance_destroy(_w100))
+		_w180.other = self
+		(GM.f_instance_destroy(_w180))
 	(GM.f_object_delete(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_mouse")))
-	for _w101 in GM.with_list((GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_marker")), self):
-		if _w101._dead:
+	for _w181 in GM.with_list((GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_marker")), self):
+		if _w181._dead:
 			continue
-		_w101.other = self
-		(GM.f_instance_destroy(_w101))
+		_w181.other = self
+		(GM.f_instance_destroy(_w181))
 	(GM.f_object_delete(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_marker")))
-	for _w102 in GM.with_list((GM.vget(318.0, "v_MAPDESIGNER")), self):
-		if _w102._dead:
+	for _w182 in GM.with_list((GM.vget(318.0, "v_MAPDESIGNER")), self):
+		if _w182._dead:
 			continue
-		_w102.other = self
-		(GM.f_instance_destroy(_w102))
+		_w182.other = self
+		(GM.f_instance_destroy(_w182))
 	(GM.f_object_delete(GM.vget(318.0, "v_MAPDESIGNER")))
 	GM.vset(318.0, "v_MAPDESIGNER", (-1.0))
 	if (GM.eq(argument0, (-1.0))):
@@ -3685,38 +3689,38 @@ func script_console_map_create(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0
 	return 0.0
 	return 0.0
 func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
-	var _s103 = (argument0)
-	var _s103_m = false
-	for _sw104 in range(1):
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuSettings"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+	var _s183 = (argument0)
+	var _s183_m = false
+	for _sw184 in range(1):
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuSettings"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_filename = 0.0
 			l_filename = (GM.f_get_open_filename("SC MAP Global Settings|*.scgms", ""))
 			if ((((GM.f_file_exists(l_filename))) >= 0.5 and (l_filename != ""))):
 				if ((absf((self.script_console_dll_messageBox("Are you sure you want to load a global settings file?  All current information will be lost...", "SC Map Designer", 2.0, 4.0)) - 3.0) < 0.00001)):
 					(self.script_console_map_settingsLoad(l_filename))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuSettings"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuSettings"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_filename = 0.0
 			l_filename = (GM.f_get_save_filename("SC MAP Global Settings|*.scgms", ""))
 			if ((l_filename != "")):
 				(self.script_console_map_settingsSave(l_filename, 0.0))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuFile"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuFile"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			if ((absf((self.script_console_dll_messageBox("Are you sure you want to start a new map?  All current information will be lost...", "SC Map Designer", 2.0, 4.0)) - 3.0) < 0.00001)):
 				var l_count = 0.0
 				var l_back = 0.0
 				l_count = 0.0
-				for _w105 in GM.with_list((GM.vget(self, "v_marker")), self):
-					if _w105._dead:
+				for _w185 in GM.with_list((GM.vget(self, "v_marker")), self):
+					if _w185._dead:
 						continue
-					_w105.other = self
-					(GM.f_instance_destroy(_w105))
+					_w185.other = self
+					(GM.f_instance_destroy(_w185))
 				GM.background_color = 12632256.0
 				while ((l_count < 8.0)):
 					if (((GM.f_background_exists(GM.background_index[int(l_count)])))) >= 0.5:
@@ -3797,33 +3801,33 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				GM.aset(GM.vget(self, "v_Prop"), 4.0, GM.vget(self, "v_PropGame"))
 				GM.room_caption = GM.add(GM.add(GM.add("SC Map Designer:  ", GM.aget(GM.vget(self, "v_modeText"), GM.vget(self, "v_mode"))), " mode -- "), GM.aget(GM.vget(self, "v_Prop"), 0.0))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuFile"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuFile"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			(self.script_console_map_loadEditor(GM.vget(self, "v_c_dialog")))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuFile"), 3.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuFile"), 3.0)):
+			_s183_m = true
+		if _s183_m:
 			(self.script_console_map_saveAs(GM.vget(self, "v_c_dialog")))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuFile"), 4.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuFile"), 4.0)):
+			_s183_m = true
+		if _s183_m:
 			if ((absf((self.script_console_dll_messageBox("Are you sure you want to quit?", "SC Map Designer", 2.0, 4.0)) - 3.0) < 0.00001)):
 				(self.script_console_map_designerExit((-1.0)))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuView"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuView"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuView"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuView"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuView"), 3.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuView"), 3.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_oldmode = 0.0
 			l_oldmode = GM.vget(self, "v_mode")
 			(self.script_N_Menu_ItemSetDisabled(GM.vget(self, "v_menuBar"), GM.aget(GM.vget(self, "v_modeItem"), GM.vget(self, "v_mode")), 1.0))
@@ -3844,11 +3848,11 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				GM.vsetb(GM.vget(self, "v_grid"), "x", GM.vget(self, "v_tiX"))
 				GM.vsetb(GM.vget(self, "v_grid"), "y", GM.vget(self, "v_tiY"))
 				(self.script_N_Menu_ItemSetDisabled(GM.aget(GM.vget(self, "v_menuView"), 0.0), GM.aget(GM.vget(self, "v_menuView"), 5.0), 1.0))
-				for _w106 in GM.with_list((GM.vget(self, "v_marker")), self):
-					if _w106._dead:
+				for _w186 in GM.with_list((GM.vget(self, "v_marker")), self):
+					if _w186._dead:
 						continue
-					_w106.other = self
-					_w106.image_alpha = 0.1
+					_w186.other = self
+					_w186.image_alpha = 0.1
 			else:
 				if (GM.eq(l_oldmode, 1.0)):
 					GM.vset(self, "v_gridMode", GM.vget(self, "v_obMode"))
@@ -3860,54 +3864,54 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 					GM.vsetb(GM.vget(self, "v_grid"), "y", GM.vget(self, "v_obY"))
 					GM.view_visible[int(1.0)] = 0.0
 					(self.script_N_Menu_ItemSetDisabled(GM.aget(GM.vget(self, "v_menuView"), 0.0), GM.aget(GM.vget(self, "v_menuView"), 5.0), 0.0))
-					for _w107 in GM.with_list((GM.vget(self, "v_marker")), self):
-						if _w107._dead:
+					for _w187 in GM.with_list((GM.vget(self, "v_marker")), self):
+						if _w187._dead:
 							continue
-						_w107.other = self
-						_w107.image_alpha = 1.0
+						_w187.other = self
+						_w187.image_alpha = 1.0
 			(self.script_N_Menu_ItemSetChecked(GM.aget(GM.vget(self, "v_menuView"), 0.0), GM.aget(GM.vget(self, "v_menuView"), 5.0), GM.vget(self, "v_gridMode")))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuView"), 4.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuView"), 4.0)):
+			_s183_m = true
+		if _s183_m:
 			GM.vset(self, "v_gridShow", (1.0 if not (GM.truth(GM.vget(self, "v_gridShow"))) else 0.0))
 			(self.script_N_Menu_ItemSetChecked(GM.aget(GM.vget(self, "v_menuView"), 0.0), GM.aget(GM.vget(self, "v_menuView"), 4.0), GM.vget(self, "v_gridShow")))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuView"), 5.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuView"), 5.0)):
+			_s183_m = true
+		if _s183_m:
 			GM.vset(self, "v_gridMode", (1.0 if not (GM.truth(GM.vget(self, "v_gridMode"))) else 0.0))
 			GM.vset(self, "v_obMode", GM.vget(self, "v_gridMode"))
 			(self.script_N_Menu_ItemSetChecked(GM.aget(GM.vget(self, "v_menuView"), 0.0), GM.aget(GM.vget(self, "v_menuView"), 5.0), GM.vget(self, "v_gridMode")))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuView"), 6.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuView"), 6.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_col = 0.0
 			l_col = (GM.f_get_color((GM.f_make_color_hsv(GM.vget(GM.vget(self, "v_mouse"), "v_hue"), GM.vget(GM.vget(self, "v_mouse"), "v_sat"), 255.0))))
 			if ((not GM.eq(l_col, (-1.0)))):
 				GM.vset(GM.vget(self, "v_mouse"), "v_hue", (GM.f_color_get_hue(l_col)))
 				GM.vset(GM.vget(self, "v_mouse"), "v_sat", (GM.f_color_get_saturation(l_col)))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuGrid"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuGrid"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_col = 0.0
 			l_col = (GM.f_get_color(GM.vget(self, "v_gridColor")))
 			if ((not GM.eq(l_col, (-1.0)))):
 				GM.vset(self, "v_gridColor", l_col)
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuGrid"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuGrid"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_col = 0.0
 			l_col = (GM.f_get_color(GM.vget(self, "v_gridBorder")))
 			if ((not GM.eq(l_col, (-1.0)))):
 				GM.vset(self, "v_gridBorder", l_col)
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuGrid"), 3.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuGrid"), 3.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_alpha = 0.0
 			l_alpha = (self.script_console_dll_getDialog("SC Map Designer", "Enter in value for Grid Alpha (0.00 to 1.00)", (GM.f_string(GM.vget(self, "v_gridAlpha")))))
 			if ((l_alpha != "")):
@@ -3915,9 +3919,9 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				if (((l_alpha > (-1.0)) and (l_alpha < 2.0))):
 					GM.vset(self, "v_gridAlpha", l_alpha)
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuGrid"), 4.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuGrid"), 4.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_alpha = 0.0
 			l_alpha = (self.script_console_dll_getDialog("SC Map Designer", "Enter in value for Grid HSnap (1 to 255)", (GM.f_string(GM.vget(self, "v_gridHSnap")))))
 			if ((l_alpha != "")):
@@ -3929,19 +3933,19 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 			else:
 				GM.vset(self, "v_obHSnap", GM.vget(self, "v_gridHSnap"))
 			(self.script_console_map_fix())
-			for _w108 in GM.with_list((GM.vget(self, "v_grid")), self):
-				if _w108._dead:
+			for _w188 in GM.with_list((GM.vget(self, "v_grid")), self):
+				if _w188._dead:
 					continue
-				_w108.other = self
-				if ((_w108.x < (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap") * 2.0))):
-					_w108.x = (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap") * 2.0)
-				if ((_w108.y < (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap") * 2.0))):
-					_w108.y = (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap") * 2.0)
-				(GM.f_move_snap(_w108, GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap")))
+				_w188.other = self
+				if ((_w188.x < (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap") * 2.0))):
+					_w188.x = (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap") * 2.0)
+				if ((_w188.y < (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap") * 2.0))):
+					_w188.y = (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap") * 2.0)
+				(GM.f_move_snap(_w188, GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap")))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuGrid"), 5.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuGrid"), 5.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_alpha = 0.0
 			l_alpha = (self.script_console_dll_getDialog("SC Map Designer", "Enter in value for Grid VSnap (1 to 255)", (GM.f_string(GM.vget(self, "v_gridVSnap")))))
 			if ((l_alpha != "")):
@@ -3953,19 +3957,19 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 			else:
 				GM.vset(self, "v_obVSnap", GM.vget(self, "v_gridVSnap"))
 			(self.script_console_map_fix())
-			for _w109 in GM.with_list((GM.vget(self, "v_grid")), self):
-				if _w109._dead:
+			for _w189 in GM.with_list((GM.vget(self, "v_grid")), self):
+				if _w189._dead:
 					continue
-				_w109.other = self
-				if ((_w109.x < (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap") * 2.0))):
-					_w109.x = (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap") * 2.0)
-				if ((_w109.y < (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap") * 2.0))):
-					_w109.y = (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap") * 2.0)
-				(GM.f_move_snap(_w109, GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap")))
+				_w189.other = self
+				if ((_w189.x < (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap") * 2.0))):
+					_w189.x = (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap") * 2.0)
+				if ((_w189.y < (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap") * 2.0))):
+					_w189.y = (GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap") * 2.0)
+				(GM.f_move_snap(_w189, GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridHSnap"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_gridVSnap")))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuAbout"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuAbout"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			if ((GM.vget(318.0, "v_dll_use"))) >= 0.5:
 				var l_str = 0.0
 				l_str = (((((((((("===Object Mode:" + (GM.f_chr(13.0))) + "Left Mouse Click - Places the currently selected object on map") + (GM.f_chr(13.0))) + "Ctrl + Left Mouse Click - Removes an object from the map") + (GM.f_chr(13.0))) + "Control Button (Hold) - Displays all grid slots which occupy an object") + (GM.f_chr(13.0))) + "Shift Button (Hold) - Objects under the cursor will become translucent (alpha'ed)") + (GM.f_chr(13.0))) + (GM.f_chr(13.0)))
@@ -3974,107 +3978,107 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				l_str = GM.add(l_str, (((("===Any Mode:" + (GM.f_chr(13.0))) + "Right Mouse Button (Hold) - Moves the map view location") + (GM.f_chr(13.0))) + "Shift + Right Mouse Button (Hold) - Moves the tile view location"))
 				(self.script_console_dll_messageBox(l_str, "SC Map Designer: Basic Controls", 0.0, 1.0))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuAbout"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuAbout"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			if ((GM.vget(318.0, "v_dll_use"))) >= 0.5:
 				(self.script_console_dll_messageBox(((((((((((("SC Map Designer" + (GM.f_chr(13.0))) + "Brandon Rohrer ") + (GM.f_chr(169.0))) + " 2005") + (GM.f_chr(13.0))) + "Version: 1.0.0.3") + (GM.f_chr(13.0))) + (GM.f_chr(13.0))) + "Part of the Shaltif's Command Console 2.0") + (GM.f_chr(13.0))) + "N_Menu.dll - By NintendoFreak88"), "SC Map Designer:  About", 0.0, 1.0))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuLayer"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuLayer"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuLayer"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuLayer"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuLayer"), 3.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuLayer"), 3.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuLayer"), 4.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuLayer"), 4.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuLayer"), 5.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuLayer"), 5.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuLayer"), 6.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuLayer"), 6.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuLayer"), 7.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuLayer"), 7.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuLayer"), 8.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuLayer"), 8.0)):
+			_s183_m = true
+		if _s183_m:
 			(self.script_N_Menu_ItemSetChecked(GM.aget(GM.vget(self, "v_menuLayer"), 0.0), GM.aget(GM.vget(self, "v_menuLayer"), (GM.vget(self, "v_layer") + 1.0)), 0.0))
 			GM.vset(self, "v_layer", (argument0 - GM.aget(GM.vget(self, "v_menuLayer"), 1.0)))
 			(self.script_N_Menu_ItemSetChecked(GM.aget(GM.vget(self, "v_menuLayer"), 0.0), GM.aget(GM.vget(self, "v_menuLayer"), (GM.vget(self, "v_layer") + 1.0)), 1.0))
 			(self.script_console_map_menuUpdate())
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackground"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackground"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_col = 0.0
 			l_col = (GM.f_get_color(GM.background_color))
 			if (((not GM.eq(l_col, GM.background_color)) and (not GM.eq(l_col, (-1.0))))):
 				GM.background_color = l_col
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackground"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackground"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			GM.background_visible[int(GM.vget(self, "v_layer"))] = (1.0 if not ((GM.background_visible[int(GM.vget(self, "v_layer"))]) >= 0.5) else 0.0)
 			(self.script_console_map_menuUpdate())
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackground"), 3.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackground"), 3.0)):
+			_s183_m = true
+		if _s183_m:
 			GM.background_foreground[int(GM.vget(self, "v_layer"))] = (1.0 if not ((GM.background_foreground[int(GM.vget(self, "v_layer"))]) >= 0.5) else 0.0)
 			(self.script_console_map_menuUpdate())
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackground"), 4.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackground"), 4.0)):
+			_s183_m = true
+		if _s183_m:
 			GM.aset(GM.vget(self, "v_background_htiled"), GM.vget(self, "v_layer"), (1.0 if not ((GM.aget(GM.vget(self, "v_background_htiled"), GM.vget(self, "v_layer"))) >= 0.5) else 0.0))
 			(self.script_console_map_menuUpdate())
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackground"), 5.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackground"), 5.0)):
+			_s183_m = true
+		if _s183_m:
 			GM.aset(GM.vget(self, "v_background_vtiled"), GM.vget(self, "v_layer"), (1.0 if not ((GM.aget(GM.vget(self, "v_background_vtiled"), GM.vget(self, "v_layer"))) >= 0.5) else 0.0))
 			(self.script_console_map_menuUpdate())
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackSettings"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackSettings"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackSettings"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackSettings"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackSettings"), 3.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackSettings"), 3.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackSettings"), 4.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackSettings"), 4.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackSettings"), 5.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackSettings"), 5.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackSettings"), 6.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackSettings"), 6.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackSettings"), 8.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackSettings"), 8.0)):
+			_s183_m = true
+		if _s183_m:
 			if ((GM.vget(318.0, "v_dll_use"))) >= 0.5:
 				var l_value = 0.0
 				var l_item = 0.0
@@ -4091,65 +4095,65 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				l_value = (self.script_console_dll_getDialog("SC Map Designer", GM.add("Enter in value for ", GM.aget(GM.vget(self, "v_backSet"), l_item)), (GM.f_string(GM.aget(l_array, l_item)))))
 				if ((l_value != "")):
 					l_value = (self.script_realString(l_value))
-					var _s110 = (l_item)
-					var _s110_m = false
-					for _sw111 in range(1):
-						if _s110_m or GM.eq(_s110, 0.0):
-							_s110_m = true
-						if _s110_m:
+					var _s190 = (l_item)
+					var _s190_m = false
+					for _sw191 in range(1):
+						if _s190_m or GM.eq(_s190, 0.0):
+							_s190_m = true
+						if _s190_m:
 							GM.background_x[int(GM.vget(self, "v_layer"))] = (GM.f_round(l_value))
 							break
-						if _s110_m or GM.eq(_s110, 1.0):
-							_s110_m = true
-						if _s110_m:
+						if _s190_m or GM.eq(_s190, 1.0):
+							_s190_m = true
+						if _s190_m:
 							GM.background_y[int(GM.vget(self, "v_layer"))] = (GM.f_round(l_value))
 							break
-						if _s110_m or GM.eq(_s110, 2.0):
-							_s110_m = true
-						if _s110_m:
+						if _s190_m or GM.eq(_s190, 2.0):
+							_s190_m = true
+						if _s190_m:
 							GM.aset(GM.vget(self, "v_background_xscale"), GM.vget(self, "v_layer"), l_value)
 							break
-						if _s110_m or GM.eq(_s110, 3.0):
-							_s110_m = true
-						if _s110_m:
+						if _s190_m or GM.eq(_s190, 3.0):
+							_s190_m = true
+						if _s190_m:
 							GM.aset(GM.vget(self, "v_background_yscale"), GM.vget(self, "v_layer"), l_value)
 							break
-						if _s110_m or GM.eq(_s110, 4.0):
-							_s110_m = true
-						if _s110_m:
+						if _s190_m or GM.eq(_s190, 4.0):
+							_s190_m = true
+						if _s190_m:
 							GM.background_hspeed[int(GM.vget(self, "v_layer"))] = (GM.f_round(l_value))
 							break
-						if _s110_m or GM.eq(_s110, 5.0):
-							_s110_m = true
-						if _s110_m:
+						if _s190_m or GM.eq(_s190, 5.0):
+							_s190_m = true
+						if _s190_m:
 							GM.background_vspeed[int(GM.vget(self, "v_layer"))] = (GM.f_round(l_value))
 							break
-						if _s110_m or GM.eq(_s110, 7.0):
-							_s110_m = true
-						if _s110_m:
+						if _s190_m or GM.eq(_s190, 7.0):
+							_s190_m = true
+						if _s190_m:
 							GM.background_alpha[int(GM.vget(self, "v_layer"))] = l_value
 							break
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackSettings"), 7.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackSettings"), 7.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_value = 0.0
 			l_value = (GM.f_get_color(GM.aget(GM.vget(self, "v_background_blend"), GM.vget(self, "v_layer"))))
 			if ((not GM.eq(l_value, (-1.0)))):
 				GM.aset(GM.vget(self, "v_background_blend"), GM.vget(self, "v_layer"), l_value)
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackImage"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackImage"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_back = 0.0
 			l_back = GM.background_index[int(GM.vget(self, "v_layer"))]
 			GM.background_index[int(GM.vget(self, "v_layer"))] = (-1.0)
 			(GM.f_background_delete(l_back))
 			(self.script_console_map_menuUpdate())
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuBackImage"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuBackImage"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_back = 0.0
 			var l_trans = 0.0
 			l_back = (GM.f_get_open_filename("BMP & JPG|*.bmp;*.jpg", ""))
@@ -4163,9 +4167,9 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				GM.background_index[int(GM.vget(self, "v_layer"))] = (GM.f_background_add(l_back, l_trans, 0.0, 0.0))
 				(self.script_console_map_menuUpdate())
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuTiles"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuTiles"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_im = 0.0
 			var l_trans = 0.0
 			l_im = (GM.f_get_open_filename("BMP & JPG|*.bmp;*.jpg", ""))
@@ -4187,9 +4191,9 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 					if (((GM.view_yview[int(1.0)] + GM.view_hview[int(1.0)]) > (-1.0))):
 						GM.view_yview[int(1.0)] = (-(GM.f_window_get_height()))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuTiles"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuTiles"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_alpha = 0.0
 			l_alpha = (self.script_console_dll_getDialog("SC Map Designer", "Enter in value for Tile Width (1 to 255)", (GM.f_string(GM.vget(self, "v_tileH")))))
 			if ((l_alpha != "")):
@@ -4197,9 +4201,9 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				if (((l_alpha > 0.0) and (l_alpha < 256.0))):
 					GM.vset(self, "v_tileH", l_alpha)
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuTiles"), 3.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuTiles"), 3.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_alpha = 0.0
 			l_alpha = (self.script_console_dll_getDialog("SC Map Designer", "Enter in value for Tile Height (1 to 255)", (GM.f_string(GM.vget(self, "v_tileV")))))
 			if ((l_alpha != "")):
@@ -4207,9 +4211,9 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				if (((l_alpha > 0.0) and (l_alpha < 256.0))):
 					GM.vset(self, "v_tileV", l_alpha)
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuTiles"), 4.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuTiles"), 4.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_alpha = 0.0
 			l_alpha = (self.script_console_dll_getDialog("SC Map Designer", "Enter in value for Tile Offset (0 to 255)", (GM.f_string(GM.vget(self, "v_tileO")))))
 			if ((l_alpha != "")):
@@ -4217,9 +4221,9 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				if (((l_alpha > (-1.0)) and (l_alpha < 256.0))):
 					GM.vset(self, "v_tileO", l_alpha)
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuInclude"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuInclude"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_name = 0.0
 			l_name = (GM.f_get_open_filename("All Files|*.*", ""))
 			if ((((GM.f_file_exists(l_name))) >= 0.5 and (l_name != ""))):
@@ -4229,9 +4233,9 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				GM.vset(self, "v_includeNumber", GM.add(GM.vget(self, "v_includeNumber"), 1.0))
 				GM.aset(GM.vget(self, "v_menuIncludeItem"), GM.vget(self, "v_includeNumber"), (self.script_N_Menu_AddItem(GM.aget(GM.vget(self, "v_menuIncludeItem"), 0.0), (GM.f_filename_name(l_name)))))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuObjects"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuObjects"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_obj = 0.0
 			var l_spr = 0.0
 			var l_trans = 0.0
@@ -4263,9 +4267,9 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 					if (GM.eq(GM.vget(self, "v_objectNumber"), 1.0)):
 						(self.script_N_Menu_ItemSetChecked(GM.aget(GM.vget(self, "v_menuSelect"), 0.0), GM.aget(GM.vget(self, "v_menuSelect"), GM.vget(self, "v_objectNumber")), 1.0))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuObjectSet"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuObjectSet"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_value = 0.0
 			l_value = (self.script_console_dll_getDialog("SC Map Designer", "Enter in new object Name", GM.aget(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 0.0))))
 			if ((l_value != "")):
@@ -4274,9 +4278,9 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				(self.script_N_Menu_ItemSetText(GM.aget(GM.vget(self, "v_menuRemove"), 0.0), GM.aget(GM.vget(self, "v_menuRemove"), GM.add(GM.vget(self, "v_objectCurrent"), 1.0)), l_value))
 				(self.script_N_Menu_ItemSetChecked(GM.aget(GM.vget(self, "v_menuSelect"), 0.0), GM.aget(GM.vget(self, "v_menuSelect"), GM.add(GM.vget(self, "v_objectCurrent"), 1.0)), 1.0))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuObjectSet"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuObjectSet"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_spr = 0.0
 			var l_trans = 0.0
 			l_spr = (GM.f_get_open_filename("BMP, JPG, GIF|*.jpg;*.bmp;*.gif", ""))
@@ -4286,29 +4290,29 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				else:
 					l_trans = 0.0
 				(GM.f_sprite_delete(GM.aget(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 1.0))))
-				for _w112 in GM.with_list((GM.vget(self, "v_marker")), self):
-					if _w112._dead:
+				for _w192 in GM.with_list((GM.vget(self, "v_marker")), self):
+					if _w192._dead:
 						continue
-					_w112.other = self
-					if (GM.eq(GM.vget(_w112, "v_object"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"))):
-						_w112.sprite_index = (-1.0)
+					_w192.other = self
+					if (GM.eq(GM.vget(_w192, "v_object"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"))):
+						_w192.sprite_index = (-1.0)
 				GM.aset(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 1.0), (GM.f_sprite_add(l_spr, 1.0, 0.0, l_trans, 0.0, 0.0, 0.0, 0.0)))
 				GM.aset(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 2.0), (GM.f_filename_name(l_spr)))
 				GM.aset(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 8.0), l_spr)
-				for _w113 in GM.with_list((GM.vget(self, "v_marker")), self):
-					if _w113._dead:
+				for _w193 in GM.with_list((GM.vget(self, "v_marker")), self):
+					if _w193._dead:
 						continue
-					_w113.other = self
-					if (GM.eq(GM.vget(_w113, "v_object"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"))):
-						_w113.sprite_index = GM.aget(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectList"), GM.k2(GM.vget(_w113, "v_object"), 1.0))
+					_w193.other = self
+					if (GM.eq(GM.vget(_w193, "v_object"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"))):
+						_w193.sprite_index = GM.aget(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectList"), GM.k2(GM.vget(_w193, "v_object"), 1.0))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuObjectSet"), 3.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuObjectSet"), 3.0)):
+			_s183_m = true
+		if _s183_m:
 			pass
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuObjectSet"), 4.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuObjectSet"), 4.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_value = 0.0
 			var l_tmp = 0.0
 			var l_tmp2 = 0.0
@@ -4322,74 +4326,74 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 					GM.aset(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), GM.add(4.0, l_tmp2)), l_value)
 			(GM.f_sprite_set_offset(GM.aget(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 1.0)), GM.aget(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 4.0)), GM.aget(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 5.0))))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuObjectSet"), 5.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuObjectSet"), 5.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_value = 0.0
 			l_value = (self.script_console_dll_getDialog("SC Map Designer", "Enter in Depth (0 to -255)", (GM.f_string(GM.aget(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 9.0))))))
 			if ((l_value != "")):
 				l_value = (GM.f_round((self.script_realString(l_value))))
 				if (((l_value > (-256.0)) and (l_value < 1.0))):
 					GM.aset(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 9.0), l_value)
-			for _w114 in GM.with_list((GM.vget(self, "v_marker")), self):
-				if _w114._dead:
+			for _w194 in GM.with_list((GM.vget(self, "v_marker")), self):
+				if _w194._dead:
 					continue
-				_w114.other = self
-				if (GM.eq(GM.vget(_w114, "v_object"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"))):
-					_w114.depth = GM.aget(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectList"), GM.k2(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"), 9.0))
+				_w194.other = self
+				if (GM.eq(GM.vget(_w194, "v_object"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"))):
+					_w194.depth = GM.aget(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectList"), GM.k2(GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"), 9.0))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuObjectSet"), 6.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuObjectSet"), 6.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_value = 0.0
 			l_value = (self.script_console_dll_getDialog("SC Map Designer", "Enter in Parameters values", GM.aget(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 6.0))))
 			if ((l_value != "")):
 				GM.aset(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 6.0), l_value)
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuObjectSet"), 7.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuObjectSet"), 7.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_value = 0.0
 			l_value = (GM.f_get_open_filename("SCCOM Files|*.sccom", "*.sccom"))
 			if ((((GM.f_file_exists(l_value))) >= 0.5 and (l_value != ""))):
 				GM.aset(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 7.0), (GM.f_filename_name(l_value)))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuProperties"), 1.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuProperties"), 1.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_value = 0.0
 			l_value = (self.script_console_dll_getDialog("SC Map Designer", "Enter in Map's Name", GM.aget(GM.vget(self, "v_Prop"), 0.0)))
 			if ((l_value != "")):
 				GM.aset(GM.vget(self, "v_Prop"), 0.0, l_value)
 				GM.room_caption = GM.add(GM.add(GM.add("SC Map Designer:  ", GM.aget(GM.vget(self, "v_modeText"), GM.vget(self, "v_mode"))), " mode -- "), GM.aget(GM.vget(self, "v_Prop"), 0.0))
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuProperties"), 2.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuProperties"), 2.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_value = 0.0
 			l_value = (self.script_console_dll_getDialog("SC Map Designer", "Enter in Version Number", GM.aget(GM.vget(self, "v_Prop"), 1.0)))
 			if ((l_value != "")):
 				GM.aset(GM.vget(self, "v_Prop"), 1.0, l_value)
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuProperties"), 3.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuProperties"), 3.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_value = 0.0
 			l_value = (self.script_console_dll_getDialog("SC Map Designer", "Enter in Designer's Name", GM.aget(GM.vget(self, "v_Prop"), 2.0)))
 			if ((l_value != "")):
 				GM.aset(GM.vget(self, "v_Prop"), 2.0, l_value)
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuProperties"), 4.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuProperties"), 4.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_value = 0.0
 			l_value = (self.script_console_dll_getDialog("SC Map Designer", "Enter in any Comments", GM.aget(GM.vget(self, "v_Prop"), 3.0)))
 			if ((l_value != "")):
 				GM.aset(GM.vget(self, "v_Prop"), 3.0, l_value)
 			break
-		if _s103_m or GM.eq(_s103, GM.aget(GM.vget(self, "v_menuProperties"), 5.0)):
-			_s103_m = true
-		if _s103_m:
+		if _s183_m or GM.eq(_s183, GM.aget(GM.vget(self, "v_menuProperties"), 5.0)):
+			_s183_m = true
+		if _s183_m:
 			var l_value = 0.0
 			l_value = (self.script_console_dll_getDialog("SC Map Designer", "Enter in Game To Load With", GM.aget(GM.vget(self, "v_Prop"), 4.0)))
 			if ((l_value != "")):
@@ -4413,15 +4417,15 @@ func script_console_map_menuCheck(argument0 = 0.0, argument1 = 0.0, argument2 = 
 				var l_objCur = 0.0
 				l_objCur = GM.vget(self, "v_objectCurrent")
 				GM.vset(self, "v_objectCurrent", l_count)
-				for _w115 in GM.with_list((GM.vget(self, "v_marker")), self):
-					if _w115._dead:
+				for _w195 in GM.with_list((GM.vget(self, "v_marker")), self):
+					if _w195._dead:
 						continue
-					_w115.other = self
-					if (GM.eq(GM.vget(_w115, "v_object"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"))):
-						(GM.f_instance_destroy(_w115))
+					_w195.other = self
+					if (GM.eq(GM.vget(_w195, "v_object"), GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"))):
+						(GM.f_instance_destroy(_w195))
 					else:
-						if ((GM.vget(_w115, "v_object") > GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"))):
-							GM.vset(_w115, "v_object", GM.vget(_w115, "v_object") - 1.0)
+						if ((GM.vget(_w195, "v_object") > GM.vget(GM.vget(318.0, "v_MAPDESIGNER"), "v_objectCurrent"))):
+							GM.vset(_w195, "v_object", GM.vget(_w195, "v_object") - 1.0)
 				GM.vset(self, "v_objectCurrent", l_objCur)
 				if (GM.eq(l_count, GM.vget(self, "v_objectCurrent"))):
 					(self.script_N_Menu_ItemSetChecked(GM.aget(GM.vget(self, "v_menuSelect"), 0.0), GM.aget(GM.vget(self, "v_menuSelect"), GM.add(GM.vget(self, "v_objectCurrent"), 1.0)), 0.0))
@@ -4502,12 +4506,12 @@ func script_console_map_press(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0,
 			var l_sV = 0.0
 			l_sH = GM.idiv(GM.mouse_x, GM.vget(self, "v_gridHSnap"))
 			l_sV = GM.idiv(GM.mouse_y, GM.vget(self, "v_gridVSnap"))
-			var _s116 = (GM.vget(self, "v_mode"))
-			var _s116_m = false
-			for _sw117 in range(1):
-				if _s116_m or GM.eq(_s116, 0.0):
-					_s116_m = true
-				if _s116_m:
+			var _s196 = (GM.vget(self, "v_mode"))
+			var _s196_m = false
+			for _sw197 in range(1):
+				if _s196_m or GM.eq(_s196, 0.0):
+					_s196_m = true
+				if _s196_m:
 					if ((GM.vget(self, "v_objectNumber") > 0.0)):
 						if (((((l_sH < GM.idiv(GM.vb(GM.vget(self, "v_grid"), "x"), GM.vget(self, "v_gridHSnap"))) and (l_sV < GM.idiv(GM.vb(GM.vget(self, "v_grid"), "y"), GM.vget(self, "v_gridVSnap")))) and (l_sH > (-1.0))) and (l_sV > (-1.0)))):
 							if (((GM.f_keyboard_check(16.0)))) >= 0.5:
@@ -4517,11 +4521,11 @@ func script_console_map_press(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0,
 									(self.script_N_Menu_ItemSetChecked(GM.aget(GM.vget(self, "v_menuSelect"), 0.0), GM.aget(GM.vget(self, "v_menuSelect"), GM.add(GM.vget(self, "v_objectCurrent"), 1.0)), 1.0))
 							else:
 								if (((GM.f_instance_exists(GM.aget(GM.vget(self, "v_objectA"), GM.k2(l_sH, l_sV)))))) >= 0.5:
-									for _w118 in GM.with_list((GM.aget(GM.vget(self, "v_objectA"), GM.k2(l_sH, l_sV))), self):
-										if _w118._dead:
+									for _w198 in GM.with_list((GM.aget(GM.vget(self, "v_objectA"), GM.k2(l_sH, l_sV))), self):
+										if _w198._dead:
 											continue
-										_w118.other = self
-										(GM.f_instance_destroy(_w118))
+										_w198.other = self
+										(GM.f_instance_destroy(_w198))
 									GM.aset(GM.vget(self, "v_objectA"), GM.k2(l_sH, l_sV), (-100.0))
 								if (not (((GM.f_keyboard_check(17.0))) >= 0.5)):
 									GM.aset(GM.vget(self, "v_objectA"), GM.k2(l_sH, l_sV), (GM.f_instance_create((l_sH * GM.vget(self, "v_gridHSnap")), (l_sV * GM.vget(self, "v_gridVSnap")), GM.vget(self, "v_marker"))))
@@ -4529,9 +4533,9 @@ func script_console_map_press(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0,
 									GM.vsetb(GM.aget(GM.vget(self, "v_objectA"), GM.k2(l_sH, l_sV)), "sprite_index", GM.aget(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 1.0)))
 									GM.vsetb(GM.aget(GM.vget(self, "v_objectA"), GM.k2(l_sH, l_sV)), "depth", GM.aget(GM.vget(self, "v_objectList"), GM.k2(GM.vget(self, "v_objectCurrent"), 9.0)))
 					break
-				if _s116_m or GM.eq(_s116, 1.0):
-					_s116_m = true
-				if _s116_m:
+				if _s196_m or GM.eq(_s196, 1.0):
+					_s196_m = true
+				if _s196_m:
 					if ((GM.mouse_y < 0.0)):
 						GM.vset(self, "v_tileHSlot", GM.idiv(GM.mouse_x, (GM.add(GM.vget(self, "v_tileH"), GM.vget(self, "v_tileO")))))
 						GM.vset(self, "v_tileVSlot", GM.idiv(((GM.mouse_y - GM.vget(self, "v_tileY"))), (GM.add(GM.vget(self, "v_tileV"), GM.vget(self, "v_tileO")))))
@@ -4769,11 +4773,11 @@ func script_console_map_settingsLoad(argument0 = 0.0, argument1 = 0.0, argument2
 	GM.view_yview[int(1.0)] = GM.vget(self, "v_tileY")
 	if (((GM.view_yview[int(1.0)] + GM.view_hview[int(1.0)]) > (-1.0))):
 		GM.view_yview[int(1.0)] = (-(GM.f_window_get_height()))
-	for _w119 in GM.with_list((GM.vget(self, "v_marker")), self):
-		if _w119._dead:
+	for _w199 in GM.with_list((GM.vget(self, "v_marker")), self):
+		if _w199._dead:
 			continue
-		_w119.other = self
-		(GM.f_instance_destroy(_w119))
+		_w199.other = self
+		(GM.f_instance_destroy(_w199))
 	if ((GM.vget(self, "v_objectNumber") > 0.0)):
 		(self.script_N_Menu_ItemSetChecked(GM.aget(GM.vget(self, "v_menuSelect"), 0.0), GM.aget(GM.vget(self, "v_menuSelect"), GM.add(GM.vget(self, "v_objectCurrent"), 1.0)), 0.0))
 	l_count = 0.0
@@ -5389,11 +5393,11 @@ func rc_15():
 func rc_16():
 	GM.G["par"] = 3.0
 func rc_18():
-	for _w120 in GM.with_list((271.0), self):
-		if _w120._dead:
+	for _w200 in GM.with_list((271.0), self):
+		if _w200._dead:
 			continue
-		_w120.other = self
-		_w120.visible = 1.0
+		_w200.other = self
+		_w200.visible = 1.0
 func rc_19():
 	GM.G["par"] = 3.0
 func rc_21():

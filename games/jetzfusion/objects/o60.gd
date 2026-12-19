@@ -6,16 +6,16 @@ func ev_create():
 	speed = 30.0
 	alarm[int(0.0)] = 25.0
 func ev_alarm_0():
-	for _w53 in GM.with_list((62.0), self):
-		if _w53._dead:
+	for _w65 in GM.with_list((62.0), self):
+		if _w65._dead:
 			continue
-		_w53.other = self
-		(GM.f_instance_destroy(_w53))
-	for _w54 in GM.with_list((61.0), self):
-		if _w54._dead:
+		_w65.other = self
+		(GM.f_instance_destroy(_w65))
+	for _w66 in GM.with_list((61.0), self):
+		if _w66._dead:
 			continue
-		_w54.other = self
-		(GM.f_instance_destroy(_w54))
+		_w66.other = self
+		(GM.f_instance_destroy(_w66))
 	(GM.f_instance_destroy(self))
 func ev_step():
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 62.0))

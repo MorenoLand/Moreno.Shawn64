@@ -10,14 +10,14 @@ func ev_step():
 								if (((absf((GM.f_instance_number(1895.0)) - 0.0) < 0.00001))):
 									if (((absf((GM.f_instance_number(557.0)) - 0.0) < 0.00001))):
 										if (((absf((GM.f_instance_number(574.0)) - 0.0) < 0.00001))):
-											for _w365 in GM.with_list((67.0), self):
-												if _w365._dead:
+											for _w398 in GM.with_list((67.0), self):
+												if _w398._dead:
 													continue
-												_w365.other = self
+												_w398.other = self
 												GM.vset(0.0, "v_poopoo", 1.0)
-												GM.vset(_w365, "v_show", 1.0)
-												GM.vset(_w365, "v_mytext", "Fill your damage meter up to the max!!")
-												GM.vset(_w365, "v_mytext2", "")
-												GM.vset(_w365, "v_mytext3", "")
+												GM.vset(_w398, "v_show", 1.0)
+												GM.vset(_w398, "v_mytext", "Fill your damage meter up to the max!!")
+												GM.vset(_w398, "v_mytext2", "")
+												GM.vset(_w398, "v_mytext3", "")
 											(GM.f_instance_create(0.0, 0.0, 1901.0))
 											(GM.f_instance_destroy(self))

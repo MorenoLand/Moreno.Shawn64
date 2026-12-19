@@ -1,10 +1,17 @@
 extends "res://games/fwm/scripts.gd"
-var v_shotnumber = 0.0
 func ev_mouse_4():
-	if (((v_shotnumber > 1.0))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w65 in GM.with_list((1.0), self):
+		if _w65._dead:
+			continue
+		_w65.other = self
+		if not ((((GM.vget(_w65, "v_shotnumber") > 1.0)))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_sound_play(0.0))
-		for _w23 in GM.with_list((1.0), self):
-			if _w23._dead:
+		for _w66 in GM.with_list((1.0), self):
+			if _w66._dead:
 				continue
-			_w23.other = self
-			GM.vset(_w23, "v_shotnumber", GM.vget(_w23, "v_shotnumber") + (-1.0))
+			_w66.other = self
+			GM.vset(_w66, "v_shotnumber", GM.vget(_w66, "v_shotnumber") + (-1.0))

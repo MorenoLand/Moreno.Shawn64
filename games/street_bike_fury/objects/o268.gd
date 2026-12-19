@@ -21,13 +21,13 @@ func ev_col_0():
 		(GM.f_sound_play(52.0))
 		(GM.f_motion_add(self, GM.vb(self.other, "direction"), (5.0 + (GM.f_random(3.0)))))
 		alarm[int(3.0)] = 120.0
-		for _w122 in GM.with_list((v_wee), self):
-			if _w122._dead:
+		for _w130 in GM.with_list((v_wee), self):
+			if _w130._dead:
 				continue
-			_w122.other = self
-			(GM.f_motion_add(_w122, (GM.f_random(360.0)), (10.0 + (GM.f_random(3.0)))))
+			_w130.other = self
+			(GM.f_motion_add(_w130, (GM.f_random(360.0)), (10.0 + (GM.f_random(3.0)))))
 		(GM.f_instance_create(x, y, 261.0))
-		for _r123 in range(int((50.0))):
+		for _r131 in range(int((50.0))):
 			v_set = (GM.f_instance_create(((x - 80.0) + (GM.f_random(160.0))), ((y - 50.0) + (GM.f_random(100.0))), 249.0))
 			GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 			GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)

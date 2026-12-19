@@ -2,7 +2,6 @@ extends "res://games/jetzrampage/scripts.gd"
 var v_bombpower = 0.0
 var v_pow = 0.0
 var v_shotready = 0.0
-var v_start = 0.0
 func ev_create():
 	v_pow = 0.0
 	v_shotready = 1.0
@@ -10,7 +9,15 @@ func ev_create():
 func ev_alarm_0():
 	v_shotready = 1.0
 func ev_key_17():
-	if (((absf(v_start - 1.0) < 0.00001))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w20 in GM.with_list((0.0), self):
+		if _w20._dead:
+			continue
+		_w20.other = self
+		if not ((((absf(GM.vget(_w20, "v_start") - 1.0) < 0.00001)))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		if (((absf(v_shotready - 1.0) < 0.00001))):
 			if (((GM.vb(0.0, "hspeed") > 0.0))):
 				if (((absf(GM.vget(0.0, "v_weaponselect") - 1.0) < 0.00001))):
@@ -32,7 +39,7 @@ func ev_key_17():
 										v_bombpower = v_bombpower + 0.5
 							else:
 								if (((absf(GM.vget(0.0, "v_weaponselect") - 3.0) < 0.00001))):
-									for _r20 in range(int((10.0))):
+									for _r21 in range(int((10.0))):
 										(GM.f_instance_create((GM.vb(0.0, "x") + 68.0), (GM.vb(0.0, "y") + 36.0), 196.0))
 			else:
 				if (((absf(GM.vget(0.0, "v_weaponselect") - 1.0) < 0.00001))):
@@ -54,7 +61,7 @@ func ev_key_17():
 										v_bombpower = v_bombpower + 0.5
 							else:
 								if (((absf(GM.vget(0.0, "v_weaponselect") - 3.0) < 0.00001))):
-									for _r21 in range(int((10.0))):
+									for _r22 in range(int((10.0))):
 										(GM.f_instance_create((GM.vb(0.0, "x") + 9.0), (GM.vb(0.0, "y") + 36.0), 197.0))
 func ev_draw():
 	if (((absf((GM.f_instance_number(0.0)) - 1.0) < 0.00001))):
@@ -106,7 +113,15 @@ func ev_keypress_17():
 	if (((absf(GM.vget(0.0, "v_weaponselect") - 3.0) < 0.00001))):
 		(GM.f_sound_loop(75.0))
 	if (((absf(GM.vget(0.0, "v_weaponselect") - 6.0) < 0.00001))):
-		if (((absf(v_start - 1.0) < 0.00001))):
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w23 in GM.with_list((0.0), self):
+			if _w23._dead:
+				continue
+			_w23.other = self
+			if not ((((absf(GM.vget(_w23, "v_start") - 1.0) < 0.00001)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
 			if (((GM.G["bombs"] > 0.0))):
 				GM.G["bombs"] = GM.G["bombs"] + (-1.0)
 				if (((absf(GM.vget(0.0, "v_guyright") - 1.0) < 0.00001))):
@@ -118,22 +133,30 @@ func ev_keyrelease_17():
 	(GM.f_sound_stop(75.0))
 	(GM.f_sound_stop(74.0))
 	if (((absf(GM.vget(0.0, "v_weaponselect") - 5.0) < 0.00001))):
-		if (((absf(v_start - 1.0) < 0.00001))):
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w24 in GM.with_list((0.0), self):
+			if _w24._dead:
+				continue
+			_w24.other = self
+			if not ((((absf(GM.vget(_w24, "v_start") - 1.0) < 0.00001)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
 			if (((absf((GM.f_instance_number(100.0)) - 0.0) < 0.00001))):
 				if (((GM.G["bombs"] > 0.0))):
-					for _w22 in GM.with_list((67.0), self):
-						if _w22._dead:
+					for _w25 in GM.with_list((67.0), self):
+						if _w25._dead:
 							continue
-						_w22.other = self
-						GM.vset(_w22, "v_thrower", GM.vget(3.0, "v_bombpower"))
+						_w25.other = self
+						GM.vset(_w25, "v_thrower", GM.vget(3.0, "v_bombpower"))
 					GM.G["bombs"] = GM.G["bombs"] + (-1.0)
-					for _w23 in GM.with_list((2.0), self):
-						if _w23._dead:
+					for _w26 in GM.with_list((2.0), self):
+						if _w26._dead:
 							continue
-						_w23.other = self
-						(GM.f_instance_create((_w23.x + 0.0), (_w23.y + 0.0), 100.0))
-					for _w24 in GM.with_list((2.0), self):
-						if _w24._dead:
+						_w26.other = self
+						(GM.f_instance_create((_w26.x + 0.0), (_w26.y + 0.0), 100.0))
+					for _w27 in GM.with_list((2.0), self):
+						if _w27._dead:
 							continue
-						_w24.other = self
-						(GM.f_instance_destroy(_w24))
+						_w27.other = self
+						(GM.f_instance_destroy(_w27))

@@ -12,29 +12,29 @@ func ev_step():
 	if (((y > 500.0))):
 		y = 530.0
 	if ((GM.eq(v_stick, 1.0))):
-		for _r67 in range(int((100.0))):
+		for _r72 in range(int((100.0))):
 			pass
 func ev_col_12():
 	if (((absf(GM.vget(self.other, "v_frank") - 1.0) < 0.00001))):
 		(GM.f_sound_play(14.0))
 		(GM.f_instance_destroy(self))
-		for _w68 in GM.with_list((self.other), self):
-			if _w68._dead:
+		for _w73 in GM.with_list((self.other), self):
+			if _w73._dead:
 				continue
-			_w68.other = self
-			_w68.sprite_index = 26.0
-			_w68.image_speed = 1.0
+			_w73.other = self
+			_w73.sprite_index = 26.0
+			_w73.image_speed = 1.0
 		GM.vset(self.other, "v_frank", 0.0)
 func ev_col_10():
 	if (((absf(GM.vget(self.other, "v_frank") - 1.0) < 0.00001))):
 		(GM.f_sound_play(14.0))
 		(GM.f_instance_destroy(self))
-		for _w69 in GM.with_list((self.other), self):
-			if _w69._dead:
+		for _w74 in GM.with_list((self.other), self):
+			if _w74._dead:
 				continue
-			_w69.other = self
-			_w69.sprite_index = 26.0
-			_w69.image_speed = 1.0
+			_w74.other = self
+			_w74.sprite_index = 26.0
+			_w74.image_speed = 1.0
 		GM.vset(self.other, "v_frank", 0.0)
 func ev_col_8():
 	(GM.f_instance_destroy(self))
@@ -42,32 +42,32 @@ func ev_col_7():
 	if (((absf(GM.vget(self.other, "v_frank") - 1.0) < 0.00001))):
 		(GM.f_sound_play(14.0))
 		(GM.f_instance_destroy(self))
-		for _w70 in GM.with_list((self.other), self):
-			if _w70._dead:
+		for _w75 in GM.with_list((self.other), self):
+			if _w75._dead:
 				continue
-			_w70.other = self
-			_w70.sprite_index = 27.0
-			_w70.image_speed = 1.0
+			_w75.other = self
+			_w75.sprite_index = 27.0
+			_w75.image_speed = 1.0
 		GM.vset(self.other, "v_frank", 0.0)
 func ev_col_5():
 	if (((absf(GM.vget(self.other, "v_frank") - 1.0) < 0.00001))):
 		(GM.f_sound_play(14.0))
 		(GM.f_instance_destroy(self))
-		for _w71 in GM.with_list((self.other), self):
-			if _w71._dead:
+		for _w76 in GM.with_list((self.other), self):
+			if _w76._dead:
 				continue
-			_w71.other = self
-			_w71.sprite_index = 27.0
-			_w71.image_speed = 1.0
+			_w76.other = self
+			_w76.sprite_index = 27.0
+			_w76.image_speed = 1.0
 		GM.vset(self.other, "v_frank", 0.0)
 func ev_col_1():
 	if (((absf(GM.vget(self.other, "v_frank") - 1.0) < 0.00001))):
 		(GM.f_sound_play(14.0))
 		(GM.f_instance_destroy(self))
-		for _w72 in GM.with_list((self.other), self):
-			if _w72._dead:
+		for _w77 in GM.with_list((self.other), self):
+			if _w77._dead:
 				continue
-			_w72.other = self
-			_w72.sprite_index = 27.0
-			_w72.image_speed = 1.0
+			_w77.other = self
+			_w77.sprite_index = 27.0
+			_w77.image_speed = 1.0
 		GM.vset(self.other, "v_frank", 0.0)

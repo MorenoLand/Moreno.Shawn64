@@ -2,12 +2,12 @@ extends "res://games/jetzfusion/scripts.gd"
 func ev_col_7():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):
-			for _w562 in GM.with_list((49.0), self):
-				if _w562._dead:
+			for _w584 in GM.with_list((49.0), self):
+				if _w584._dead:
 					continue
-				_w562.other = self
-				GM.vset(_w562, "v_mytext", "Adam:  I hate to see those fine men's asses go to waste.  Oh well...  I still have about 50 more men I have slep with still chasing after me for there money.  That's right... I pay men to sleep with me.  Kill them too please!")
-				_w562.alarm[int(0.0)] = 15.0
+				_w584.other = self
+				GM.vset(_w584, "v_mytext", "Adam:  I hate to see those fine men's asses go to waste.  Oh well...  I still have about 50 more men I have slep with still chasing after me for there money.  That's right... I pay men to sleep with me.  Kill them too please!")
+				_w584.alarm[int(0.0)] = 15.0
 func ev_keypress_13():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):

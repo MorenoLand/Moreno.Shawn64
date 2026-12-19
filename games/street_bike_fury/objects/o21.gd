@@ -72,7 +72,7 @@ func ev_col_76():
 	if ((absf(depth - 5.0) >= 0.00001)):
 		hspeed = 0.0
 		(GM.f_sound_play(20.0))
-		for _r46 in range(int((30.0))):
+		for _r48 in range(int((30.0))):
 			v_wee = (GM.f_instance_create(((x - 40.0) + (GM.f_random(80.0))), ((y + 20.0) + (GM.f_random(10.0))), 81.0))
 			GM.vsetb(v_wee, "direction", (GM.f_random(180.0)))
 			GM.vsetb(v_wee, "speed", (1.0 + (GM.f_random(7.0))))

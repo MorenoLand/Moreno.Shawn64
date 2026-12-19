@@ -26,9 +26,9 @@ func ev_stepbegin():
 		speed = speed + 3.0
 func ev_step():
 	y = ((GM.vb(7.0, "y") - 3.0) + 29.0)
-	for _r912 in range(int((2.0))):
+	for _r946 in range(int((2.0))):
 		(GM.f_instance_create(x, y, 1023.0))
-	for _r913 in range(int((10.0))):
+	for _r947 in range(int((10.0))):
 		(GM.f_instance_create((GM.vb(7.0, "x") + v_xxx), (GM.vb(7.0, "y") + v_yyy), 1024.0))
 	if (((x > GM.vb(7.0, "x")) and (absf(GM.vget(7.0, "v_guyleft") - 1.0) < 0.00001))):
 		(GM.f_instance_destroy(self))
@@ -41,7 +41,7 @@ func ev_step():
 func ev_other_10():
 	speed = (-3.0)
 	(GM.f_sound_play(238.0))
-	for _r914 in range(int((5.0))):
+	for _r948 in range(int((5.0))):
 		(GM.f_instance_create(x, y, 493.0))
 func ev_draw():
 	(GM.f_draw_set_color(16777215.0))

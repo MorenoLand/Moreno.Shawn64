@@ -48,11 +48,11 @@ func ev_alarm_5():
 		v_set = (GM.f_instance_create(v_xxx, v_yyy, 241.0))
 		GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + GM.vb(0.0, "hspeed"))
 		GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + GM.vb(0.0, "vspeed"))
-		for _w161 in GM.with_list((v_set), self):
-			if _w161._dead:
+		for _w169 in GM.with_list((v_set), self):
+			if _w169._dead:
 				continue
-			_w161.other = self
-			(GM.f_motion_add(_w161, 90.0, 15.0))
+			_w169.other = self
+			(GM.f_motion_add(_w169, 90.0, 15.0))
 		v_swing2 = 1.0
 		alarm[int(9.0)] = 10.0
 func ev_step():
@@ -110,11 +110,11 @@ func ev_step():
 			GM.vsetb(v_set, "depth", (depth - 1.0))
 			if not ((((GM.f_sound_isplaying(71.0)))) >= 0.5):
 				(GM.f_sound_play(71.0))
-			for _w162 in GM.with_list((v_set), self):
-				if _w162._dead:
+			for _w170 in GM.with_list((v_set), self):
+				if _w170._dead:
 					continue
-				_w162.other = self
-				(GM.f_motion_add(_w162, (((GM.f_point_direction(_w162.x, _w162.y, GM.vb(0.0, "x"), GM.vb(0.0, "y"))) - 5.0) + (GM.f_random(10.0))), (15.0 + (GM.f_random(10.0)))))
+				_w170.other = self
+				(GM.f_motion_add(_w170, (((GM.f_point_direction(_w170.x, _w170.y, GM.vb(0.0, "x"), GM.vb(0.0, "y"))) - 5.0) + (GM.f_random(10.0))), (15.0 + (GM.f_random(10.0)))))
 		if ((x < GM.vb(0.0, "x"))):
 			(GM.f_motion_add(self, v_tilt, (((GM.vb(0.0, "x") - x)) / 1200.0)))
 			if ((x > (GM.vb(0.0, "x") - 300.0))):

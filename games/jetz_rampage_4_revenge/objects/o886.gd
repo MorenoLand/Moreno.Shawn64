@@ -34,37 +34,37 @@ func ev_step():
 func ev_col_656():
 	(GM.f_sound_stop(234.0))
 	(GM.f_sound_stop(233.0))
-	for _r864 in range(int((50.0))):
+	for _r898 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random((sprite_width - 2.5)))), (y + (GM.f_random((sprite_height - 2.5)))), 599.0))
-	for _r865 in range(int((15.0))):
+	for _r899 in range(int((15.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
 	(GM.f_sound_play(139.0))
 	(GM.f_instance_destroy(self))
-	for _w866 in GM.with_list((self.other), self):
-		if _w866._dead:
+	for _w900 in GM.with_list((self.other), self):
+		if _w900._dead:
 			continue
-		_w866.other = self
-		(GM.f_instance_destroy(_w866))
+		_w900.other = self
+		(GM.f_instance_destroy(_w900))
 func ev_col_502():
 	if ((v_mypower > 0.0)):
-		for _r867 in range(int((15.0))):
+		for _r901 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random((sprite_width - 2.5)))), (y + (GM.f_random((sprite_height - 2.5)))), 599.0))
 		v_mypower = v_mypower - 1.0
 	else:
 		(GM.f_sound_stop(234.0))
 		(GM.f_sound_stop(233.0))
-		for _r868 in range(int((50.0))):
+		for _r902 in range(int((50.0))):
 			(GM.f_instance_create((x + (GM.f_random((sprite_width - 2.5)))), (y + (GM.f_random((sprite_height - 2.5)))), 599.0))
-		for _r869 in range(int((15.0))):
+		for _r903 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
 		(GM.f_sound_play(139.0))
 		(GM.f_instance_destroy(self))
 	(GM.f_sound_play(127.0))
-	for _w870 in GM.with_list((self.other), self):
-		if _w870._dead:
+	for _w904 in GM.with_list((self.other), self):
+		if _w904._dead:
 			continue
-		_w870.other = self
-		(GM.f_instance_destroy(_w870))
+		_w904.other = self
+		(GM.f_instance_destroy(_w904))
 func ev_col_491():
 	if ((v_firepower > 0.0)):
 		v_woot = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 490.0))
@@ -82,9 +82,9 @@ func ev_other_11():
 func ev_other_10():
 	(GM.f_sound_stop(234.0))
 	(GM.f_sound_stop(233.0))
-	for _r871 in range(int((50.0))):
+	for _r905 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random((sprite_width - 2.5)))), (y + (GM.f_random((sprite_height - 2.5)))), 599.0))
-	for _r872 in range(int((15.0))):
+	for _r906 in range(int((15.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
 	(GM.f_sound_play(139.0))
 	(GM.f_instance_destroy(self))

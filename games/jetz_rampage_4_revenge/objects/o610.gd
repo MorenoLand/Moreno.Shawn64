@@ -10,7 +10,7 @@ func ev_step():
 	else:
 		image_speed = 0.0
 func ev_col_604():
-	for _r239 in range(int((25.0))):
+	for _r256 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random((sprite_width - 3.0)))), (y + (GM.f_random((sprite_height - 3.0)))), 609.0))
 	(GM.f_sound_play(126.0))
 	(GM.f_instance_destroy(self))

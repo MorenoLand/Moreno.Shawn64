@@ -111,13 +111,13 @@ func ev_col_656():
 	v_wowza = (GM.f_instance_create(x, y, 928.0))
 	GM.vsetb(v_wowza, "hspeed", GM.vb(v_wowza, "hspeed") + hspeed)
 	GM.vsetb(v_wowza, "vspeed", GM.vb(v_wowza, "vspeed") + vspeed)
-	for _r546 in range(int((13.0))):
+	for _r575 in range(int((13.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
-	for _r547 in range(int((50.0))):
+	for _r576 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-	for _r548 in range(int((10.0))):
+	for _r577 in range(int((10.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 637.0))
-	for _r549 in range(int((2.0))):
+	for _r578 in range(int((2.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 717.0))
 	(GM.f_instance_destroy(self))
 func ev_col_502():
@@ -130,13 +130,13 @@ func ev_col_502():
 		v_wowza = (GM.f_instance_create(x, y, 928.0))
 		GM.vsetb(v_wowza, "hspeed", GM.vb(v_wowza, "hspeed") + hspeed)
 		GM.vsetb(v_wowza, "vspeed", GM.vb(v_wowza, "vspeed") + vspeed)
-		for _r550 in range(int((13.0))):
+		for _r579 in range(int((13.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
-		for _r551 in range(int((50.0))):
+		for _r580 in range(int((50.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-		for _r552 in range(int((10.0))):
+		for _r581 in range(int((10.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 637.0))
-		for _r553 in range(int((2.0))):
+		for _r582 in range(int((2.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 717.0))
 		(GM.f_instance_destroy(self))
 func ev_other_15():

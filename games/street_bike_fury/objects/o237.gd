@@ -60,11 +60,11 @@ func ev_alarm_5():
 		v_set = (GM.f_instance_create(v_xxx, v_yyy, 241.0))
 		GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + GM.vb(0.0, "hspeed"))
 		GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + GM.vb(0.0, "vspeed"))
-		for _w152 in GM.with_list((v_set), self):
-			if _w152._dead:
+		for _w160 in GM.with_list((v_set), self):
+			if _w160._dead:
 				continue
-			_w152.other = self
-			(GM.f_motion_add(_w152, 90.0, 15.0))
+			_w160.other = self
+			(GM.f_motion_add(_w160, 90.0, 15.0))
 		v_swing2 = 1.0
 		alarm[int(9.0)] = 10.0
 func ev_step():
@@ -137,7 +137,7 @@ func ev_col_0():
 			v_swing = 2.0
 			v_shotready = 0.0
 			alarm[int(6.0)] = 40.0
-			for _r153 in range(int((15.0))):
+			for _r161 in range(int((15.0))):
 				v_wee = (GM.f_instance_create(x, y, 72.0))
 				GM.vsetb(v_wee, "direction", (GM.f_random(360.0)))
 				GM.vsetb(v_wee, "speed", (GM.f_random(5.0)))

@@ -48,11 +48,11 @@ func ev_other_10():
 		(GM.f_instance_create(120.0, 1020.0, 628.0))
 	else:
 		(GM.f_instance_create(GM.vb(896.0, "x"), GM.vb(896.0, "y"), 7.0))
-	for _w114 in GM.with_list((896.0), self):
-		if _w114._dead:
+	for _w131 in GM.with_list((896.0), self):
+		if _w131._dead:
 			continue
-		_w114.other = self
-		(GM.f_instance_destroy(_w114))
+		_w131.other = self
+		(GM.f_instance_destroy(_w131))
 	(GM.f_instance_destroy(self))
 func ev_other_0():
 	GM.G["songc"] = GM.G["songc"] + 1.0
@@ -63,11 +63,11 @@ func ev_other_0():
 		(GM.f_instance_create(120.0, 1020.0, 628.0))
 	else:
 		(GM.f_instance_create(GM.vb(896.0, "x"), GM.vb(896.0, "y"), 7.0))
-	for _w115 in GM.with_list((896.0), self):
-		if _w115._dead:
+	for _w132 in GM.with_list((896.0), self):
+		if _w132._dead:
 			continue
-		_w115.other = self
-		(GM.f_instance_destroy(_w115))
+		_w132.other = self
+		(GM.f_instance_destroy(_w132))
 	(GM.f_instance_destroy(self))
 func ev_draw():
 	(GM.f_draw_sprite(932.0, (-1.0), GM.view_xview[0], (GM.view_yview[0] - 10.0)))

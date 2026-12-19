@@ -61,7 +61,7 @@ func ev_other_11():
 			(GM.f_instance_create(x, y, 498.0))
 		speed = (speed / 5.0)
 func ev_other_10():
-	for _r624 in range(int((5.0))):
+	for _r653 in range(int((5.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 618.0))
 	(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 659.0))
 func ev_draw():

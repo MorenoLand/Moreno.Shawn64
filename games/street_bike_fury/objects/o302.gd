@@ -14,11 +14,11 @@ func ev_step():
 func ev_other_10():
 	sprite_index = 215.0
 	v_shot = 1.0
-	for _r132 in range(int((10.0))):
+	for _r140 in range(int((10.0))):
 		v_this = (GM.f_instance_create((x + 70.0), (y + 22.0), 303.0))
 		GM.vsetb(v_this, "hspeed", (GM.vb(0.0, "hspeed") - (GM.f_random(10.0))))
 		GM.vsetb(v_this, "vspeed", (-(GM.f_random(15.0))))
-	for _r133 in range(int((50.0))):
+	for _r141 in range(int((50.0))):
 		v_this = (GM.f_instance_create((x + 70.0), (y + 22.0), 285.0))
 		GM.vsetb(v_this, "hspeed", ((GM.vb(0.0, "hspeed") - 5.0) + (GM.f_random(10.0))))
 		GM.vsetb(v_this, "vspeed", ((-15.0) + (GM.f_random(30.0))))

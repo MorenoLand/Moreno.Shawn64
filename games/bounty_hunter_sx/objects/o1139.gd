@@ -1,5 +1,4 @@
 extends "res://games/bounty_hunter_sx/scripts.gd"
-var v_image_single = 0.0
 var v_my_direction = 0.0
 var v_myhealth = 0.0
 var v_myhealths = 0.0
@@ -146,7 +145,7 @@ func ev_col_489():
 		(GM.f_instance_destroy(self))
 func ev_other_1():
 	(self.script_outside_bounce(0.0, 0.0, 0.0, 0.0, 0.0))
-	v_image_single = (direction / 11.25)
+	image_single = (direction / 11.25)
 func ev_draw():
 	(GM.f_draw_sprite(1057.0, (direction / 11.25), (x + 0.0), (y + 0.0)))
 	(GM.f_draw_sprite(1087.0, (-1.0), (((x / 66.6) + GM.view_xview[0]) + 874.0), (((y / 66.6) + GM.view_yview[0]) + 618.0)))

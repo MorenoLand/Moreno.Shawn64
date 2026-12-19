@@ -19,7 +19,7 @@ func ev_col_489():
 	if (((GM.vb(self.other, "y") > 100.0))):
 		if (not (((absf(vspeed - 0.0) < 0.00001)))):
 			if ((speed > 5.0)):
-				for _r280 in range(int((5.0))):
+				for _r297 in range(int((5.0))):
 					v_shot = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 654.0))
 					GM.vsetb(v_shot, "direction", (20.0 + (GM.f_random(140.0))))
 					GM.vsetb(v_shot, "depth", (depth - 1.0))

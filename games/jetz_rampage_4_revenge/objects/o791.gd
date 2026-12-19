@@ -11,12 +11,12 @@ func ev_destroy():
 func ev_stepend():
 	if (((GM.f_keyboard_check(39.0)))) >= 0.5:
 		if ((hspeed > 0.0)):
-			for _r460 in range(int((10.0))):
+			for _r489 in range(int((10.0))):
 				(GM.f_instance_create((x + 4.0), (y + 41.0), 811.0))
 		(GM.f_motion_add(self, 0.0, 0.8))
 	if (((GM.f_keyboard_check(37.0)))) >= 0.5:
 		if ((hspeed < 0.0)):
-			for _r461 in range(int((10.0))):
+			for _r490 in range(int((10.0))):
 				(GM.f_instance_create((x + 151.0), (y + 41.0), 811.0))
 		(GM.f_motion_add(self, 180.0, 0.8))
 	if (((GM.f_keyboard_check(38.0)))) >= 0.5:

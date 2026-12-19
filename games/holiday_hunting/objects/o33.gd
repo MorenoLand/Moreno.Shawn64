@@ -1,10 +1,9 @@
 extends "res://games/holiday_hunting/scripts.gd"
 var v_image_scale = 0.0
-var v_image_single = 0.0
 var v_what = 0.0
 func ev_create():
 	v_what = y
-	v_image_single = (GM.f_floor((y / ((GM.room_height / 10.0)))))
+	image_single = (GM.f_floor((y / ((GM.room_height / 10.0)))))
 	v_image_scale = (1.0 / ((GM.room_height / y)))
 	if ((y > GM.vb(15.0, "y"))):
 		depth = 1.0

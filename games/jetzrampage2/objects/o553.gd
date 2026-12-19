@@ -42,12 +42,12 @@ func ev_col_10():
 		if (((v_mypower > 0.0))):
 			(GM.f_sound_play(86.0))
 		if (((absf(v_mypower - 0.0) < 0.00001))):
-			for _r250 in range(int((30.0))):
+			for _r276 in range(int((30.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 			(GM.f_instance_destroy(self))
 		else:
 			(GM.f_sound_play(12.0))
-			for _r251 in range(int((30.0))):
+			for _r277 in range(int((30.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 func ev_other_0():
 	y = y + (-10.0)

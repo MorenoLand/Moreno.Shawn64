@@ -5,16 +5,16 @@ func ev_create():
 func ev_step():
 	if (((x < 0.0))):
 		GM.view_object[0] = 7.0
-		for _w46 in GM.with_list((11.0), self):
-			if _w46._dead:
+		for _w48 in GM.with_list((11.0), self):
+			if _w48._dead:
 				continue
-			_w46.other = self
-			(GM.f_instance_create((_w46.x + 0.0), (_w46.y + 0.0), 9.0))
-		for _w47 in GM.with_list((11.0), self):
-			if _w47._dead:
+			_w48.other = self
+			(GM.f_instance_create((_w48.x + 0.0), (_w48.y + 0.0), 9.0))
+		for _w49 in GM.with_list((11.0), self):
+			if _w49._dead:
 				continue
-			_w47.other = self
-			(GM.f_instance_destroy(_w47))
+			_w49.other = self
+			(GM.f_instance_destroy(_w49))
 		(GM.f_instance_destroy(self))
 	if not ((((absf(GM.view_xview[0] - 0.0) < 0.00001) or (absf(GM.view_xview[0] - (GM.room_width - 800.0)) < 0.00001)))):
 		GM.background_hspeed[int(1.0)] = (hspeed / 15.0)

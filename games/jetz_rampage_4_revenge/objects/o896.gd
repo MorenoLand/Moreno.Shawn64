@@ -13,14 +13,14 @@ func ev_alarm_2():
 		v_woot = (GM.f_instance_create(x, y, 711.0))
 		GM.vsetb(v_woot, "sprite_index", 504.0)
 		GM.vset(v_woot, "v_persond", (GM.f_floor((GM.f_random(13.99)))))
-		for _w518 in GM.with_list((v_woot), self):
-			if _w518._dead:
+		for _w547 in GM.with_list((v_woot), self):
+			if _w547._dead:
 				continue
-			_w518.other = self
-			(GM.f_motion_add(_w518, (10.0 + (GM.f_random(30.0))), (20.0 + (GM.f_random(15.0)))))
-			GM.vset(_w518, "v_mypower", (-1.0))
-			_w518.ev_user(0.0)
-			_w518.ev_user(1.0)
+			_w547.other = self
+			(GM.f_motion_add(_w547, (10.0 + (GM.f_random(30.0))), (20.0 + (GM.f_random(15.0)))))
+			GM.vset(_w547, "v_mypower", (-1.0))
+			_w547.ev_user(0.0)
+			_w547.ev_user(1.0)
 		alarm[int(2.0)] = 20.0
 func ev_alarm_1():
 	v_throwpeople = 0.0

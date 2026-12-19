@@ -18,43 +18,45 @@ func ev_create():
 	image_speed = 0.5
 	alarm[int(1.0)] = 100.0
 func ev_alarm_2():
-	if (((absf(v_throw - 1.0) < 0.00001)) and not ((((GM.f_place_meeting(self, x, y, 489.0)))) >= 0.5)):
-		(GM.f_sound_play(152.0))
-		x = (GM.vb(7.0, "x") + 10.0)
-		y = (GM.vb(7.0, "y") + 10.0)
-		v_woot = (GM.f_instance_create(x, y, 711.0))
-		GM.vsetb(v_woot, "sprite_index", sprite_index)
-		GM.vset(v_woot, "v_persond", v_persond)
-		GM.vsetb(v_woot, "vspeed", GM.vb(7.0, "vspeed"))
-		GM.vsetb(v_woot, "hspeed", GM.vb(7.0, "hspeed"))
-		for _w406 in GM.with_list((v_woot), self):
-			if _w406._dead:
-				continue
-			_w406.other = self
-			GM.vset(_w406, "v_mypower", (-1.0))
-			_w406.ev_user(0.0)
-			_w406.ev_user(1.0)
-		(GM.f_instance_destroy(self))
-		return
+	for _c424 in range(1):
+		if (((absf(v_throw - 1.0) < 0.00001)) and not ((((GM.f_place_meeting(self, x, y, 489.0)))) >= 0.5)):
+			(GM.f_sound_play(152.0))
+			x = (GM.vb(7.0, "x") + 10.0)
+			y = (GM.vb(7.0, "y") + 10.0)
+			v_woot = (GM.f_instance_create(x, y, 711.0))
+			GM.vsetb(v_woot, "sprite_index", sprite_index)
+			GM.vset(v_woot, "v_persond", v_persond)
+			GM.vsetb(v_woot, "vspeed", GM.vb(7.0, "vspeed"))
+			GM.vsetb(v_woot, "hspeed", GM.vb(7.0, "hspeed"))
+			for _w425 in GM.with_list((v_woot), self):
+				if _w425._dead:
+					continue
+				_w425.other = self
+				GM.vset(_w425, "v_mypower", (-1.0))
+				_w425.ev_user(0.0)
+				_w425.ev_user(1.0)
+			(GM.f_instance_destroy(self))
+			break
 func ev_alarm_1():
-	if (((absf(v_throw - 1.0) < 0.00001)) and not ((((GM.f_place_meeting(self, x, y, 489.0)))) >= 0.5)):
-		(GM.f_sound_play(152.0))
-		x = (GM.vb(7.0, "x") + 10.0)
-		y = (GM.vb(7.0, "y") + 10.0)
-		v_woot = (GM.f_instance_create(x, y, 711.0))
-		GM.vsetb(v_woot, "sprite_index", sprite_index)
-		GM.vset(v_woot, "v_persond", v_persond)
-		GM.vsetb(v_woot, "vspeed", GM.vb(7.0, "vspeed"))
-		GM.vsetb(v_woot, "hspeed", GM.vb(7.0, "hspeed"))
-		for _w407 in GM.with_list((v_woot), self):
-			if _w407._dead:
-				continue
-			_w407.other = self
-			GM.vset(_w407, "v_mypower", (-1.0))
-			_w407.ev_user(0.0)
-			_w407.ev_user(1.0)
-		(GM.f_instance_destroy(self))
-		return
+	for _c427 in range(1):
+		if (((absf(v_throw - 1.0) < 0.00001)) and not ((((GM.f_place_meeting(self, x, y, 489.0)))) >= 0.5)):
+			(GM.f_sound_play(152.0))
+			x = (GM.vb(7.0, "x") + 10.0)
+			y = (GM.vb(7.0, "y") + 10.0)
+			v_woot = (GM.f_instance_create(x, y, 711.0))
+			GM.vsetb(v_woot, "sprite_index", sprite_index)
+			GM.vset(v_woot, "v_persond", v_persond)
+			GM.vsetb(v_woot, "vspeed", GM.vb(7.0, "vspeed"))
+			GM.vsetb(v_woot, "hspeed", GM.vb(7.0, "hspeed"))
+			for _w428 in GM.with_list((v_woot), self):
+				if _w428._dead:
+					continue
+				_w428.other = self
+				GM.vset(_w428, "v_mypower", (-1.0))
+				_w428.ev_user(0.0)
+				_w428.ev_user(1.0)
+			(GM.f_instance_destroy(self))
+			break
 func ev_alarm_0():
 	v_throw = 1.0
 func ev_stepend():

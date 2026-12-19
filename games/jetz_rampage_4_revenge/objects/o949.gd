@@ -11,11 +11,11 @@ func ev_step():
 			if (((x + (sprite_width / 2.0)) < (GM.vb(948.0, "x") + (GM.vb(948.0, "sprite_width") / 2.0)))):
 				if ((((x + (sprite_width / 2.0)) < ((GM.vb(948.0, "x") + (GM.vb(948.0, "sprite_width") / 2.0)) - 200.0)) and (absf(vspeed - 0.0) < 0.00001))):
 					(GM.f_motion_add(self, 42.0, 10.0))
-					for _w595 in GM.with_list((946.0), self):
-						if _w595._dead:
+					for _w624 in GM.with_list((946.0), self):
+						if _w624._dead:
 							continue
-						_w595.other = self
-						_w595.vspeed = _w595.vspeed - 4.0
+						_w624.other = self
+						_w624.vspeed = _w624.vspeed - 4.0
 			if (((x + (sprite_width / 2.0)) > (((GM.vb(948.0, "x") + (GM.vb(948.0, "sprite_width") / 2.0))) + 200.0))):
 				hspeed = 0.0
 			if (((x + (sprite_width / 2.0)) < (((GM.vb(948.0, "x") + (GM.vb(948.0, "sprite_width") / 2.0))) - 200.0))):
@@ -25,11 +25,11 @@ func ev_step():
 			if (((x + (sprite_width / 2.0)) > (GM.vb(948.0, "x") + (GM.vb(948.0, "sprite_width") / 2.0)))):
 				if ((((x + (sprite_width / 2.0)) > ((GM.vb(948.0, "x") + (GM.vb(948.0, "sprite_width") / 2.0)) + 200.0)) and (absf(vspeed - 0.0) < 0.00001))):
 					(GM.f_motion_add(self, (180.0 - 42.0), 10.0))
-					for _w596 in GM.with_list((946.0), self):
-						if _w596._dead:
+					for _w625 in GM.with_list((946.0), self):
+						if _w625._dead:
 							continue
-						_w596.other = self
-						_w596.vspeed = _w596.vspeed - 4.0
+						_w625.other = self
+						_w625.vspeed = _w625.vspeed - 4.0
 			if (((x + (sprite_width / 2.0)) < (((GM.vb(948.0, "x") + (GM.vb(948.0, "sprite_width") / 2.0))) - 200.0))):
 				hspeed = 0.0
 			if (((x + (sprite_width / 2.0)) > (((GM.vb(948.0, "x") + (GM.vb(948.0, "sprite_width") / 2.0))) + 200.0))):
@@ -45,11 +45,11 @@ func ev_col_965():
 func ev_col_656():
 	v_wee = (GM.f_floor((GM.f_random(10.9999))))
 	if (GM.eq(v_wee, 0.0)):
-		for _w597 in GM.with_list((946.0), self):
-			if _w597._dead:
+		for _w626 in GM.with_list((946.0), self):
+			if _w626._dead:
 				continue
-			_w597.other = self
-			_w597.ev_user(0.0)
+			_w626.other = self
+			_w626.ev_user(0.0)
 func ev_col_603():
 	if ((vspeed > 2.0)):
 		(GM.f_instance_create(x, (y + (sprite_height / 2.0)), 772.0))
@@ -61,10 +61,10 @@ func ev_col_603():
 func ev_col_551():
 	(GM.f_move_bounce_solid(self, 0.0))
 func ev_col_502():
-	for _w598 in GM.with_list((946.0), self):
-		if _w598._dead:
+	for _w627 in GM.with_list((946.0), self):
+		if _w627._dead:
 			continue
-		_w598.other = self
-		_w598.ev_user(0.0)
+		_w627.other = self
+		_w627.ev_user(0.0)
 func ev_col_489():
 	vspeed = 0.0

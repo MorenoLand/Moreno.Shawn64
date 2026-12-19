@@ -3,7 +3,6 @@ var v_cansave = 0.0
 var v_exploded = 0.0
 var v_exploding = 0.0
 var v_havekey = 0.0
-var v_image_single = 0.0
 var v_movement = 0.0
 var v_myAcceleration = 0.0
 var v_myArmor = 0.0
@@ -22,7 +21,7 @@ func ev_create():
 				continue
 			_w1.other = self
 			(GM.f_instance_destroy(_w1))
-	v_image_single = 23.0
+	image_single = 23.0
 	v_my_direction = 90.0
 	v_myAcceleration = 0.5
 	v_myTopSpeed = 15.0
@@ -113,7 +112,7 @@ func ev_col_80():
 	self.ev_user(0.0)
 func ev_col_78():
 	if (((((v_my_direction > 80.0) and (v_my_direction < 100.0)) and (vspeed < 5.0)))):
-		v_image_single = 23.0
+		image_single = 23.0
 		v_my_direction = 90.0
 		vspeed = GM.vb(self.other, "vspeed")
 	else:
@@ -161,7 +160,7 @@ func ev_col_47():
 func ev_col_45():
 	if ((((GM.f_place_meeting(self, (x + 0.0), (y + 15.0), 45.0))))) >= 0.5:
 		if (((((v_my_direction > 80.0) and (v_my_direction < 100.0)) and (vspeed < 5.0)))):
-			v_image_single = 23.0
+			image_single = 23.0
 			v_my_direction = 90.0
 			vspeed = 0.0
 			if (((absf(speed - 0.0) < 0.00001))):
@@ -176,7 +175,7 @@ func ev_col_23():
 func ev_col_12():
 	if ((((GM.f_place_meeting(self, (x + 0.0), (y + 15.0), 12.0))))) >= 0.5:
 		if (((((v_my_direction > 80.0) and (v_my_direction < 100.0)) and (vspeed < 5.0)))):
-			v_image_single = 23.0
+			image_single = 23.0
 			v_my_direction = 90.0
 			vspeed = 0.0
 			if ((((speed < 0.1) and (absf(v_pearls - v_pearlshave) < 0.00001)))):
@@ -212,7 +211,7 @@ func ev_col_12():
 func ev_col_4():
 	if ((((GM.f_place_meeting(self, (x + 0.0), (y + 15.0), 4.0))))) >= 0.5:
 		if (((((v_my_direction > 80.0) and (v_my_direction < 100.0)) and (vspeed < 5.0)))):
-			v_image_single = 23.0
+			image_single = 23.0
 			v_my_direction = 90.0
 			vspeed = 0.0
 		else:
@@ -288,7 +287,7 @@ func ev_other_4():
 func ev_other_0():
 	(self.script_outsidewrap(0.0, 0.0, 0.0, 0.0, 0.0))
 func ev_draw():
-	(GM.f_draw_sprite(0.0, v_image_single, x, y))
+	(GM.f_draw_sprite(0.0, image_single, x, y))
 	(GM.f_action_draw_font("Impact", 18.0, 0.0, 0.0))
 	(GM.f_draw_set_color(255.0))
 	GM.font_align = 1.0

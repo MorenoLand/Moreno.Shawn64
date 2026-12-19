@@ -6,7 +6,7 @@ func ev_create():
 func ev_col_20():
 	self.ev_user(0.0)
 func ev_other_10():
-	for _r107 in range(int((30.0))):
+	for _r113 in range(int((30.0))):
 		v_set = (GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 240.0))
 		GM.vsetb(v_set, "direction", (GM.f_random(360.0)))
 		GM.vsetb(v_set, "speed", (GM.f_random(15.0)))

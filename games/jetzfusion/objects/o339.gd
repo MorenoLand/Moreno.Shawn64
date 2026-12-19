@@ -9,11 +9,11 @@ func ev_create():
 	(GM.f_sound_loop(55.0))
 	v_whee = 1.0
 func ev_alarm_0():
-	for _w494 in GM.with_list((266.0), self):
-		if _w494._dead:
+	for _w515 in GM.with_list((266.0), self):
+		if _w515._dead:
 			continue
-		_w494.other = self
-		(GM.f_instance_destroy(_w494))
+		_w515.other = self
+		(GM.f_instance_destroy(_w515))
 	(GM.f_instance_create((GM.view_xview[0] - 300.0), 456.0, 337.0))
 	(GM.f_instance_create((GM.view_xview[0] + 350.0), 0.0, 114.0))
 	(GM.f_instance_create((GM.view_xview[0] + 390.0), 0.0, 114.0))

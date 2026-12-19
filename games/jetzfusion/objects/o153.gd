@@ -9,9 +9,9 @@ func ev_alarm_0():
 	(GM.f_sound_play(23.0))
 	(self.script_adddamage())
 	(GM.f_sound_play(43.0))
-	for _r144 in range(int((50.0))):
+	for _r157 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random((sprite_height - 10.0)))), 33.0))
-	for _r145 in range(int((25.0))):
+	for _r158 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random((sprite_height - 10.0)))), 46.0))
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 137.0))
 	(GM.f_instance_destroy(self))

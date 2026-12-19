@@ -8,25 +8,25 @@ func ev_destroy():
 func ev_col_109():
 	(GM.f_sound_play(15.0))
 	(GM.f_instance_create((x + (-32.0)), (y + (-32.0)), 103.0))
-	for _r86 in range(int((15.0))):
+	for _r96 in range(int((15.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 	(GM.f_instance_destroy(self))
 func ev_col_17():
 	(GM.f_sound_play(15.0))
 	(GM.f_instance_create((x + (-32.0)), (y + (-32.0)), 103.0))
-	for _r87 in range(int((15.0))):
+	for _r97 in range(int((15.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 	(GM.f_instance_destroy(self))
 func ev_col_16():
 	(GM.f_sound_play(15.0))
 	(GM.f_instance_create((x + (-32.0)), (y + (-32.0)), 103.0))
-	for _r88 in range(int((15.0))):
+	for _r98 in range(int((15.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 	(GM.f_instance_destroy(self))
 func ev_col_0():
 	(GM.f_sound_play(15.0))
 	(GM.f_instance_create((x + (-32.0)), (y + (-32.0)), 103.0))
-	for _r89 in range(int((15.0))):
+	for _r99 in range(int((15.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 	(GM.f_instance_destroy(self))
 func ev_other_0():

@@ -12,25 +12,25 @@ func ev_stepend():
 	if ((v_smashlimit > 19.0)):
 		if ((absf((GM.f_instance_number(1008.0)) - 1.0) < 0.00001)):
 			GM.G["j4var11"] = GM.G["j4var11"] + 400.0
-			for _w675 in GM.with_list((1008.0), self):
-				if _w675._dead:
+			for _w704 in GM.with_list((1008.0), self):
+				if _w704._dead:
 					continue
-				_w675.other = self
-				(GM.f_instance_destroy(_w675))
+				_w704.other = self
+				(GM.f_instance_destroy(_w704))
 		if ((absf((GM.f_instance_number(1007.0)) - 1.0) < 0.00001)):
 			GM.G["j4var11"] = GM.G["j4var11"] + 300.0
-			for _w676 in GM.with_list((1007.0), self):
-				if _w676._dead:
+			for _w705 in GM.with_list((1007.0), self):
+				if _w705._dead:
 					continue
-				_w676.other = self
-				(GM.f_instance_create(_w676.x, _w676.y, 1008.0))
-				(GM.f_instance_destroy(_w676))
+				_w705.other = self
+				(GM.f_instance_create(_w705.x, _w705.y, 1008.0))
+				(GM.f_instance_destroy(_w705))
 		(GM.f_sound_play(224.0))
-		for _w677 in GM.with_list((680.0), self):
-			if _w677._dead:
+		for _w706 in GM.with_list((680.0), self):
+			if _w706._dead:
 				continue
-			_w677.other = self
-			_w677.ev_user(0.0)
+			_w706.other = self
+			_w706.ev_user(0.0)
 func ev_key_17():
 	if (((absf(v_havexbox - 1.0) < 0.00001) and (absf((GM.f_instance_number(1010.0)) - 0.0) < 0.00001))):
 		(GM.f_instance_create(x, y, 1010.0))

@@ -118,7 +118,7 @@ func ev_col_0():
 			v_swing = 2.0
 			v_shotready = 0.0
 			alarm[int(6.0)] = 40.0
-			for _r151 in range(int((15.0))):
+			for _r159 in range(int((15.0))):
 				v_wee = (GM.f_instance_create(x, y, 72.0))
 				GM.vsetb(v_wee, "direction", (GM.f_random(360.0)))
 				GM.vsetb(v_wee, "speed", (GM.f_random(5.0)))

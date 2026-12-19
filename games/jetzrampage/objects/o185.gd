@@ -8,7 +8,7 @@ func ev_col_103():
 		(GM.f_sound_play(18.0))
 		(GM.f_instance_create(0.0, 0.0, 132.0))
 		(GM.f_instance_create((x + 0.0), (y + 0.0), 107.0))
-		for _r101 in range(int((50.0))):
+		for _r112 in range(int((50.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 90.0))
 		x = x + 0.0
 		y = y + 80.0

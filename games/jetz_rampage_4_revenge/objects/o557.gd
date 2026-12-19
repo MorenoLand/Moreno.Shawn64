@@ -21,41 +21,41 @@ func ev_alarm_0():
 func ev_col_959():
 	self.ev_user(0.0)
 func ev_col_656():
-	for _r138 in range(int((1.0))):
+	for _r155 in range(int((1.0))):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 618.0))
-	for _r139 in range(int((10.0))):
+	for _r156 in range(int((10.0))):
 		(GM.f_instance_create((x + (GM.f_random((sprite_width - 3.0)))), ((y + 10.0) + (GM.f_random(7.0))), 599.0))
-	for _r140 in range(int((10.0))):
+	for _r157 in range(int((10.0))):
 		(GM.f_instance_create((x + (GM.f_random((sprite_width - 3.0)))), ((y + 10.0) + (GM.f_random(7.0))), 619.0))
-	for _r141 in range(int((5.0))):
+	for _r158 in range(int((5.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), ((y + 10.0) + (GM.f_random(10.0))), 608.0))
 	(GM.f_sound_play(139.0))
 	(GM.f_instance_destroy(self))
 func ev_col_502():
 	if ((absf(v_whater - 1.0) < 0.00001)):
 		(GM.f_sound_play(135.0))
-		for _r142 in range(int((10.0))):
+		for _r159 in range(int((10.0))):
 			(GM.f_instance_create((x + (GM.f_random((sprite_width - 3.0)))), ((y + 10.0) + (GM.f_random(7.0))), 599.0))
-		for _r143 in range(int((10.0))):
+		for _r160 in range(int((10.0))):
 			(GM.f_instance_create((x + (GM.f_random((sprite_width - 3.0)))), ((y + 10.0) + (GM.f_random(7.0))), 619.0))
 		v_whater = 0.0
 	else:
 		(GM.f_instance_create(x, y, 620.0))
-		for _r144 in range(int((1.0))):
+		for _r161 in range(int((1.0))):
 			(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 618.0))
-		for _r145 in range(int((10.0))):
+		for _r162 in range(int((10.0))):
 			(GM.f_instance_create((x + (GM.f_random((sprite_width - 3.0)))), ((y + 10.0) + (GM.f_random(7.0))), 599.0))
-		for _r146 in range(int((10.0))):
+		for _r163 in range(int((10.0))):
 			(GM.f_instance_create((x + (GM.f_random((sprite_width - 3.0)))), ((y + 10.0) + (GM.f_random(7.0))), 619.0))
-		for _r147 in range(int((5.0))):
+		for _r164 in range(int((5.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), ((y + 10.0) + (GM.f_random(10.0))), 608.0))
 		(GM.f_sound_play(139.0))
 		(GM.f_instance_destroy(self))
-	for _w148 in GM.with_list((self.other), self):
-		if _w148._dead:
+	for _w165 in GM.with_list((self.other), self):
+		if _w165._dead:
 			continue
-		_w148.other = self
-		(GM.f_instance_destroy(_w148))
+		_w165.other = self
+		(GM.f_instance_destroy(_w165))
 func ev_col_491():
 	if ((v_firepower > 0.0)):
 		v_woot = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 490.0))
@@ -71,13 +71,13 @@ func ev_other_11():
 		alarm[int(0.0)] = 1.0
 		alarm[int(1.0)] = 75.0
 func ev_other_10():
-	for _r149 in range(int((1.0))):
+	for _r166 in range(int((1.0))):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 618.0))
-	for _r150 in range(int((10.0))):
+	for _r167 in range(int((10.0))):
 		(GM.f_instance_create((x + (GM.f_random((sprite_width - 3.0)))), ((y + 10.0) + (GM.f_random(7.0))), 599.0))
-	for _r151 in range(int((10.0))):
+	for _r168 in range(int((10.0))):
 		(GM.f_instance_create((x + (GM.f_random((sprite_width - 3.0)))), ((y + 10.0) + (GM.f_random(7.0))), 619.0))
-	for _r152 in range(int((5.0))):
+	for _r169 in range(int((5.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), ((y + 10.0) + (GM.f_random(10.0))), 608.0))
 	(GM.f_sound_play(139.0))
 	(GM.f_instance_destroy(self))

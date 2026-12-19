@@ -2,12 +2,12 @@ extends "res://games/jetzfusion/scripts.gd"
 func ev_col_7():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):
-			for _w443 in GM.with_list((49.0), self):
-				if _w443._dead:
+			for _w462 in GM.with_list((49.0), self):
+				if _w462._dead:
 					continue
-				_w443.other = self
-				GM.vset(_w443, "v_mytext", "Shawn64:  You know whats worse than a group of noobs?  A group of moderators.  Kill Muzein, Chronic, and Xception for a large sum of $400.  Push Enter")
-				_w443.alarm[int(0.0)] = 15.0
+				_w462.other = self
+				GM.vset(_w462, "v_mytext", "Shawn64:  You know whats worse than a group of noobs?  A group of moderators.  Kill Muzein, Chronic, and Xception for a large sum of $400.  Push Enter")
+				_w462.alarm[int(0.0)] = 15.0
 func ev_keypress_13():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):

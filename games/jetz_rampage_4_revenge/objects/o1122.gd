@@ -20,41 +20,41 @@ func ev_col_1069():
 	self.ev_user(0.0)
 	(GM.f_instance_create((GM.vb(7.0, "x") + (GM.vb(7.0, "sprite_width") / 2.0)), (GM.vb(7.0, "y") + (GM.vb(7.0, "sprite_height") / 2.0)), 722.0))
 func ev_other_10():
-	for _w772 in GM.with_list((680.0), self):
-		if _w772._dead:
+	for _w806 in GM.with_list((680.0), self):
+		if _w806._dead:
 			continue
-		_w772.other = self
-		_w772.ev_user(0.0)
+		_w806.other = self
+		_w806.ev_user(0.0)
 func ev_keypress_13():
 	if (((GM.f_distance_to_object(self, 1069.0)) < 30.0)):
 		if ((absf((GM.f_instance_number(1104.0)) - 1.0) < 0.00001)):
 			GM.G["j4var11"] = GM.G["j4var11"] + 400.0
 			(GM.f_sound_play(224.0))
-			for _w773 in GM.with_list((1104.0), self):
-				if _w773._dead:
+			for _w807 in GM.with_list((1104.0), self):
+				if _w807._dead:
 					continue
-				_w773.other = self
-				(GM.f_instance_destroy(_w773))
-			for _w774 in GM.with_list((680.0), self):
-				if _w774._dead:
+				_w807.other = self
+				(GM.f_instance_destroy(_w807))
+			for _w808 in GM.with_list((680.0), self):
+				if _w808._dead:
 					continue
-				_w774.other = self
-				_w774.ev_user(0.0)
+				_w808.other = self
+				_w808.ev_user(0.0)
 			(GM.f_instance_destroy(self))
 		if ((absf((GM.f_instance_number(1103.0)) - 1.0) < 0.00001)):
 			GM.G["j4var11"] = GM.G["j4var11"] + 300.0
 			(GM.f_sound_play(224.0))
-			for _w775 in GM.with_list((1103.0), self):
-				if _w775._dead:
+			for _w809 in GM.with_list((1103.0), self):
+				if _w809._dead:
 					continue
-				_w775.other = self
-				(GM.f_instance_create(_w775.x, _w775.y, 1104.0))
-				(GM.f_instance_destroy(_w775))
-			for _w776 in GM.with_list((680.0), self):
-				if _w776._dead:
+				_w809.other = self
+				(GM.f_instance_create(_w809.x, _w809.y, 1104.0))
+				(GM.f_instance_destroy(_w809))
+			for _w810 in GM.with_list((680.0), self):
+				if _w810._dead:
 					continue
-				_w776.other = self
-				_w776.ev_user(0.0)
+				_w810.other = self
+				_w810.ev_user(0.0)
 			(GM.f_instance_destroy(self))
 	else:
 		(GM.f_instance_create(x, y, 1123.0))

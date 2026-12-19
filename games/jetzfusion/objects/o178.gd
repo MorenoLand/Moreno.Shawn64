@@ -24,12 +24,12 @@ func ev_keypress_13():
 		if ((((GM.f_place_meeting(self, x, y, 7.0))))) >= 0.5:
 			(GM.f_sound_play(37.0))
 			(GM.f_instance_create(0.0, 0.0, 179.0))
-			for _w232 in GM.with_list((49.0), self):
-				if _w232._dead:
+			for _w246 in GM.with_list((49.0), self):
+				if _w246._dead:
 					continue
-				_w232.other = self
-				GM.vset(_w232, "v_complete", 1.0)
-				GM.vset(_w232, "v_mytext", "Now deliver it to me!")
-				_w232.alarm[int(0.0)] = 50.0
+				_w246.other = self
+				GM.vset(_w246, "v_complete", 1.0)
+				GM.vset(_w246, "v_mytext", "Now deliver it to me!")
+				_w246.alarm[int(0.0)] = 50.0
 			(GM.f_action_move(self, "000010000", 0.0, 0.0))
 			image_single = 1.0

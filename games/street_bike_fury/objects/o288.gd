@@ -8,9 +8,9 @@ func ev_step():
 			if ((GM.vb(21.0, "x") > x)):
 				self.ev_user(0.0)
 func ev_other_10():
-	for _w128 in GM.with_list((287.0), self):
-		if _w128._dead:
+	for _w136 in GM.with_list((287.0), self):
+		if _w136._dead:
 			continue
-		_w128.other = self
-		(GM.f_instance_destroy(_w128))
+		_w136.other = self
+		(GM.f_instance_destroy(_w136))
 	(GM.f_instance_destroy(self))

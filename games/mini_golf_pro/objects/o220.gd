@@ -45,19 +45,19 @@ func ev_create():
 	GM.vset(v_poo, "v_number", 10.0)
 	if ((absf(GM.G["online"] - 1.0) < 0.00001)):
 		alarm[int(2.0)] = 10.0
-	for _w34 in GM.with_list((241.0), self):
-		if _w34._dead:
+	for _w64 in GM.with_list((241.0), self):
+		if _w64._dead:
 			continue
-		_w34.other = self
-		(GM.f_instance_destroy(_w34))
+		_w64.other = self
+		(GM.f_instance_destroy(_w64))
 func ev_alarm_2():
 	if not ((GM.eq((GM.f_mplay_player_find()), GM.G["players"]))):
 		GM.G["players"] = (GM.f_mplay_player_find())
-		for _w35 in GM.with_list((231.0), self):
-			if _w35._dead:
+		for _w65 in GM.with_list((231.0), self):
+			if _w65._dead:
 				continue
-			_w35.other = self
-			(GM.f_instance_destroy(_w35))
+			_w65.other = self
+			(GM.f_instance_destroy(_w65))
 		if ((absf(alarm[int(0.0)] - (-1.0)) < 0.00001)):
 			alarm[int(0.0)] = 1.0
 	if (GM.eq(GM.G["yourplayer"], 1.0)):
@@ -248,54 +248,54 @@ func ev_step():
 		v_val = (GM.f_mplay_message_value())
 		if (GM.eq(v_messid, 1.0)):
 			GM.G["player1ball"] = v_val
-			for _w36 in GM.with_list((231.0), self):
-				if _w36._dead:
+			for _w66 in GM.with_list((231.0), self):
+				if _w66._dead:
 					continue
-				_w36.other = self
-				if ((absf(GM.vget(_w36, "v_player") - 1.0) < 0.00001)):
-					GM.vset(_w36, "v_player", 0.0)
-				if (GM.eq(GM.vget(_w36, "v_poo"), GM.G["player1ball"])):
-					GM.vset(_w36, "v_player", 1.0)
+				_w66.other = self
+				if ((absf(GM.vget(_w66, "v_player") - 1.0) < 0.00001)):
+					GM.vset(_w66, "v_player", 0.0)
+				if (GM.eq(GM.vget(_w66, "v_poo"), GM.G["player1ball"])):
+					GM.vset(_w66, "v_player", 1.0)
 		if (GM.eq(v_messid, 2.0)):
 			GM.G["player2ball"] = v_val
-			for _w37 in GM.with_list((231.0), self):
-				if _w37._dead:
+			for _w67 in GM.with_list((231.0), self):
+				if _w67._dead:
 					continue
-				_w37.other = self
-				if ((absf(GM.vget(_w37, "v_player") - 2.0) < 0.00001)):
-					GM.vset(_w37, "v_player", 0.0)
-				if (GM.eq(GM.vget(_w37, "v_poo"), GM.G["player2ball"])):
-					GM.vset(_w37, "v_player", 2.0)
+				_w67.other = self
+				if ((absf(GM.vget(_w67, "v_player") - 2.0) < 0.00001)):
+					GM.vset(_w67, "v_player", 0.0)
+				if (GM.eq(GM.vget(_w67, "v_poo"), GM.G["player2ball"])):
+					GM.vset(_w67, "v_player", 2.0)
 		if (GM.eq(v_messid, 3.0)):
 			GM.G["player3ball"] = v_val
-			for _w38 in GM.with_list((231.0), self):
-				if _w38._dead:
+			for _w68 in GM.with_list((231.0), self):
+				if _w68._dead:
 					continue
-				_w38.other = self
-				if ((absf(GM.vget(_w38, "v_player") - 3.0) < 0.00001)):
-					GM.vset(_w38, "v_player", 0.0)
-				if (GM.eq(GM.vget(_w38, "v_poo"), GM.G["player3ball"])):
-					GM.vset(_w38, "v_player", 3.0)
+				_w68.other = self
+				if ((absf(GM.vget(_w68, "v_player") - 3.0) < 0.00001)):
+					GM.vset(_w68, "v_player", 0.0)
+				if (GM.eq(GM.vget(_w68, "v_poo"), GM.G["player3ball"])):
+					GM.vset(_w68, "v_player", 3.0)
 		if (GM.eq(v_messid, 4.0)):
 			GM.G["player4ball"] = v_val
-			for _w39 in GM.with_list((231.0), self):
-				if _w39._dead:
+			for _w69 in GM.with_list((231.0), self):
+				if _w69._dead:
 					continue
-				_w39.other = self
-				if ((absf(GM.vget(_w39, "v_player") - 4.0) < 0.00001)):
-					GM.vset(_w39, "v_player", 0.0)
-				if (GM.eq(GM.vget(_w39, "v_poo"), GM.G["player4ball"])):
-					GM.vset(_w39, "v_player", 4.0)
+				_w69.other = self
+				if ((absf(GM.vget(_w69, "v_player") - 4.0) < 0.00001)):
+					GM.vset(_w69, "v_player", 0.0)
+				if (GM.eq(GM.vget(_w69, "v_poo"), GM.G["player4ball"])):
+					GM.vset(_w69, "v_player", 4.0)
 		if (GM.eq(v_messid, 5.0)):
 			GM.G["player5ball"] = v_val
-			for _w40 in GM.with_list((231.0), self):
-				if _w40._dead:
+			for _w70 in GM.with_list((231.0), self):
+				if _w70._dead:
 					continue
-				_w40.other = self
-				if ((absf(GM.vget(_w40, "v_player") - 5.0) < 0.00001)):
-					GM.vset(_w40, "v_player", 0.0)
-				if (GM.eq(GM.vget(_w40, "v_poo"), GM.G["player5ball"])):
-					GM.vset(_w40, "v_player", 5.0)
+				_w70.other = self
+				if ((absf(GM.vget(_w70, "v_player") - 5.0) < 0.00001)):
+					GM.vset(_w70, "v_player", 0.0)
+				if (GM.eq(GM.vget(_w70, "v_poo"), GM.G["player5ball"])):
+					GM.vset(_w70, "v_player", 5.0)
 		if (GM.eq(v_messid, 6.0)):
 			GM.G["collision"] = v_val
 		if (GM.eq(v_messid, 7.0)):
@@ -482,22 +482,23 @@ func ev_draw():
 		(GM.f_draw_set_halign(0.0))
 		(GM.f_draw_text(15.0, 12.0, "Press ESC to return to Menu"))
 func ev_keypress_112():
-	if ((absf(GM.G["online"] - 1.0) < 0.00001)):
-		if ((((((absf(GM.G["player1in"] - 0.0) < 0.00001) or (absf(GM.G["player2in"] - 0.0) < 0.00001)) or (absf(GM.G["player3in"] - 0.0) < 0.00001)) or (absf(GM.G["player4in"] - 0.0) < 0.00001)) or (absf(GM.G["player5in"] - 0.0) < 0.00001))):
-			await GM.f_show_message("All Players Are Not In This Room!")
-			(GM.f_sound_play(16.0))
-			return
-	if ((GM.eq(GM.G["yourplayer"], 1.0) or (absf(GM.G["hostchange"] - 1.0) < 0.00001))):
-		if (GM.eq(GM.G["levelset"], 5.0)):
-			if (GM.eq(GM.G["collision"], 1.0)):
-				await GM.f_show_message("Collision must be on!")
-				return
-		if ((GM.eq(GM.G["levelset"], 5.0) or GM.eq(GM.G["levelset"], 7.0))):
-			if (GM.eq(GM.G["players"], 1.0)):
-				await GM.f_show_message("2 or more players needed!")
-				return
-		(GM.f_mplay_message_send(0.0, 99.0, 0.0))
-		self.ev_user(0.0)
+	for _c72 in range(1):
+		if ((absf(GM.G["online"] - 1.0) < 0.00001)):
+			if ((((((absf(GM.G["player1in"] - 0.0) < 0.00001) or (absf(GM.G["player2in"] - 0.0) < 0.00001)) or (absf(GM.G["player3in"] - 0.0) < 0.00001)) or (absf(GM.G["player4in"] - 0.0) < 0.00001)) or (absf(GM.G["player5in"] - 0.0) < 0.00001))):
+				await GM.f_show_message("All Players Are Not In This Room!")
+				(GM.f_sound_play(16.0))
+				break
+		if ((GM.eq(GM.G["yourplayer"], 1.0) or (absf(GM.G["hostchange"] - 1.0) < 0.00001))):
+			if (GM.eq(GM.G["levelset"], 5.0)):
+				if (GM.eq(GM.G["collision"], 1.0)):
+					await GM.f_show_message("Collision must be on!")
+					break
+			if ((GM.eq(GM.G["levelset"], 5.0) or GM.eq(GM.G["levelset"], 7.0))):
+				if (GM.eq(GM.G["players"], 1.0)):
+					await GM.f_show_message("2 or more players needed!")
+					break
+			(GM.f_mplay_message_send(0.0, 99.0, 0.0))
+			self.ev_user(0.0)
 func ev_keypress_87():
 	if (((GM.f_keyboard_check(17.0)))) >= 0.5:
 		if ((absf((GM.f_window_get_fullscreen()) - 0.0) < 0.00001)):

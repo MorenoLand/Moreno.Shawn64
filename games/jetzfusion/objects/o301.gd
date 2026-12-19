@@ -9,28 +9,28 @@ func ev_alarm_0():
 func ev_step():
 	if (((v_bricker > 4.0))):
 		(GM.f_instance_create(0.0, 0.0, 10.0))
-		for _w410 in GM.with_list((300.0), self):
-			if _w410._dead:
+		for _w429 in GM.with_list((300.0), self):
+			if _w429._dead:
 				continue
-			_w410.other = self
-			(GM.f_instance_destroy(_w410))
-		for _w411 in GM.with_list((296.0), self):
-			if _w411._dead:
+			_w429.other = self
+			(GM.f_instance_destroy(_w429))
+		for _w430 in GM.with_list((296.0), self):
+			if _w430._dead:
 				continue
-			_w411.other = self
-			(GM.f_instance_create((_w411.x + 0.0), (_w411.y + 0.0), 303.0))
-		for _w412 in GM.with_list((296.0), self):
-			if _w412._dead:
+			_w430.other = self
+			(GM.f_instance_create((_w430.x + 0.0), (_w430.y + 0.0), 303.0))
+		for _w431 in GM.with_list((296.0), self):
+			if _w431._dead:
 				continue
-			_w412.other = self
-			(GM.f_instance_destroy(_w412))
+			_w431.other = self
+			(GM.f_instance_destroy(_w431))
 		GM.G["money"] = GM.G["money"] + 100.0
 		(GM.f_sound_play(48.0))
-		for _w413 in GM.with_list((170.0), self):
-			if _w413._dead:
+		for _w432 in GM.with_list((170.0), self):
+			if _w432._dead:
 				continue
-			_w413.other = self
-			(GM.f_instance_destroy(_w413))
+			_w432.other = self
+			(GM.f_instance_destroy(_w432))
 		(GM.f_instance_destroy(self))
 func ev_key_17():
 	if ((GM.eq(v_wee, 1.0))):

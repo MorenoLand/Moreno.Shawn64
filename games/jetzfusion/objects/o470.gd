@@ -9,7 +9,7 @@ func ev_alarm_0():
 	(GM.f_instance_destroy(self))
 func ev_col_7():
 	(GM.f_sound_play(46.0))
-	for _r634 in range(int((10.0))):
+	for _r664 in range(int((10.0))):
 		(GM.f_instance_create((x + 0.0), (y + 0.0), 28.0))
 	(GM.f_instance_destroy(self))
 func ev_draw():

@@ -29,20 +29,20 @@ func ev_alarm_0():
 func ev_col_166():
 	if (((absf(sprite_index - 48.0) < 0.00001) and (absf(image_single - 0.0) < 0.00001))):
 		(GM.f_sound_play(32.0))
-		for _r316 in range(int((25.0))):
+		for _r333 in range(int((25.0))):
 			(GM.f_instance_create(((x + 40.0) + (GM.f_random(40.0))), ((y + 40.0) + (GM.f_random(40.0))), 27.0))
 		image_single = 1.0
 		v_hitme = 0.0
 func ev_col_14():
 	if ((absf(v_hitme - 1.0) < 0.00001)):
 		if ((absf(GM.room - 0.0) < 0.00001)):
-			for _r317 in range(int((5.0))):
+			for _r334 in range(int((5.0))):
 				(GM.f_instance_create(((x + 40.0) + (GM.f_random(40.0))), ((y + 40.0) + (GM.f_random(40.0))), 27.0))
 		if ((absf(GM.room - 3.0) < 0.00001)):
-			for _r318 in range(int((5.0))):
+			for _r335 in range(int((5.0))):
 				(GM.f_instance_create(((x + 40.0) + (GM.f_random(40.0))), ((y + 40.0) + (GM.f_random(40.0))), 228.0))
 		if ((absf(GM.room - 6.0) < 0.00001)):
-			for _r319 in range(int((5.0))):
+			for _r336 in range(int((5.0))):
 				(GM.f_instance_create(((x + 40.0) + (GM.f_random(40.0))), ((y + 40.0) + (GM.f_random(40.0))), 27.0))
 		v_mypower = v_mypower - 1.0
 		v_randoms = (GM.f_round((GM.f_random(3.0))))
@@ -57,51 +57,51 @@ func ev_col_14():
 		v_randoms = (GM.f_round((GM.f_random(9.0))))
 		if ((absf(v_randoms - 0.0) < 0.00001)):
 			if ((((((GM.f_distance_to_object(self, 138.0)) < (GM.f_distance_to_object(self, 139.0))) and ((GM.f_distance_to_object(self, 138.0)) < (GM.f_distance_to_object(self, 140.0)))) and ((GM.f_distance_to_object(self, 138.0)) < (GM.f_distance_to_object(self, 141.0)))) and ((GM.f_distance_to_object(self, 138.0)) < (GM.f_distance_to_object(self, 142.0))))):
-				for _w320 in GM.with_list((138.0), self):
-					if _w320._dead:
+				for _w337 in GM.with_list((138.0), self):
+					if _w337._dead:
 						continue
-					_w320.other = self
+					_w337.other = self
 					(GM.f_instance_create(GM.vb(138.0, "x"), (GM.vb(138.0, "y") - 20.0), 143.0))
 			else:
 				if ((((((GM.f_distance_to_object(self, 139.0)) < (GM.f_distance_to_object(self, 138.0))) and ((GM.f_distance_to_object(self, 139.0)) < (GM.f_distance_to_object(self, 140.0)))) and ((GM.f_distance_to_object(self, 139.0)) < (GM.f_distance_to_object(self, 141.0)))) and ((GM.f_distance_to_object(self, 139.0)) < (GM.f_distance_to_object(self, 142.0))))):
-					for _w321 in GM.with_list((139.0), self):
-						if _w321._dead:
+					for _w338 in GM.with_list((139.0), self):
+						if _w338._dead:
 							continue
-						_w321.other = self
+						_w338.other = self
 						(GM.f_instance_create(GM.vb(139.0, "x"), (GM.vb(139.0, "y") - 20.0), 143.0))
 				else:
 					if ((((((GM.f_distance_to_object(self, 140.0)) < (GM.f_distance_to_object(self, 138.0))) and ((GM.f_distance_to_object(self, 140.0)) < (GM.f_distance_to_object(self, 139.0)))) and ((GM.f_distance_to_object(self, 140.0)) < (GM.f_distance_to_object(self, 141.0)))) and ((GM.f_distance_to_object(self, 140.0)) < (GM.f_distance_to_object(self, 142.0))))):
-						for _w322 in GM.with_list((140.0), self):
-							if _w322._dead:
+						for _w339 in GM.with_list((140.0), self):
+							if _w339._dead:
 								continue
-							_w322.other = self
+							_w339.other = self
 							(GM.f_instance_create(GM.vb(140.0, "x"), (GM.vb(138.0, "y") - 20.0), 143.0))
 					else:
 						if ((((((GM.f_distance_to_object(self, 141.0)) < (GM.f_distance_to_object(self, 138.0))) and ((GM.f_distance_to_object(self, 141.0)) < (GM.f_distance_to_object(self, 139.0)))) and ((GM.f_distance_to_object(self, 141.0)) < (GM.f_distance_to_object(self, 140.0)))) and ((GM.f_distance_to_object(self, 141.0)) < (GM.f_distance_to_object(self, 142.0))))):
-							for _w323 in GM.with_list((141.0), self):
-								if _w323._dead:
+							for _w340 in GM.with_list((141.0), self):
+								if _w340._dead:
 									continue
-								_w323.other = self
+								_w340.other = self
 								(GM.f_instance_create(GM.vb(141.0, "x"), (GM.vb(141.0, "y") - 20.0), 143.0))
 						else:
 							if ((((((GM.f_distance_to_object(self, 142.0)) < (GM.f_distance_to_object(self, 138.0))) and ((GM.f_distance_to_object(self, 142.0)) < (GM.f_distance_to_object(self, 139.0)))) and ((GM.f_distance_to_object(self, 142.0)) < (GM.f_distance_to_object(self, 140.0)))) and ((GM.f_distance_to_object(self, 142.0)) < (GM.f_distance_to_object(self, 141.0))))):
-								for _w324 in GM.with_list((142.0), self):
-									if _w324._dead:
+								for _w341 in GM.with_list((142.0), self):
+									if _w341._dead:
 										continue
-									_w324.other = self
+									_w341.other = self
 									(GM.f_instance_create(GM.vb(142.0, "x"), (GM.vb(142.0, "y") - 20.0), 143.0))
 		if not (((absf(image_single - 1.0) < 0.00001))):
 			if ((((absf(sprite_index - 47.0) < 0.00001) or (absf(sprite_index - 48.0) < 0.00001)) and (absf(image_single - 0.0) < 0.00001))):
 				(GM.f_sound_play(32.0))
-				for _r325 in range(int((25.0))):
+				for _r342 in range(int((25.0))):
 					(GM.f_instance_create(((x + 40.0) + (GM.f_random(40.0))), ((y + 40.0) + (GM.f_random(40.0))), 27.0))
 			if ((((absf(sprite_index - 216.0) < 0.00001) or (absf(sprite_index - 271.0) < 0.00001)) and (absf(image_single - 0.0) < 0.00001))):
 				(GM.f_sound_play(32.0))
-				for _r326 in range(int((25.0))):
+				for _r343 in range(int((25.0))):
 					(GM.f_instance_create(((x + 40.0) + (GM.f_random(40.0))), ((y + 40.0) + (GM.f_random(40.0))), 27.0))
 			if ((((absf(sprite_index - 300.0) < 0.00001) or (absf(sprite_index - 305.0) < 0.00001)) and (absf(image_single - 0.0) < 0.00001))):
 				(GM.f_sound_play(32.0))
-				for _r327 in range(int((25.0))):
+				for _r344 in range(int((25.0))):
 					(GM.f_instance_create(((x + 40.0) + (GM.f_random(40.0))), ((y + 40.0) + (GM.f_random(40.0))), 27.0))
 			image_single = 1.0
 			alarm[int(0.0)] = 5.0

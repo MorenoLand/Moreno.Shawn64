@@ -11,11 +11,11 @@ func ev_create():
 	v_mypower = 5.0
 func ev_destroy():
 	if ((absf((GM.f_instance_number(741.0)) - 1.0) < 0.00001)):
-		for _w429 in GM.with_list((746.0), self):
-			if _w429._dead:
+		for _w452 in GM.with_list((746.0), self):
+			if _w452._dead:
 				continue
-			_w429.other = self
-			(GM.f_instance_destroy(_w429))
+			_w452.other = self
+			(GM.f_instance_destroy(_w452))
 func ev_step():
 	v_wow = (GM.f_floor((GM.f_random(100.999))))
 	if (GM.eq(v_wow, 0.0)):
@@ -24,13 +24,13 @@ func ev_step():
 			(GM.f_sound_play(206.0))
 			(GM.f_instance_create(x, y, 497.0))
 			GM.vsetb(746.0, "visible", 0.0)
-			for _w430 in GM.with_list((746.0), self):
-				if _w430._dead:
+			for _w453 in GM.with_list((746.0), self):
+				if _w453._dead:
 					continue
-				_w430.other = self
-				GM.vset(_w430, "v_weehoo", (GM.f_instance_create(_w430.x, _w430.y, 747.0)))
-				GM.vsetb(GM.vget(_w430, "v_weehoo"), "vspeed", GM.vb(GM.vget(_w430, "v_weehoo"), "vspeed") + GM.vb(7.0, "vspeed"))
-				GM.vsetb(GM.vget(_w430, "v_weehoo"), "hspeed", GM.vb(GM.vget(_w430, "v_weehoo"), "hspeed") + GM.vb(7.0, "hspeed"))
+				_w453.other = self
+				GM.vset(_w453, "v_weehoo", (GM.f_instance_create(_w453.x, _w453.y, 747.0)))
+				GM.vsetb(GM.vget(_w453, "v_weehoo"), "vspeed", GM.vb(GM.vget(_w453, "v_weehoo"), "vspeed") + GM.vb(7.0, "vspeed"))
+				GM.vsetb(GM.vget(_w453, "v_weehoo"), "hspeed", GM.vb(GM.vget(_w453, "v_weehoo"), "hspeed") + GM.vb(7.0, "hspeed"))
 func ev_col_656():
 	(GM.f_sound_play(198.0))
 	v_mypower = v_mypower - 1.0

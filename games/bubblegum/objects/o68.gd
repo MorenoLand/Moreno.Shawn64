@@ -6,12 +6,12 @@ var v_poop = 0.0
 func ev_create():
 	(GM.f_sound_play(31.0))
 	(GM.f_action_move(self, "000001000", 2.0, 0.0))
-	for _w51 in GM.with_list((0.0), self):
-		if _w51._dead:
+	for _w73 in GM.with_list((0.0), self):
+		if _w73._dead:
 			continue
-		_w51.other = self
-		_w51.x = 32.0
-		_w51.y = 416.0
+		_w73.other = self
+		_w73.x = 32.0
+		_w73.y = 416.0
 	v_poop = 1.0
 	v_mypower = 20.0
 func ev_alarm_1():
@@ -23,7 +23,7 @@ func ev_step():
 	if (((v_mypower < 1.0))):
 		GM.aset(v_background, 1.0, 6.0)
 		GM.aset(v_background, 2.0, 8.0)
-		for _r52 in range(int((300.0))):
+		for _r74 in range(int((300.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 25.0))
 		(GM.f_sound_play(31.0))
 		(GM.f_sound_play(4.0))

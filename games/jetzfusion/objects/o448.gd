@@ -62,10 +62,10 @@ func ev_step():
 			v_guyleft = 1.0
 		if ((speed > 16.0)):
 			speed = 16.0
-		for _r588 in range(int((5.0))):
+		for _r614 in range(int((5.0))):
 			(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 18.0))
 	if (((v_mypower < 1.0))):
-		for _r589 in range(int((30.0))):
+		for _r615 in range(int((30.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
 		(GM.f_sound_play(23.0))
 		(GM.f_instance_create(0.0, 0.0, 453.0))
@@ -80,20 +80,20 @@ func ev_col_17():
 func ev_col_14():
 	direction = ((GM.f_point_direction((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), (GM.vb(self.other, "x") + (GM.vb(self.other, "sprite_width") / 2.0)), (GM.vb(self.other, "y") + (GM.vb(self.other, "sprite_width") / 2.0)))) - 180.0)
 	speed = 10.0
-	for _r590 in range(int((5.0))):
+	for _r616 in range(int((5.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
 	v_mypower = v_mypower + (-2.5)
 func ev_key_87():
 	if (((absf((GM.f_instance_number(452.0)) - 0.0) < 0.00001))):
 		if (((absf(v_start - 1.0) < 0.00001))):
 			(GM.f_motion_add(self, 90.0, 0.6))
-			for _r591 in range(int((5.0))):
+			for _r617 in range(int((5.0))):
 				(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 18.0))
 func ev_key_83():
 	if (((absf((GM.f_instance_number(452.0)) - 0.0) < 0.00001))):
 		if (((absf(v_start - 1.0) < 0.00001))):
 			(GM.f_motion_add(self, 270.0, 0.6))
-			for _r592 in range(int((5.0))):
+			for _r618 in range(int((5.0))):
 				(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 19.0))
 func ev_key_72():
 	if (((absf((GM.f_instance_number(452.0)) - 0.0) < 0.00001))):
@@ -121,7 +121,7 @@ func ev_key_72():
 		if (not ((((GM.f_sound_isplaying(76.0)))) >= 0.5)):
 			if (((absf(v_rreload - 0.0) < 0.00001))):
 				if (((absf(v_weapon - 3.0) < 0.00001))):
-					for _r593 in range(int((8.0))):
+					for _r619 in range(int((8.0))):
 						if ((hspeed > 0.0)):
 							(GM.f_instance_create((x + 59.0), (y + 25.0), 449.0))
 						else:
@@ -215,11 +215,11 @@ func ev_draw():
 			(GM.f_draw_rectangle(x, (y - 10.0), (x + ((60.0 / 50.0) * ((v_chargeup - 50.0)))), (y - 5.0)))
 func ev_keypress_71():
 	if (((absf((GM.f_instance_number(452.0)) - 0.0) < 0.00001))):
-		for _w594 in GM.with_list((443.0), self):
-			if _w594._dead:
+		for _w620 in GM.with_list((443.0), self):
+			if _w620._dead:
 				continue
-			_w594.other = self
-			(GM.f_instance_destroy(_w594))
+			_w620.other = self
+			(GM.f_instance_destroy(_w620))
 		if ((absf(v_weapon - 4.0) < 0.00001)):
 			v_weapon = 0.0
 		v_weapon = v_weapon + 1.0

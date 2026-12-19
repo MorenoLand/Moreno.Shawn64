@@ -4,29 +4,29 @@ func ev_create():
 		(GM.f_instance_create((x + 0.0), (y + 0.0), 1250.0))
 func ev_col_503():
 	(GM.f_sound_play(3.0))
-	for _w137 in GM.with_list((503.0), self):
-		if _w137._dead:
+	for _w149 in GM.with_list((503.0), self):
+		if _w149._dead:
 			continue
-		_w137.other = self
-		(GM.f_instance_change(_w137, 508.0, 0.0))
-	for _w138 in GM.with_list((507.0), self):
-		if _w138._dead:
+		_w149.other = self
+		(GM.f_instance_change(_w149, 508.0, 0.0))
+	for _w150 in GM.with_list((507.0), self):
+		if _w150._dead:
 			continue
-		_w138.other = self
-		(GM.f_instance_change(_w138, 508.0, 0.0))
-	for _w139 in GM.with_list((508.0), self):
-		if _w139._dead:
+		_w150.other = self
+		(GM.f_instance_change(_w150, 508.0, 0.0))
+	for _w151 in GM.with_list((508.0), self):
+		if _w151._dead:
 			continue
-		_w139.other = self
-		(GM.f_move_towards_point(_w139, GM.vb(506.0, "x"), GM.vb(506.0, "y"), 8.0))
+		_w151.other = self
+		(GM.f_move_towards_point(_w151, GM.vb(506.0, "x"), GM.vb(506.0, "y"), 8.0))
 	x = xstart
 	y = ystart
-	for _w140 in GM.with_list((1250.0), self):
-		if _w140._dead:
+	for _w152 in GM.with_list((1250.0), self):
+		if _w152._dead:
 			continue
-		_w140.other = self
-		_w140.x = _w140.xstart
-		_w140.y = _w140.ystart
+		_w152.other = self
+		_w152.x = _w152.xstart
+		_w152.y = _w152.ystart
 	GM.lives = GM.lives + (-1.0)
 	(GM.f_action_move(self, "000010000", 0.0, 0.0))
 func ev_col_500():

@@ -13,13 +13,13 @@ func ev_step():
 	alarm[int(0.0)] = 120.0
 func ev_col_0():
 	if (((absf(GM.vb(self.other, "depth") - (-18.0)) < 0.00001) and (GM.vb(self.other, "vspeed") > (-25.0)))):
-		for _w138 in GM.with_list((self.other), self):
-			if _w138._dead:
+		for _w146 in GM.with_list((self.other), self):
+			if _w146._dead:
 				continue
-			_w138.other = self
-			_w138.y = _w138.y - 30.0
-			(GM.f_motion_add(_w138, (20.0 + (GM.f_random(70.0))), (10.0 + (GM.f_random(5.0)))))
-			GM.vset(_w138, "v_rate", ((-15.0) + (GM.f_random(30.0))))
+			_w146.other = self
+			_w146.y = _w146.y - 30.0
+			(GM.f_motion_add(_w146, (20.0 + (GM.f_random(70.0))), (10.0 + (GM.f_random(5.0)))))
+			GM.vset(_w146, "v_rate", ((-15.0) + (GM.f_random(30.0))))
 		(GM.f_instance_create(x, y, 138.0))
 		(GM.f_sound_play(52.0))
 		(GM.f_instance_create(x, y, 308.0))
