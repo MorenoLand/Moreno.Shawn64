@@ -1,11 +1,11 @@
 extends "res://games/mini_golf_pro/scripts.gd"
 var v_wow = 0.0
 func ev_create():
-	for _w25 in GM.with_list((241.0), self):
-		if _w25._dead:
+	for _w53 in GM.with_list((241.0), self):
+		if _w53._dead:
 			continue
-		_w25.other = self
-		(GM.f_instance_destroy(_w25))
+		_w53.other = self
+		(GM.f_instance_destroy(_w53))
 	x = ((GM.room_width / 2.0) - (sprite_width / 2.0))
 	if ((absf(GM.room - 18.0) < 0.00001)):
 		GM.G["hostchange"] = 0.0

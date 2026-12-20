@@ -5,11 +5,11 @@ var v_o_c3_b8 = 0.0
 var v_o_c3_b9 = 0.0
 func ev_col_717():
 	self.ev_user(6.0)
-	for _w810 in GM.with_list((self.other), self):
-		if _w810._dead:
+	for _w844 in GM.with_list((self.other), self):
+		if _w844._dead:
 			continue
-		_w810.other = self
-		(GM.f_instance_destroy(_w810))
+		_w844.other = self
+		(GM.f_instance_destroy(_w844))
 func ev_col_618():
 	self.ev_user(5.0)
 func ev_col_494():

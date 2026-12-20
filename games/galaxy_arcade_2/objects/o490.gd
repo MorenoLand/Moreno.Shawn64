@@ -5,17 +5,17 @@ func ev_destroy():
 	GM.G["roids"] = GM.G["roids"] + 1.0
 func ev_col_1245():
 	(GM.f_sound_play(135.0))
-	for _r126 in range(int((50.0))):
+	for _r138 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 488.0))
 	(GM.f_instance_destroy(self))
 func ev_col_489():
 	(GM.f_sound_play(135.0))
-	for _r127 in range(int((50.0))):
+	for _r139 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 488.0))
 	(GM.f_instance_destroy(self))
 func ev_col_482():
 	(GM.f_sound_play(135.0))
-	for _r128 in range(int((50.0))):
+	for _r140 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 488.0))
 	(GM.f_instance_destroy(self))
 func ev_other_0():

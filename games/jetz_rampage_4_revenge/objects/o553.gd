@@ -31,7 +31,7 @@ func ev_col_656():
 	(GM.f_sound_play(121.0))
 func ev_col_502():
 	if ((v_mypower > 0.0)):
-		for _r121 in range(int((5.0))):
+		for _r138 in range(int((5.0))):
 			(GM.f_instance_create((x + (GM.f_random((sprite_width - 3.0)))), (y + (GM.f_random((sprite_height - 3.0)))), 609.0))
 		image_single = image_single + 1.0
 		v_mypower = v_mypower - 1.0
@@ -42,11 +42,11 @@ func ev_col_502():
 		GM.vsetb(v_weez, "direction", (65.0 + (GM.f_random(50.0))))
 		(GM.f_instance_destroy(self))
 	(GM.f_sound_play(121.0))
-	for _w122 in GM.with_list((self.other), self):
-		if _w122._dead:
+	for _w139 in GM.with_list((self.other), self):
+		if _w139._dead:
 			continue
-		_w122.other = self
-		(GM.f_instance_destroy(_w122))
+		_w139.other = self
+		(GM.f_instance_destroy(_w139))
 func ev_col_491():
 	if ((v_firepower > 0.0)):
 		v_woot = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 490.0))
@@ -68,8 +68,8 @@ func ev_other_10():
 	GM.vsetb(v_weez, "direction", (65.0 + (GM.f_random(50.0))))
 	(GM.f_instance_destroy(self))
 	(GM.f_sound_play(121.0))
-	for _w123 in GM.with_list((self.other), self):
-		if _w123._dead:
+	for _w140 in GM.with_list((self.other), self):
+		if _w140._dead:
 			continue
-		_w123.other = self
-		(GM.f_instance_destroy(_w123))
+		_w140.other = self
+		(GM.f_instance_destroy(_w140))

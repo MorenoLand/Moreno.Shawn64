@@ -1,9 +1,7 @@
 extends "res://games/bubblegum/scripts.gd"
-var v_image_single = 0.0
-var v_mypower = 0.0
 var v_nonblink = 0.0
 func ev_create():
-	for _r22 in range(int((35.0))):
+	for _r33 in range(int((35.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 25.0))
 	friction = 0.1
 	v_nonblink = 1.0
@@ -14,15 +12,15 @@ func ev_step():
 		if (((absf((GM.f_keyboard_check(39.0)) - 0.0) < 0.00001))):
 			if (((absf((GM.f_keyboard_check(40.0)) - 0.0) < 0.00001))):
 				if (((absf((GM.f_keyboard_check(38.0)) - 0.0) < 0.00001))):
-					v_image_single = 0.0
+					image_single = 0.0
 				else:
-					v_image_single = (-1.0)
+					image_single = (-1.0)
 	if (not ((((GM.f_place_meeting(self, (x + 0.0), (y + (-1.0)), 22.0)))) >= 0.5)):
 		(GM.f_sound_stop(7.0))
 		GM.view_object[int(0.0)] = 0.0
 		(GM.f_instance_create((x + 0.0), (y + (-32.0)), 0.0))
 		GM.vsetb(0.0, "vspeed", (-7.0))
-		for _r23 in range(int((35.0))):
+		for _r34 in range(int((35.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 25.0))
 		(GM.f_instance_destroy(self))
 	if (((speed > 6.0))):
@@ -34,126 +32,20 @@ func ev_col_108():
 func ev_col_107():
 	if (((absf(v_nonblink - 1.0) < 0.00001))):
 		(GM.f_sound_play(18.0))
-		for _w24 in GM.with_list((76.0), self):
-			if _w24._dead:
+		for _w35 in GM.with_list((76.0), self):
+			if _w35._dead:
 				continue
-			_w24.other = self
-			GM.vset(_w24, "v_mypower", GM.vget(_w24, "v_mypower") + (-1.0))
-		if (((v_mypower < 1.0))):
-			GM.view_object[int(0.0)] = 67.0
-			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
-			for _w25 in GM.with_list((76.0), self):
-				if _w25._dead:
-					continue
-				_w25.other = self
-				GM.vset(_w25, "v_mypower", 3.0)
-			(GM.f_instance_destroy(self))
-		v_nonblink = 0.0
-		alarm[int(5.0)] = 20.0
-func ev_col_102():
-	if (((absf(v_nonblink - 1.0) < 0.00001))):
-		(GM.f_sound_play(18.0))
-		for _w26 in GM.with_list((76.0), self):
-			if _w26._dead:
-				continue
-			_w26.other = self
-			GM.vset(_w26, "v_mypower", GM.vget(_w26, "v_mypower") + (-1.0))
-		if (((v_mypower < 1.0))):
-			GM.view_object[int(0.0)] = 67.0
-			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
-			for _w27 in GM.with_list((76.0), self):
-				if _w27._dead:
-					continue
-				_w27.other = self
-				GM.vset(_w27, "v_mypower", 3.0)
-			(GM.f_instance_destroy(self))
-		v_nonblink = 0.0
-		alarm[int(5.0)] = 20.0
-func ev_col_98():
-	if (((absf(v_nonblink - 1.0) < 0.00001))):
-		(GM.f_sound_play(18.0))
-		for _w28 in GM.with_list((76.0), self):
-			if _w28._dead:
-				continue
-			_w28.other = self
-			GM.vset(_w28, "v_mypower", GM.vget(_w28, "v_mypower") + (-1.0))
-		if (((v_mypower < 1.0))):
-			GM.view_object[int(0.0)] = 67.0
-			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
-			for _w29 in GM.with_list((76.0), self):
-				if _w29._dead:
-					continue
-				_w29.other = self
-				GM.vset(_w29, "v_mypower", 3.0)
-			(GM.f_instance_destroy(self))
-		v_nonblink = 0.0
-		alarm[int(5.0)] = 20.0
-func ev_col_97():
-	if (((absf(v_nonblink - 1.0) < 0.00001))):
-		(GM.f_sound_play(18.0))
-		for _w30 in GM.with_list((76.0), self):
-			if _w30._dead:
-				continue
-			_w30.other = self
-			GM.vset(_w30, "v_mypower", GM.vget(_w30, "v_mypower") + (-1.0))
-		if (((v_mypower < 1.0))):
-			GM.view_object[int(0.0)] = 67.0
-			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
-			for _w31 in GM.with_list((76.0), self):
-				if _w31._dead:
-					continue
-				_w31.other = self
-				GM.vset(_w31, "v_mypower", 3.0)
-			(GM.f_instance_destroy(self))
-		v_nonblink = 0.0
-		alarm[int(5.0)] = 20.0
-func ev_col_81():
-	if (((absf(v_nonblink - 1.0) < 0.00001))):
-		(GM.f_sound_play(18.0))
-		for _w32 in GM.with_list((76.0), self):
-			if _w32._dead:
-				continue
-			_w32.other = self
-			GM.vset(_w32, "v_mypower", GM.vget(_w32, "v_mypower") + (-1.0))
-		if (((v_mypower < 1.0))):
-			GM.view_object[int(0.0)] = 67.0
-			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
-			for _w33 in GM.with_list((76.0), self):
-				if _w33._dead:
-					continue
-				_w33.other = self
-				GM.vset(_w33, "v_mypower", 3.0)
-			(GM.f_instance_destroy(self))
-		v_nonblink = 0.0
-		alarm[int(5.0)] = 20.0
-func ev_col_74():
-	if (((absf(v_nonblink - 1.0) < 0.00001))):
-		(GM.f_sound_play(18.0))
-		for _w34 in GM.with_list((76.0), self):
-			if _w34._dead:
-				continue
-			_w34.other = self
-			GM.vset(_w34, "v_mypower", GM.vget(_w34, "v_mypower") + (-1.0))
-		if (((v_mypower < 1.0))):
-			GM.view_object[int(0.0)] = 67.0
-			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
-			for _w35 in GM.with_list((76.0), self):
-				if _w35._dead:
-					continue
-				_w35.other = self
-				GM.vset(_w35, "v_mypower", 3.0)
-			(GM.f_instance_destroy(self))
-		v_nonblink = 0.0
-		alarm[int(5.0)] = 20.0
-func ev_col_54():
-	if (((absf(v_nonblink - 1.0) < 0.00001))):
-		(GM.f_sound_play(18.0))
+			_w35.other = self
+			GM.vset(_w35, "v_mypower", GM.vget(_w35, "v_mypower") + (-1.0))
+		var l___q0 = 0.0
+		l___q0 = 1.0
 		for _w36 in GM.with_list((76.0), self):
 			if _w36._dead:
 				continue
 			_w36.other = self
-			GM.vset(_w36, "v_mypower", GM.vget(_w36, "v_mypower") + (-1.0))
-		if (((v_mypower < 1.0))):
+			if not ((((GM.vget(_w36, "v_mypower") < 1.0)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
 			GM.view_object[int(0.0)] = 67.0
 			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
 			for _w37 in GM.with_list((76.0), self):
@@ -164,7 +56,7 @@ func ev_col_54():
 			(GM.f_instance_destroy(self))
 		v_nonblink = 0.0
 		alarm[int(5.0)] = 20.0
-func ev_col_29():
+func ev_col_102():
 	if (((absf(v_nonblink - 1.0) < 0.00001))):
 		(GM.f_sound_play(18.0))
 		for _w38 in GM.with_list((76.0), self):
@@ -172,33 +64,211 @@ func ev_col_29():
 				continue
 			_w38.other = self
 			GM.vset(_w38, "v_mypower", GM.vget(_w38, "v_mypower") + (-1.0))
-		if (((v_mypower < 1.0))):
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w39 in GM.with_list((76.0), self):
+			if _w39._dead:
+				continue
+			_w39.other = self
+			if not ((((GM.vget(_w39, "v_mypower") < 1.0)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
 			GM.view_object[int(0.0)] = 67.0
 			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
-			for _w39 in GM.with_list((76.0), self):
-				if _w39._dead:
+			for _w40 in GM.with_list((76.0), self):
+				if _w40._dead:
 					continue
-				_w39.other = self
-				GM.vset(_w39, "v_mypower", 3.0)
+				_w40.other = self
+				GM.vset(_w40, "v_mypower", 3.0)
+			(GM.f_instance_destroy(self))
+		v_nonblink = 0.0
+		alarm[int(5.0)] = 20.0
+func ev_col_98():
+	if (((absf(v_nonblink - 1.0) < 0.00001))):
+		(GM.f_sound_play(18.0))
+		for _w41 in GM.with_list((76.0), self):
+			if _w41._dead:
+				continue
+			_w41.other = self
+			GM.vset(_w41, "v_mypower", GM.vget(_w41, "v_mypower") + (-1.0))
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w42 in GM.with_list((76.0), self):
+			if _w42._dead:
+				continue
+			_w42.other = self
+			if not ((((GM.vget(_w42, "v_mypower") < 1.0)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
+			GM.view_object[int(0.0)] = 67.0
+			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
+			for _w43 in GM.with_list((76.0), self):
+				if _w43._dead:
+					continue
+				_w43.other = self
+				GM.vset(_w43, "v_mypower", 3.0)
+			(GM.f_instance_destroy(self))
+		v_nonblink = 0.0
+		alarm[int(5.0)] = 20.0
+func ev_col_97():
+	if (((absf(v_nonblink - 1.0) < 0.00001))):
+		(GM.f_sound_play(18.0))
+		for _w44 in GM.with_list((76.0), self):
+			if _w44._dead:
+				continue
+			_w44.other = self
+			GM.vset(_w44, "v_mypower", GM.vget(_w44, "v_mypower") + (-1.0))
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w45 in GM.with_list((76.0), self):
+			if _w45._dead:
+				continue
+			_w45.other = self
+			if not ((((GM.vget(_w45, "v_mypower") < 1.0)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
+			GM.view_object[int(0.0)] = 67.0
+			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
+			for _w46 in GM.with_list((76.0), self):
+				if _w46._dead:
+					continue
+				_w46.other = self
+				GM.vset(_w46, "v_mypower", 3.0)
+			(GM.f_instance_destroy(self))
+		v_nonblink = 0.0
+		alarm[int(5.0)] = 20.0
+func ev_col_81():
+	if (((absf(v_nonblink - 1.0) < 0.00001))):
+		(GM.f_sound_play(18.0))
+		for _w47 in GM.with_list((76.0), self):
+			if _w47._dead:
+				continue
+			_w47.other = self
+			GM.vset(_w47, "v_mypower", GM.vget(_w47, "v_mypower") + (-1.0))
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w48 in GM.with_list((76.0), self):
+			if _w48._dead:
+				continue
+			_w48.other = self
+			if not ((((GM.vget(_w48, "v_mypower") < 1.0)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
+			GM.view_object[int(0.0)] = 67.0
+			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
+			for _w49 in GM.with_list((76.0), self):
+				if _w49._dead:
+					continue
+				_w49.other = self
+				GM.vset(_w49, "v_mypower", 3.0)
+			(GM.f_instance_destroy(self))
+		v_nonblink = 0.0
+		alarm[int(5.0)] = 20.0
+func ev_col_74():
+	if (((absf(v_nonblink - 1.0) < 0.00001))):
+		(GM.f_sound_play(18.0))
+		for _w50 in GM.with_list((76.0), self):
+			if _w50._dead:
+				continue
+			_w50.other = self
+			GM.vset(_w50, "v_mypower", GM.vget(_w50, "v_mypower") + (-1.0))
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w51 in GM.with_list((76.0), self):
+			if _w51._dead:
+				continue
+			_w51.other = self
+			if not ((((GM.vget(_w51, "v_mypower") < 1.0)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
+			GM.view_object[int(0.0)] = 67.0
+			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
+			for _w52 in GM.with_list((76.0), self):
+				if _w52._dead:
+					continue
+				_w52.other = self
+				GM.vset(_w52, "v_mypower", 3.0)
+			(GM.f_instance_destroy(self))
+		v_nonblink = 0.0
+		alarm[int(5.0)] = 20.0
+func ev_col_54():
+	if (((absf(v_nonblink - 1.0) < 0.00001))):
+		(GM.f_sound_play(18.0))
+		for _w53 in GM.with_list((76.0), self):
+			if _w53._dead:
+				continue
+			_w53.other = self
+			GM.vset(_w53, "v_mypower", GM.vget(_w53, "v_mypower") + (-1.0))
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w54 in GM.with_list((76.0), self):
+			if _w54._dead:
+				continue
+			_w54.other = self
+			if not ((((GM.vget(_w54, "v_mypower") < 1.0)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
+			GM.view_object[int(0.0)] = 67.0
+			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
+			for _w55 in GM.with_list((76.0), self):
+				if _w55._dead:
+					continue
+				_w55.other = self
+				GM.vset(_w55, "v_mypower", 3.0)
+			(GM.f_instance_destroy(self))
+		v_nonblink = 0.0
+		alarm[int(5.0)] = 20.0
+func ev_col_29():
+	if (((absf(v_nonblink - 1.0) < 0.00001))):
+		(GM.f_sound_play(18.0))
+		for _w56 in GM.with_list((76.0), self):
+			if _w56._dead:
+				continue
+			_w56.other = self
+			GM.vset(_w56, "v_mypower", GM.vget(_w56, "v_mypower") + (-1.0))
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w57 in GM.with_list((76.0), self):
+			if _w57._dead:
+				continue
+			_w57.other = self
+			if not ((((GM.vget(_w57, "v_mypower") < 1.0)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
+			GM.view_object[int(0.0)] = 67.0
+			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
+			for _w58 in GM.with_list((76.0), self):
+				if _w58._dead:
+					continue
+				_w58.other = self
+				GM.vset(_w58, "v_mypower", 3.0)
 			(GM.f_instance_destroy(self))
 		v_nonblink = 0.0
 		alarm[int(5.0)] = 20.0
 func ev_col_28():
 	if (((absf(v_nonblink - 1.0) < 0.00001))):
 		(GM.f_sound_play(18.0))
-		for _w40 in GM.with_list((76.0), self):
-			if _w40._dead:
+		for _w59 in GM.with_list((76.0), self):
+			if _w59._dead:
 				continue
-			_w40.other = self
-			GM.vset(_w40, "v_mypower", GM.vget(_w40, "v_mypower") + (-1.0))
-		if (((v_mypower < 1.0))):
+			_w59.other = self
+			GM.vset(_w59, "v_mypower", GM.vget(_w59, "v_mypower") + (-1.0))
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w60 in GM.with_list((76.0), self):
+			if _w60._dead:
+				continue
+			_w60.other = self
+			if not ((((GM.vget(_w60, "v_mypower") < 1.0)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
 			GM.view_object[int(0.0)] = 67.0
 			(GM.f_instance_create((x + 0.0), (y + 0.0), 67.0))
-			for _w41 in GM.with_list((76.0), self):
-				if _w41._dead:
+			for _w61 in GM.with_list((76.0), self):
+				if _w61._dead:
 					continue
-				_w41.other = self
-				GM.vset(_w41, "v_mypower", 3.0)
+				_w61.other = self
+				GM.vset(_w61, "v_mypower", 3.0)
 			(GM.f_instance_destroy(self))
 		v_nonblink = 0.0
 		alarm[int(5.0)] = 20.0

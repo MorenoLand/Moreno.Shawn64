@@ -1,6 +1,6 @@
 extends "res://gm/gm_inst.gd"
 func script_SetShip1Sprite(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
-	GM.vset(self, "v_image_single", (GM.f_floor(((fmod(((GM.vget(self, "v_my_direction") + 2.0)), 360.0)) / 4.0))))
+	image_single = (GM.f_floor(((fmod(((GM.vget(self, "v_my_direction") + 2.0)), 360.0)) / 4.0)))
 	return 0.0
 func script_view_check(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
 	if not (((GM.f_instance_exists(argument0))) >= 0.5):

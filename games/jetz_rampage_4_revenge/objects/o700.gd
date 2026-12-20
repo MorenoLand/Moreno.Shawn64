@@ -28,7 +28,7 @@ func ev_alarm_0():
 func ev_col_656():
 	if ((absf(gravity - 0.0) < 0.00001)):
 		depth = (-3.0)
-		for _r378 in range(int((15.0))):
+		for _r395 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
 		v_fluh = GM.vget(self.other, "v_wooper")
 		direction = ((GM.f_point_direction((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), GM.vb(v_fluh, "x"), GM.vb(v_fluh, "y"))) - 180.0)
@@ -38,22 +38,22 @@ func ev_col_656():
 func ev_col_604():
 	(self.script_adddamage())
 	(GM.f_sound_play(130.0))
-	for _r379 in range(int((25.0))):
+	for _r396 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-	for _r380 in range(int((25.0))):
+	for _r397 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
 	(GM.f_instance_destroy(self))
 func ev_col_522():
 	(self.script_adddamage())
 	(GM.f_sound_play(130.0))
-	for _r381 in range(int((25.0))):
+	for _r398 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-	for _r382 in range(int((25.0))):
+	for _r399 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
 	(GM.f_instance_destroy(self))
 func ev_col_502():
 	if ((v_mypower > 0.0)):
-		for _r383 in range(int((15.0))):
+		for _r400 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
 		v_mypower = v_mypower - 1.0
 	else:
@@ -65,11 +65,11 @@ func ev_col_502():
 				(GM.f_sound_play(129.0))
 			gravity = 0.5
 	(GM.f_sound_play(131.0))
-	for _w384 in GM.with_list((self.other), self):
-		if _w384._dead:
+	for _w401 in GM.with_list((self.other), self):
+		if _w401._dead:
 			continue
-		_w384.other = self
-		(GM.f_instance_destroy(_w384))
+		_w401.other = self
+		(GM.f_instance_destroy(_w401))
 func ev_col_491():
 	if ((v_firepower > 0.0)):
 		v_woot = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 490.0))
@@ -83,7 +83,7 @@ func ev_col_491():
 func ev_other_12():
 	if ((absf(gravity - 0.0) < 0.00001)):
 		depth = (-3.0)
-		for _r385 in range(int((15.0))):
+		for _r402 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
 		(GM.f_sound_play(129.0))
 		gravity = 0.5
@@ -94,9 +94,9 @@ func ev_other_11():
 func ev_other_10():
 	(self.script_adddamage())
 	(GM.f_sound_play(130.0))
-	for _r386 in range(int((25.0))):
+	for _r403 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-	for _r387 in range(int((25.0))):
+	for _r404 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
 	(GM.f_instance_destroy(self))
 func ev_other_0():

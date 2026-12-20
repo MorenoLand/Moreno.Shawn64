@@ -1,30 +1,30 @@
 extends "res://games/jetzfusion/scripts.gd"
 func ev_col_265():
-	for _w364 in GM.with_list((203.0), self):
-		if _w364._dead:
+	for _w381 in GM.with_list((203.0), self):
+		if _w381._dead:
 			continue
-		_w364.other = self
-		GM.vset(_w364, "v_countingg", GM.vget(_w364, "v_countingg") + 1.0)
+		_w381.other = self
+		GM.vset(_w381, "v_countingg", GM.vget(_w381, "v_countingg") + 1.0)
 	(GM.f_sound_play(33.0))
-	for _r365 in range(int((25.0))):
+	for _r382 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 26.0))
 	if (((absf((GM.f_instance_number(274.0)) - 1.0) < 0.00001))):
-		for _w366 in GM.with_list((275.0), self):
-			if _w366._dead:
+		for _w383 in GM.with_list((275.0), self):
+			if _w383._dead:
 				continue
-			_w366.other = self
+			_w383.other = self
 			(GM.f_instance_create(1120.0, 405.0, 282.0))
-		for _w367 in GM.with_list((276.0), self):
-			if _w367._dead:
+		for _w384 in GM.with_list((276.0), self):
+			if _w384._dead:
 				continue
-			_w367.other = self
-			(GM.f_instance_destroy(_w367))
+			_w384.other = self
+			(GM.f_instance_destroy(_w384))
 		(GM.f_sound_loop(25.0))
-		for _w368 in GM.with_list((265.0), self):
-			if _w368._dead:
+		for _w385 in GM.with_list((265.0), self):
+			if _w385._dead:
 				continue
-			_w368.other = self
-			(GM.f_instance_destroy(_w368))
+			_w385.other = self
+			(GM.f_instance_destroy(_w385))
 		(GM.f_instance_create(0.0, 0.0, 10.0))
 		GM.view_object[0] = 7.0
 		GM.view_hborder[0] = (400.0 - (GM.vb(7.0, "sprite_width") / 2.0))
@@ -35,24 +35,24 @@ func ev_col_265():
 		(self.script_missionscript2(0.0, 0.0, 0.0, 0.0, 0.0))
 		(GM.f_sound_play(48.0))
 		GM.G["money"] = GM.G["money"] + 200.0
-		for _w369 in GM.with_list((271.0), self):
-			if _w369._dead:
+		for _w386 in GM.with_list((271.0), self):
+			if _w386._dead:
 				continue
-			_w369.other = self
-			(GM.f_instance_destroy(_w369))
-		for _w370 in GM.with_list((170.0), self):
-			if _w370._dead:
+			_w386.other = self
+			(GM.f_instance_destroy(_w386))
+		for _w387 in GM.with_list((170.0), self):
+			if _w387._dead:
 				continue
-			_w370.other = self
-			(GM.f_instance_destroy(_w370))
-		for _w371 in GM.with_list((275.0), self):
-			if _w371._dead:
+			_w387.other = self
+			(GM.f_instance_destroy(_w387))
+		for _w388 in GM.with_list((275.0), self):
+			if _w388._dead:
 				continue
-			_w371.other = self
-			(GM.f_instance_destroy(_w371))
-		for _w372 in GM.with_list((274.0), self):
-			if _w372._dead:
+			_w388.other = self
+			(GM.f_instance_destroy(_w388))
+		for _w389 in GM.with_list((274.0), self):
+			if _w389._dead:
 				continue
-			_w372.other = self
-			(GM.f_instance_destroy(_w372))
+			_w389.other = self
+			(GM.f_instance_destroy(_w389))
 	(GM.f_instance_destroy(self))

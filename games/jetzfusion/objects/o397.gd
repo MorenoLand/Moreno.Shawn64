@@ -2,12 +2,12 @@ extends "res://games/jetzfusion/scripts.gd"
 func ev_col_7():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):
-			for _w539 in GM.with_list((49.0), self):
-				if _w539._dead:
+			for _w560 in GM.with_list((49.0), self):
+				if _w560._dead:
 					continue
-				_w539.other = self
-				GM.vset(_w539, "v_mytext", "Degman:  You just got lucky last time punk.  Now I'll show you my real skilz.  Push Enter")
-				_w539.alarm[int(0.0)] = 15.0
+				_w560.other = self
+				GM.vset(_w560, "v_mytext", "Degman:  You just got lucky last time punk.  Now I'll show you my real skilz.  Push Enter")
+				_w560.alarm[int(0.0)] = 15.0
 func ev_keypress_13():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):

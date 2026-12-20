@@ -18,20 +18,20 @@ func ev_col_485():
 	if (((absf((GM.f_instance_number(432.0)) - 0.0) < 0.00001))):
 		(GM.f_instance_create(((GM.vb(0.0, "x") + (GM.vb(0.0, "sprite_width") / 2.0)) - 16.0), ((GM.vb(0.0, "y") + (GM.vb(0.0, "sprite_height") / 2.0)) - 16.0), 480.0))
 		(GM.f_instance_create(((GM.vb(0.0, "x") + (GM.vb(0.0, "sprite_width") / 2.0)) - 16.0), ((GM.vb(0.0, "y") + (GM.vb(0.0, "sprite_height") / 2.0)) - 16.0), 480.0))
-		for _w212 in GM.with_list((67.0), self):
-			if _w212._dead:
+		for _w235 in GM.with_list((67.0), self):
+			if _w235._dead:
 				continue
-			_w212.other = self
-			GM.vset(_w212, "v_currentmoney", GM.vget(_w212, "v_currentmoney") + 100.0)
+			_w235.other = self
+			GM.vset(_w235, "v_currentmoney", GM.vget(_w235, "v_currentmoney") + 100.0)
 		(GM.f_sound_play(88.0))
-		for _w213 in GM.with_list((485.0), self):
-			if _w213._dead:
+		for _w236 in GM.with_list((485.0), self):
+			if _w236._dead:
 				continue
-			_w213.other = self
-			(GM.f_instance_destroy(_w213))
-		for _w214 in GM.with_list((250.0), self):
-			if _w214._dead:
+			_w236.other = self
+			(GM.f_instance_destroy(_w236))
+		for _w237 in GM.with_list((250.0), self):
+			if _w237._dead:
 				continue
-			_w214.other = self
-			(GM.f_instance_destroy(_w214))
+			_w237.other = self
+			(GM.f_instance_destroy(_w237))
 		(GM.f_instance_destroy(self))

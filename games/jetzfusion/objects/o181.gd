@@ -22,26 +22,26 @@ func ev_destroy():
 			(self.script_missionscript(0.0, 0.0, 0.0, 0.0, 0.0))
 			GM.G["money"] = GM.G["money"] + 100.0
 			(GM.f_sound_play(48.0))
-			for _w643 in GM.with_list((182.0), self):
-				if _w643._dead:
+			for _w673 in GM.with_list((182.0), self):
+				if _w673._dead:
 					continue
-				_w643.other = self
-				(GM.f_instance_destroy(_w643))
-			for _w644 in GM.with_list((170.0), self):
-				if _w644._dead:
+				_w673.other = self
+				(GM.f_instance_destroy(_w673))
+			for _w674 in GM.with_list((170.0), self):
+				if _w674._dead:
 					continue
-				_w644.other = self
-				(GM.f_instance_destroy(_w644))
-			for _w645 in GM.with_list((180.0), self):
-				if _w645._dead:
+				_w674.other = self
+				(GM.f_instance_destroy(_w674))
+			for _w675 in GM.with_list((180.0), self):
+				if _w675._dead:
 					continue
-				_w645.other = self
-				(GM.f_instance_create((_w645.x + 0.0), (_w645.y + 0.0), 185.0))
-			for _w646 in GM.with_list((180.0), self):
-				if _w646._dead:
+				_w675.other = self
+				(GM.f_instance_create((_w675.x + 0.0), (_w675.y + 0.0), 185.0))
+			for _w676 in GM.with_list((180.0), self):
+				if _w676._dead:
 					continue
-				_w646.other = self
-				(GM.f_instance_destroy(_w646))
+				_w676.other = self
+				(GM.f_instance_destroy(_w676))
 func ev_col_292():
 	pass
 func ev_col_59():

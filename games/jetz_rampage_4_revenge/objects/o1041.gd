@@ -8,11 +8,11 @@ func ev_create():
 	v_otherz = (GM.f_instance_create(x, 1125.0, 771.0))
 	GM.vsetb(v_otherz, "image_single", 0.0)
 func ev_destroy():
-	for _w917 in GM.with_list((v_otherz), self):
-		if _w917._dead:
+	for _w951 in GM.with_list((v_otherz), self):
+		if _w951._dead:
 			continue
-		_w917.other = self
-		(GM.f_instance_destroy(_w917))
+		_w951.other = self
+		(GM.f_instance_destroy(_w951))
 func ev_alarm_1():
 	(GM.f_instance_destroy(self))
 func ev_step():
@@ -38,14 +38,14 @@ func ev_col_489():
 	if (((GM.vb(self.other, "y") > 100.0) and (gravity > 0.1))):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 772.0))
 		if ((vspeed > 4.0)):
-			for _w918 in GM.with_list((v_otherz), self):
-				if _w918._dead:
+			for _w952 in GM.with_list((v_otherz), self):
+				if _w952._dead:
 					continue
-				_w918.other = self
-				(GM.f_instance_destroy(_w918))
-			for _r919 in range(int((25.0))):
+				_w952.other = self
+				(GM.f_instance_destroy(_w952))
+			for _r953 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-			for _r920 in range(int((25.0))):
+			for _r954 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 637.0))
 			(GM.f_sound_play(129.0))
 			friction = 0.3
@@ -58,9 +58,9 @@ func ev_other_10():
 	if ((absf((GM.f_instance_number(791.0)) - 0.0) < 0.00001)):
 		(GM.f_sound_stop(222.0))
 	(GM.f_instance_create(x, y, 498.0))
-	for _r921 in range(int((55.0))):
+	for _r955 in range(int((55.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-	for _r922 in range(int((40.0))):
+	for _r956 in range(int((40.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 637.0))
 	(GM.f_sound_play(170.0))
 	gravity = 0.6
@@ -68,16 +68,16 @@ func ev_other_10():
 	gravity_direction = 270.0
 	GM.G["j4var11"] = GM.G["j4var11"] + 400.0
 	(GM.f_sound_play(224.0))
-	for _w923 in GM.with_list((680.0), self):
-		if _w923._dead:
+	for _w957 in GM.with_list((680.0), self):
+		if _w957._dead:
 			continue
-		_w923.other = self
-		_w923.ev_user(0.0)
-	for _w924 in GM.with_list((1034.0), self):
-		if _w924._dead:
+		_w957.other = self
+		_w957.ev_user(0.0)
+	for _w958 in GM.with_list((1034.0), self):
+		if _w958._dead:
 			continue
-		_w924.other = self
-		(GM.f_instance_destroy(_w924))
+		_w958.other = self
+		(GM.f_instance_destroy(_w958))
 func ev_other_0():
 	if ((y < 100.0)):
 		y = y + 80.0

@@ -5,7 +5,7 @@ func ev_create():
 	GM.G["colordepth"] = 0.0
 	GM.G["pri"] = 0.0
 	GM.G["gogo1"] = 0.0
-	for _r164 in range(int((100.0))):
+	for _r181 in range(int((100.0))):
 		(GM.f_instance_create((GM.f_random(GM.room_width)), (GM.f_random(GM.room_height)), 672.0))
 func ev_draw():
 	(GM.f_draw_sprite(620.0, 0.0, x, y))

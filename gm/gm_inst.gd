@@ -40,6 +40,7 @@ var alarm = [-1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -
 var other = null
 var _dead = false
 var _qstamp = 0
+var _gc = null
 var _active = true
 var _v = {}
 

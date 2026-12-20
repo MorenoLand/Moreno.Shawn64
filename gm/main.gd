@@ -195,6 +195,10 @@ func _input(event):
 		overlay.toggle()
 		get_viewport().set_input_as_handled()
 		return
+	if event is InputEventKey and event.pressed and not event.echo and overlay != null and overlay.visible and event.keycode == KEY_F4:
+		overlay.copy_log()
+		get_viewport().set_input_as_handled()
+		return
 	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_F2:
 		stretched = not stretched
 		get_window().content_scale_aspect = Window.CONTENT_SCALE_ASPECT_IGNORE if stretched else Window.CONTENT_SCALE_ASPECT_KEEP

@@ -1,32 +1,32 @@
 extends "res://games/jetzrampage2/scripts.gd"
 func ev_alarm_0():
-	for _w331 in GM.with_list((67.0), self):
-		if _w331._dead:
+	for _w362 in GM.with_list((67.0), self):
+		if _w362._dead:
 			continue
-		_w331.other = self
-		GM.vset(_w331, "v_show", 0.0)
-		GM.vset(_w331, "v_mytext", "")
-		GM.vset(_w331, "v_mytext2", "")
-		GM.vset(_w331, "v_mytext3", "")
+		_w362.other = self
+		GM.vset(_w362, "v_show", 0.0)
+		GM.vset(_w362, "v_mytext", "")
+		GM.vset(_w362, "v_mytext2", "")
+		GM.vset(_w362, "v_mytext3", "")
 func ev_col_0():
 	if (((absf((GM.f_instance_number(250.0)) - 0.0) < 0.00001))):
-		for _w332 in GM.with_list((67.0), self):
-			if _w332._dead:
+		for _w363 in GM.with_list((67.0), self):
+			if _w363._dead:
 				continue
-			_w332.other = self
-			GM.vset(_w332, "v_show", 1.0)
-			GM.vset(_w332, "v_mytext", "Your gonna have to defeat the nerd squad!")
-			GM.vset(_w332, "v_mytext2", "That's Skiracer,Dex and CapnChubby")
-			GM.vset(_w332, "v_mytext3", "Push enter to accept")
+			_w363.other = self
+			GM.vset(_w363, "v_show", 1.0)
+			GM.vset(_w363, "v_mytext", "Your gonna have to defeat the nerd squad!")
+			GM.vset(_w363, "v_mytext2", "That's Skiracer,Dex and CapnChubby")
+			GM.vset(_w363, "v_mytext3", "Push enter to accept")
 	else:
-		for _w333 in GM.with_list((67.0), self):
-			if _w333._dead:
+		for _w364 in GM.with_list((67.0), self):
+			if _w364._dead:
 				continue
-			_w333.other = self
-			GM.vset(_w333, "v_show", 1.0)
-			GM.vset(_w333, "v_mytext", "Get outa here....")
-			GM.vset(_w333, "v_mytext2", "Come back when your done")
-			GM.vset(_w333, "v_mytext3", "")
+			_w364.other = self
+			GM.vset(_w364, "v_show", 1.0)
+			GM.vset(_w364, "v_mytext", "Get outa here....")
+			GM.vset(_w364, "v_mytext2", "Come back when your done")
+			GM.vset(_w364, "v_mytext3", "")
 	alarm[int(0.0)] = 15.0
 	if ((((GM.f_keyboard_check(13.0))))) >= 0.5:
 		if (((absf((GM.f_instance_number(250.0)) - 0.0) < 0.00001))):

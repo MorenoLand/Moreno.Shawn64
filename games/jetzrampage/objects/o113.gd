@@ -30,11 +30,11 @@ func ev_col_80():
 func ev_col_10():
 	v_mypower = v_mypower + (-1.0)
 	if (((absf(v_mypower - 0.0) < 0.00001))):
-		for _r67 in range(int((15.0))):
+		for _r76 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 		(GM.f_instance_destroy(self))
 	else:
-		for _r68 in range(int((15.0))):
+		for _r77 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 func ev_other_0():
 	(self.script_outside_wrap(0.0, 0.0, 0.0, 0.0, 0.0))

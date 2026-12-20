@@ -5,7 +5,7 @@ func ev_create():
 	v_rot1 = 0.0
 	v_rot2 = 0.0
 	v_dir = 0.0
-	for _r148 in range(int((10.0))):
+	for _r156 in range(int((10.0))):
 		v_set = (GM.f_instance_create(((x - 40.0) + (GM.f_random(80.0))), ((y - 40.0) + (GM.f_random(80.0))), 249.0))
 		GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 		GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)

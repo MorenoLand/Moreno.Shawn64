@@ -3,7 +3,6 @@ var v_alive = 0.0
 var v_fallspeed = 0.0
 var v_gravitys = 0.0
 var v_image_scale = 0.0
-var v_image_single = 0.0
 var v_wee = 0.0
 var v_what = 0.0
 var v_wow = 0.0
@@ -134,7 +133,7 @@ func ev_mouse_4():
 		if ((absf(v_image_scale - 0.4) < 0.00001)):
 			GM.G["currentscore"] = GM.G["currentscore"] + 300.0
 		GM.G["combotime"] = 100.0
-		v_image_single = 4.0
+		image_single = 4.0
 		(GM.f_instance_destroy(self))
 func ev_other_0():
 	if (((absf(v_alive - 1.0) < 0.00001))):

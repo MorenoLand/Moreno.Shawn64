@@ -169,182 +169,182 @@ func script_createroom(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argume
 			GM.G["finished"] = 1.0
 		if ((absf(GM.room - 38.0) < 0.00001)):
 			GM.vset(self, "v_levelset", (GM.f_floor((GM.f_random(10.0)))))
-		for _w163 in GM.with_list((-3.0), self):
-			if _w163._dead:
+		for _w171 in GM.with_list((-3.0), self):
+			if _w171._dead:
 				continue
-			_w163.other = self
-			if (((_w163.x < (GM.view_xview[0] - 400.0)) or (_w163.x > (GM.view_xview[0] + 1200.0)))):
-				if ((((absf(_w163.depth - (-1981284355.0)) >= 0.00001) and (absf(_w163.depth - 50000000.0) >= 0.00001)) and (absf(_w163.sprite_index - 11.0) >= 0.00001))):
-					(GM.f_instance_destroy(_w163))
+			_w171.other = self
+			if (((_w171.x < (GM.view_xview[0] - 400.0)) or (_w171.x > (GM.view_xview[0] + 1200.0)))):
+				if ((((absf(_w171.depth - (-1981284355.0)) >= 0.00001) and (absf(_w171.depth - 50000000.0) >= 0.00001)) and (absf(_w171.sprite_index - 11.0) >= 0.00001))):
+					(GM.f_instance_destroy(_w171))
 		if ((absf(GM.vget(self, "v_levelset") - 0.0) < 0.00001)):
 			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1400.0))
-			for _w164 in GM.with_list((30.0), self):
-				if _w164._dead:
-					continue
-				_w164.other = self
-				(GM.f_instance_destroy(_w164))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 0.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
-		if ((absf(GM.vget(self, "v_levelset") - 1.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1030.0))
-			for _w165 in GM.with_list((30.0), self):
-				if _w165._dead:
-					continue
-				_w165.other = self
-				(GM.f_instance_destroy(_w165))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 1.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
-		if ((absf(GM.vget(self, "v_levelset") - 2.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1030.0))
-			for _w166 in GM.with_list((30.0), self):
-				if _w166._dead:
-					continue
-				_w166.other = self
-				(GM.f_instance_destroy(_w166))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 2.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
-		if ((absf(GM.vget(self, "v_levelset") - 3.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 175.0))
-			for _w167 in GM.with_list((30.0), self):
-				if _w167._dead:
-					continue
-				_w167.other = self
-				(GM.f_instance_destroy(_w167))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 3.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
-		if ((absf(GM.vget(self, "v_levelset") - 4.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1320.0))
-			for _w168 in GM.with_list((30.0), self):
-				if _w168._dead:
-					continue
-				_w168.other = self
-				(GM.f_instance_destroy(_w168))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 4.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
-		if ((absf(GM.vget(self, "v_levelset") - 5.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 2195.0))
-			for _w169 in GM.with_list((30.0), self):
-				if _w169._dead:
-					continue
-				_w169.other = self
-				(GM.f_instance_destroy(_w169))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 5.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
-		if ((absf(GM.vget(self, "v_levelset") - 6.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 620.0))
-			for _w170 in GM.with_list((30.0), self):
-				if _w170._dead:
-					continue
-				_w170.other = self
-				(GM.f_instance_destroy(_w170))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 6.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
-		if ((absf(GM.vget(self, "v_levelset") - 7.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1930.0))
-			for _w171 in GM.with_list((30.0), self):
-				if _w171._dead:
-					continue
-				_w171.other = self
-				(GM.f_instance_destroy(_w171))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 7.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
-		if ((absf(GM.vget(self, "v_levelset") - 8.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1595.0))
 			for _w172 in GM.with_list((30.0), self):
 				if _w172._dead:
 					continue
 				_w172.other = self
 				(GM.f_instance_destroy(_w172))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 8.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
-		if ((absf(GM.vget(self, "v_levelset") - 9.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1675.0))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 0.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
+		if ((absf(GM.vget(self, "v_levelset") - 1.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1030.0))
 			for _w173 in GM.with_list((30.0), self):
 				if _w173._dead:
 					continue
 				_w173.other = self
 				(GM.f_instance_destroy(_w173))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 9.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
-		if ((absf(GM.vget(self, "v_levelset") - 10.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1590.0))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 1.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
+		if ((absf(GM.vget(self, "v_levelset") - 2.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1030.0))
 			for _w174 in GM.with_list((30.0), self):
 				if _w174._dead:
 					continue
 				_w174.other = self
 				(GM.f_instance_destroy(_w174))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 10.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
-		if ((absf(GM.vget(self, "v_levelset") - 99.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1460.0))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 2.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
+		if ((absf(GM.vget(self, "v_levelset") - 3.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 175.0))
 			for _w175 in GM.with_list((30.0), self):
 				if _w175._dead:
 					continue
 				_w175.other = self
 				(GM.f_instance_destroy(_w175))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 99.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 10000.0))
-		if ((absf(GM.vget(self, "v_levelset") - 199.0) < 0.00001)):
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 3.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
+		if ((absf(GM.vget(self, "v_levelset") - 4.0) < 0.00001)):
 			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1320.0))
 			for _w176 in GM.with_list((30.0), self):
 				if _w176._dead:
 					continue
 				_w176.other = self
 				(GM.f_instance_destroy(_w176))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 199.0))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 4.0))
 			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
-		if ((absf(GM.vget(self, "v_levelset") - 100.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1320.0))
+		if ((absf(GM.vget(self, "v_levelset") - 5.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 2195.0))
 			for _w177 in GM.with_list((30.0), self):
 				if _w177._dead:
 					continue
 				_w177.other = self
 				(GM.f_instance_destroy(_w177))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 100.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
-		if ((absf(GM.vget(self, "v_levelset") - 101.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1320.0))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 5.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
+		if ((absf(GM.vget(self, "v_levelset") - 6.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 620.0))
 			for _w178 in GM.with_list((30.0), self):
 				if _w178._dead:
 					continue
 				_w178.other = self
 				(GM.f_instance_destroy(_w178))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 101.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
-		if ((absf(GM.vget(self, "v_levelset") - 102.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1030.0))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 6.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
+		if ((absf(GM.vget(self, "v_levelset") - 7.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1930.0))
 			for _w179 in GM.with_list((30.0), self):
 				if _w179._dead:
 					continue
 				_w179.other = self
 				(GM.f_instance_destroy(_w179))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 102.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
-		if ((absf(GM.vget(self, "v_levelset") - 103.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1460.0))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 7.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
+		if ((absf(GM.vget(self, "v_levelset") - 8.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1595.0))
 			for _w180 in GM.with_list((30.0), self):
 				if _w180._dead:
 					continue
 				_w180.other = self
 				(GM.f_instance_destroy(_w180))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 103.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 10000.0))
-		if ((absf(GM.vget(self, "v_levelset") - 104.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1320.0))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 8.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
+		if ((absf(GM.vget(self, "v_levelset") - 9.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1675.0))
 			for _w181 in GM.with_list((30.0), self):
 				if _w181._dead:
 					continue
 				_w181.other = self
 				(GM.f_instance_destroy(_w181))
-			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 104.0))
-			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
-		if ((absf(GM.vget(self, "v_levelset") - 105.0) < 0.00001)):
-			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1320.0))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 9.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
+		if ((absf(GM.vget(self, "v_levelset") - 10.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1590.0))
 			for _w182 in GM.with_list((30.0), self):
 				if _w182._dead:
 					continue
 				_w182.other = self
 				(GM.f_instance_destroy(_w182))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 10.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6400.0))
+		if ((absf(GM.vget(self, "v_levelset") - 99.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1460.0))
+			for _w183 in GM.with_list((30.0), self):
+				if _w183._dead:
+					continue
+				_w183.other = self
+				(GM.f_instance_destroy(_w183))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 99.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 10000.0))
+		if ((absf(GM.vget(self, "v_levelset") - 199.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1320.0))
+			for _w184 in GM.with_list((30.0), self):
+				if _w184._dead:
+					continue
+				_w184.other = self
+				(GM.f_instance_destroy(_w184))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 199.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
+		if ((absf(GM.vget(self, "v_levelset") - 100.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1320.0))
+			for _w185 in GM.with_list((30.0), self):
+				if _w185._dead:
+					continue
+				_w185.other = self
+				(GM.f_instance_destroy(_w185))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 100.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
+		if ((absf(GM.vget(self, "v_levelset") - 101.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1320.0))
+			for _w186 in GM.with_list((30.0), self):
+				if _w186._dead:
+					continue
+				_w186.other = self
+				(GM.f_instance_destroy(_w186))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 101.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
+		if ((absf(GM.vget(self, "v_levelset") - 102.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1030.0))
+			for _w187 in GM.with_list((30.0), self):
+				if _w187._dead:
+					continue
+				_w187.other = self
+				(GM.f_instance_destroy(_w187))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 102.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
+		if ((absf(GM.vget(self, "v_levelset") - 103.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1460.0))
+			for _w188 in GM.with_list((30.0), self):
+				if _w188._dead:
+					continue
+				_w188.other = self
+				(GM.f_instance_destroy(_w188))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 103.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 10000.0))
+		if ((absf(GM.vget(self, "v_levelset") - 104.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1320.0))
+			for _w189 in GM.with_list((30.0), self):
+				if _w189._dead:
+					continue
+				_w189.other = self
+				(GM.f_instance_destroy(_w189))
+			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 104.0))
+			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
+		if ((absf(GM.vget(self, "v_levelset") - 105.0) < 0.00001)):
+			GM.vset(self, "v_offsety", (GM.vb(30.0, "y") - 1320.0))
+			for _w190 in GM.with_list((30.0), self):
+				if _w190._dead:
+					continue
+				_w190.other = self
+				(GM.f_instance_destroy(_w190))
 			(self.script_room_set(GM.vget(self, "v_offsetx"), GM.vget(self, "v_offsety"), 105.0))
 			GM.vset(self, "v_offsetx", (GM.vget(self, "v_offsetx") + 6240.0))
 	return 0.0
@@ -359,11 +359,11 @@ func script_room_store(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argume
 		GM.aset(GM.G["objArray"], GM.k2(argument0, GM.add(0.0, l_count)), GM.vb(l_ind, "object_index"))
 		GM.aset(GM.G["objArray"], GM.k2(argument0, GM.add(1.0, l_count)), GM.vb(l_ind, "x"))
 		GM.aset(GM.G["objArray"], GM.k2(argument0, GM.add(2.0, l_count)), GM.vb(l_ind, "y"))
-		for _w183 in GM.with_list((l_ind), self):
-			if _w183._dead:
+		for _w191 in GM.with_list((l_ind), self):
+			if _w191._dead:
 				continue
-			_w183.other = self
-			(GM.f_instance_destroy(_w183))
+			_w191.other = self
+			(GM.f_instance_destroy(_w191))
 		l_Scount = GM.add(l_Scount, 1.0)
 		l_count = GM.add(l_count, 3.0)
 	GM.aset(GM.G["objArray"], GM.k2(argument0, 0.0), l_Scount)

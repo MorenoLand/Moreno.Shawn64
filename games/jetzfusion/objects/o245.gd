@@ -18,31 +18,31 @@ func ev_step():
 func ev_col_240():
 	if (((absf((GM.f_instance_number(245.0)) - 1.0) < 0.00001))):
 		(self.script_missionscript(0.0, 0.0, 0.0, 0.0, 0.0))
-		for _w328 in GM.with_list((7.0), self):
-			if _w328._dead:
+		for _w345 in GM.with_list((7.0), self):
+			if _w345._dead:
 				continue
-			_w328.other = self
-			(GM.f_instance_create((_w328.x + 0.0), (_w328.y + (-40.0)), 248.0))
+			_w345.other = self
+			(GM.f_instance_create((_w345.x + 0.0), (_w345.y + (-40.0)), 248.0))
 		(GM.f_instance_create(0.0, 0.0, 10.0))
-		for _w329 in GM.with_list((170.0), self):
-			if _w329._dead:
+		for _w346 in GM.with_list((170.0), self):
+			if _w346._dead:
 				continue
-			_w329.other = self
-			(GM.f_instance_destroy(_w329))
+			_w346.other = self
+			(GM.f_instance_destroy(_w346))
 		GM.G["money"] = GM.G["money"] + 400.0
 		(GM.f_sound_play(48.0))
-		for _w330 in GM.with_list((238.0), self):
-			if _w330._dead:
+		for _w347 in GM.with_list((238.0), self):
+			if _w347._dead:
 				continue
-			_w330.other = self
-			(GM.f_instance_destroy(_w330))
-		for _w331 in GM.with_list((242.0), self):
-			if _w331._dead:
+			_w347.other = self
+			(GM.f_instance_destroy(_w347))
+		for _w348 in GM.with_list((242.0), self):
+			if _w348._dead:
 				continue
-			_w331.other = self
-			(GM.f_instance_destroy(_w331))
+			_w348.other = self
+			(GM.f_instance_destroy(_w348))
 		(GM.f_instance_destroy(self))
 	(GM.f_sound_play(43.0))
-	for _r332 in range(int((50.0))):
+	for _r349 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 31.0))
 	(GM.f_instance_destroy(self))

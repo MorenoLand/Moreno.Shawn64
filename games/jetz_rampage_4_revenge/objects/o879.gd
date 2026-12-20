@@ -5,8 +5,8 @@ func ev_create():
 func ev_other_7():
 	image_single = (image_number - 1.0)
 	(GM.f_instance_create(x, y, 497.0))
-	for _r514 in range(int((50.0))):
+	for _r543 in range(int((50.0))):
 		(GM.f_instance_create(((x + 74.0) + (GM.f_random(17.0))), ((y + 162.0) + (GM.f_random(8.0))), 599.0))
-	for _r515 in range(int((15.0))):
+	for _r544 in range(int((15.0))):
 		(GM.f_instance_create(((x + 74.0) + (GM.f_random(17.0))), ((y + 162.0) + (GM.f_random(8.0))), 608.0))
 	(GM.f_sound_play(132.0))

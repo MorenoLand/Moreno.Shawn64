@@ -9,36 +9,36 @@ func ev_alarm_0():
 	if ((absf(v_pickhole - 1.0) < 0.00001)):
 		v_wee = (GM.f_instance_create(GM.vb(36.0, "x"), (GM.vb(36.0, "y") - 40.0), 41.0))
 		GM.vset(v_wee, "v_implayer", v_implayer)
-		for _w9 in GM.with_list((v_wee), self):
-			if _w9._dead:
+		for _w25 in GM.with_list((v_wee), self):
+			if _w25._dead:
 				continue
-			_w9.other = self
-			_w9.direction = 270.0
+			_w25.other = self
+			_w25.direction = 270.0
 			if ((absf(GM.room - 0.0) < 0.00001)):
-				_w9.speed = 13.0
+				_w25.speed = 13.0
 			else:
-				_w9.speed = 10.0
-			_w9.visible = 1.0
+				_w25.speed = 10.0
+			_w25.visible = 1.0
 	if ((absf(v_pickhole - 2.0) < 0.00001)):
 		v_wee = (GM.f_instance_create(GM.vb(45.0, "x"), (GM.vb(45.0, "y") - 40.0), 41.0))
 		GM.vset(v_wee, "v_implayer", v_implayer)
-		for _w10 in GM.with_list((v_wee), self):
-			if _w10._dead:
+		for _w26 in GM.with_list((v_wee), self):
+			if _w26._dead:
 				continue
-			_w10.other = self
-			_w10.direction = 270.0
-			_w10.speed = 10.0
-			_w10.visible = 1.0
+			_w26.other = self
+			_w26.direction = 270.0
+			_w26.speed = 10.0
+			_w26.visible = 1.0
 	if ((absf(v_pickhole - 6.0) < 0.00001)):
 		v_wee = (GM.f_instance_create(GM.vb(94.0, "x"), (GM.vb(94.0, "y") - 40.0), 41.0))
 		GM.vset(v_wee, "v_implayer", v_implayer)
-		for _w11 in GM.with_list((v_wee), self):
-			if _w11._dead:
+		for _w27 in GM.with_list((v_wee), self):
+			if _w27._dead:
 				continue
-			_w11.other = self
-			_w11.direction = 270.0
-			_w11.speed = 10.0
-			_w11.visible = 1.0
+			_w27.other = self
+			_w27.direction = 270.0
+			_w27.speed = 10.0
+			_w27.visible = 1.0
 	(GM.f_instance_destroy(self))
 func ev_step():
 	if ((y < GM.add(v_yyy, 25.0))):

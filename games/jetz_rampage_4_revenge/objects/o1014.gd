@@ -10,7 +10,7 @@ func ev_create():
 		vspeed = GM.vb(7.0, "vspeed")
 		hspeed = (GM.vb(7.0, "hspeed") - 18.0)
 	(GM.f_motion_add(self, (direction + 90.0), 20.0))
-	for _r905 in range(int((5.0))):
+	for _r939 in range(int((5.0))):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 501.0))
 	alarm[int(0.0)] = 60.0
 func ev_step():

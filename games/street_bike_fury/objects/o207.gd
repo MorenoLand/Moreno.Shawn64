@@ -41,11 +41,11 @@ func ev_create():
 	v_tilt = 0.0
 	v_setdir = 0.0
 func ev_destroy():
-	for _w86 in GM.with_list((209.0), self):
-		if _w86._dead:
+	for _w92 in GM.with_list((209.0), self):
+		if _w92._dead:
 			continue
-		_w86.other = self
-		(GM.f_instance_destroy(_w86))
+		_w92.other = self
+		(GM.f_instance_destroy(_w92))
 	(GM.f_sound_stop(75.0))
 func ev_alarm_4():
 	pass
@@ -86,11 +86,11 @@ func ev_col_262():
 		self.ev_user(3.0)
 func ev_col_20():
 	v_mypower = v_mypower - 1.0
-	for _w87 in GM.with_list((self.other), self):
-		if _w87._dead:
+	for _w93 in GM.with_list((self.other), self):
+		if _w93._dead:
 			continue
-		_w87.other = self
-		(GM.f_instance_destroy(_w87))
+		_w93.other = self
+		(GM.f_instance_destroy(_w93))
 	if ((v_mypower < 0.0)):
 		self.ev_user(3.0)
 func ev_col_0():
@@ -102,11 +102,11 @@ func ev_col_0():
 func ev_other_15():
 	if ((vspeed > 0.0)):
 		if ((vspeed > 10.0)):
-			for _r88 in range(int((2.0))):
+			for _r94 in range(int((2.0))):
 				(GM.f_effect_create_above(4.0, ((x - 20.0) + (GM.f_random(40.0))), ((y - 20.0) + (GM.f_random(40.0))), (GM.f_floor((GM.f_random(2.99999999)))), 8421504.0))
 		if ((vspeed > 20.0)):
 			(GM.f_sound_play(9.0))
-			for _r89 in range(int((5.0))):
+			for _r95 in range(int((5.0))):
 				(GM.f_effect_create_above(4.0, ((x - 20.0) + (GM.f_random(40.0))), ((y - 20.0) + (GM.f_random(40.0))), (GM.f_floor((GM.f_random(2.99999999)))), 8421504.0))
 		vspeed = (vspeed / 1.5)
 		while (((GM.f_place_meeting(self, x, y, self.other)))) >= 0.5:
@@ -119,14 +119,14 @@ func ev_other_13():
 		(GM.f_sound_play(52.0))
 		(GM.f_motion_add(self, (GM.f_random(360.0)), (5.0 + (GM.f_random(3.0)))))
 		alarm[int(3.0)] = 120.0
-		for _w90 in GM.with_list((v_wee), self):
-			if _w90._dead:
+		for _w96 in GM.with_list((v_wee), self):
+			if _w96._dead:
 				continue
-			_w90.other = self
-			(GM.f_motion_add(_w90, (GM.f_random(360.0)), (10.0 + (GM.f_random(3.0)))))
-		for _r91 in range(int((5.0))):
+			_w96.other = self
+			(GM.f_motion_add(_w96, (GM.f_random(360.0)), (10.0 + (GM.f_random(3.0)))))
+		for _r97 in range(int((5.0))):
 			(GM.f_instance_create(((x - 100.0) + (GM.f_random(200.0))), (y + (GM.f_random(100.0))), 224.0))
-		for _r92 in range(int((50.0))):
+		for _r98 in range(int((50.0))):
 			v_set = (GM.f_instance_create(((x - 80.0) + (GM.f_random(160.0))), ((y - 50.0) + (GM.f_random(100.0))), 249.0))
 			GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 			GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
@@ -141,7 +141,7 @@ func ev_other_11():
 func ev_other_10():
 	if ((absf(v_die - 0.0) < 0.00001)):
 		if (((((v_tilt > 0.0) and (direction > 90.0)) and (v_tilt < 90.0)) and (direction < (360.0 - 25.0)))):
-			for _r93 in range(int((5.0))):
+			for _r99 in range(int((5.0))):
 				(GM.f_effect_create_above(4.0, ((x - 20.0) + (GM.f_random(40.0))), ((y - 20.0) + (GM.f_random(40.0))), (GM.f_floor((GM.f_random(2.99999999)))), 8421504.0))
 			speed = (speed / 1.5)
 	while (((GM.f_place_meeting(self, x, y, self.other)))) >= 0.5:

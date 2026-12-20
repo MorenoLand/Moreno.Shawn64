@@ -5,8 +5,8 @@ func ev_create():
 func ev_step():
 	v_dir = v_dir + 1.0
 func ev_col_0():
-	for _w42 in GM.with_list((self.other), self):
-		if _w42._dead:
+	for _w43 in GM.with_list((self.other), self):
+		if _w43._dead:
 			continue
-		_w42.other = self
-		(GM.f_motion_add(_w42, GM.vget(13.0, "v_dir"), 1.0))
+		_w43.other = self
+		(GM.f_motion_add(_w43, GM.vget(13.0, "v_dir"), 1.0))

@@ -3,9 +3,9 @@ func ev_create():
 	alarm[int(1.0)] = 40.0
 	(GM.f_sound_play(170.0))
 func ev_alarm_1():
-	for _r827 in range(int((25.0))):
+	for _r861 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
-	for _r828 in range(int((25.0))):
+	for _r862 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
 	(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 717.0))
 	(GM.f_sound_play(170.0))

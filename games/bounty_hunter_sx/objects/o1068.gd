@@ -1,7 +1,6 @@
 extends "res://games/bounty_hunter_sx/scripts.gd"
-var v_image_single = 0.0
 func ev_create():
-	v_image_single = (GM.f_random(5.0))
+	image_single = (GM.f_random(5.0))
 func ev_col_1095():
 	x = (GM.f_random(GM.room_width))
 	y = (GM.f_random(GM.room_height))
@@ -47,7 +46,7 @@ func ev_col_482():
 				if _w51._dead:
 					continue
 				_w51.other = self
-				GM.G["aaa"] = GM.vget(_w51, "v_image_single")
+				GM.G["aaa"] = _w51.image_single
 				GM.G["bbb"] = GM.vget(_w51, "v_my_direction")
 				GM.G["ccc"] = _w51.x
 				GM.G["ddd"] = _w51.y

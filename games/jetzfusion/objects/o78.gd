@@ -14,7 +14,7 @@ func ev_alarm_0():
 	alarm[int(0.0)] = 1.0
 func ev_col_310():
 	if (((absf(v_alive - 1.0) < 0.00001))):
-		for _r102 in range(int((25.0))):
+		for _r115 in range(int((25.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 16.0))
 		(GM.f_sound_play(27.0))
 		gravity_direction = 270.0
@@ -31,7 +31,7 @@ func ev_col_310():
 		v_alive = 0.0
 func ev_col_53():
 	if (((absf(v_alive - 1.0) < 0.00001))):
-		for _r103 in range(int((25.0))):
+		for _r116 in range(int((25.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 16.0))
 		(GM.f_sound_play(27.0))
 		gravity_direction = 270.0
@@ -46,11 +46,11 @@ func ev_col_53():
 			image_single = 1.0
 		alarm[int(0.0)] = 1.0
 		v_alive = 0.0
-		for _w104 in GM.with_list((self.other), self):
-			if _w104._dead:
+		for _w117 in GM.with_list((self.other), self):
+			if _w117._dead:
 				continue
-			_w104.other = self
-			(GM.f_instance_destroy(_w104))
+			_w117.other = self
+			(GM.f_instance_destroy(_w117))
 func ev_col_17():
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 79.0))
 	(GM.f_instance_destroy(self))

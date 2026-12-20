@@ -49,34 +49,42 @@ func ev_col_53():
 		if ((absf(vspeed - 0.0) < 0.00001)):
 			vspeed = ((-5.0) - (GM.f_random(5.0)))
 	v_mypower = v_mypower - 1.0
-	if (((hspeed > 0.0))):
-		for _r664 in range(int((35.0))):
-			for _w665 in GM.with_list((self.other), self):
-				if _w665._dead:
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w694 in GM.with_list((self.other), self):
+		if _w694._dead:
+			continue
+		_w694.other = self
+		if not ((((_w694.hspeed > 0.0)))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
+		for _r695 in range(int((35.0))):
+			for _w696 in GM.with_list((self.other), self):
+				if _w696._dead:
 					continue
-				_w665.other = self
-				(GM.f_instance_create((_w665.x + 0.0), (_w665.y + 0.0), 35.0))
+				_w696.other = self
+				(GM.f_instance_create((_w696.x + 0.0), (_w696.y + 0.0), 35.0))
 	else:
-		for _r666 in range(int((35.0))):
-			for _w667 in GM.with_list((self.other), self):
-				if _w667._dead:
+		for _r697 in range(int((35.0))):
+			for _w698 in GM.with_list((self.other), self):
+				if _w698._dead:
 					continue
-				_w667.other = self
-				(GM.f_instance_create((_w667.x + 0.0), (_w667.y + 0.0), 48.0))
+				_w698.other = self
+				(GM.f_instance_create((_w698.x + 0.0), (_w698.y + 0.0), 48.0))
 	if (((v_mypower < 1.0))):
 		(GM.f_instance_create((x + 0.0), (y + 0.0), 416.0))
 		(GM.f_instance_create((x + 0.0), (y + 15.0), 167.0))
-		for _r668 in range(int((25.0))):
+		for _r699 in range(int((25.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 33.0))
-		for _r669 in range(int((25.0))):
+		for _r700 in range(int((25.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 46.0))
 		(GM.f_sound_play(1.0))
 		(GM.f_instance_destroy(self))
-	for _w670 in GM.with_list((self.other), self):
-		if _w670._dead:
+	for _w701 in GM.with_list((self.other), self):
+		if _w701._dead:
 			continue
-		_w670.other = self
-		(GM.f_instance_destroy(_w670))
+		_w701.other = self
+		(GM.f_instance_destroy(_w701))
 func ev_col_45():
 	vspeed = 0.0
 func ev_other_0():

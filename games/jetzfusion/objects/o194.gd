@@ -3,25 +3,25 @@ func ev_create():
 	if (((absf((GM.f_instance_number(74.0)) - 0.0) < 0.00001))):
 		(GM.f_instance_create(1280.0, 160.0, 201.0))
 	else:
-		for _w253 in GM.with_list((74.0), self):
-			if _w253._dead:
+		for _w268 in GM.with_list((74.0), self):
+			if _w268._dead:
 				continue
-			_w253.other = self
-			(GM.f_instance_create((_w253.x + 0.0), (_w253.y + 0.0), 201.0))
-		for _w254 in GM.with_list((74.0), self):
-			if _w254._dead:
+			_w268.other = self
+			(GM.f_instance_create((_w268.x + 0.0), (_w268.y + 0.0), 201.0))
+		for _w269 in GM.with_list((74.0), self):
+			if _w269._dead:
 				continue
-			_w254.other = self
-			(GM.f_instance_destroy(_w254))
+			_w269.other = self
+			(GM.f_instance_destroy(_w269))
 func ev_col_7():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):
-			for _w255 in GM.with_list((49.0), self):
-				if _w255._dead:
+			for _w270 in GM.with_list((49.0), self):
+				if _w270._dead:
 					continue
-				_w255.other = self
-				GM.vset(_w255, "v_mytext", "Mocha Man:  How could you kill my friend Phunky Monkey!  I WILL HAVE MY REVENGE!   PUSH ENTER OR ELSE!")
-				_w255.alarm[int(0.0)] = 15.0
+				_w270.other = self
+				GM.vset(_w270, "v_mytext", "Mocha Man:  How could you kill my friend Phunky Monkey!  I WILL HAVE MY REVENGE!   PUSH ENTER OR ELSE!")
+				_w270.alarm[int(0.0)] = 15.0
 func ev_keypress_13():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):

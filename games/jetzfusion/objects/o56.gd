@@ -22,7 +22,15 @@ func ev_col_464():
 func ev_col_338():
 	self.ev_user(0.0)
 func ev_col_330():
-	if (not (((absf(image_single - 4.0) < 0.00001)))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w59 in GM.with_list((self.other), self):
+		if _w59._dead:
+			continue
+		_w59.other = self
+		if not ((not (((absf(_w59.image_single - 4.0) < 0.00001))))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		self.ev_user(0.0)
 func ev_col_253():
 	self.ev_user(0.0)
@@ -31,7 +39,15 @@ func ev_col_244():
 		(self.script_adddamage(0.0, 0.0, 0.0, 0.0, 0.0))
 		self.ev_user(0.0)
 func ev_col_223():
-	if (not (((absf(image_single - 4.0) < 0.00001)))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w60 in GM.with_list((self.other), self):
+		if _w60._dead:
+			continue
+		_w60.other = self
+		if not ((not (((absf(_w60.image_single - 4.0) < 0.00001))))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		self.ev_user(0.0)
 func ev_col_222():
 	self.ev_user(0.0)
@@ -50,10 +66,26 @@ func ev_col_85():
 func ev_col_80():
 	self.ev_user(0.0)
 func ev_col_77():
-	if (not (((absf(image_single - 4.0) < 0.00001)))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w61 in GM.with_list((self.other), self):
+		if _w61._dead:
+			continue
+		_w61.other = self
+		if not ((not (((absf(_w61.image_single - 4.0) < 0.00001))))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		self.ev_user(0.0)
 func ev_col_71():
-	if (not (((absf(image_single - 10.0) < 0.00001)))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w62 in GM.with_list((self.other), self):
+		if _w62._dead:
+			continue
+		_w62.other = self
+		if not ((not (((absf(_w62.image_single - 10.0) < 0.00001))))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		self.ev_user(0.0)
 func ev_col_66():
 	self.ev_user(0.0)
@@ -66,7 +98,7 @@ func ev_other_10():
 	(GM.f_instance_create(((x + (sprite_width / 2.0)) - 75.0), ((y + (sprite_height / 2.0)) - 75.0), 14.0))
 	(GM.f_instance_create(((x + (sprite_width / 2.0)) - 40.0), ((y + (sprite_height / 2.0)) - 40.0), 13.0))
 	(GM.f_sound_play(23.0))
-	for _r51 in range(int((50.0))):
+	for _r63 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(v_spite_height))), 26.0))
 	(GM.f_instance_destroy(self))
 func ev_other_0():

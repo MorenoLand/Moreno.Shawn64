@@ -14,7 +14,7 @@ func ev_step():
 	if ((speed > 50.0)):
 		(GM.f_instance_create(x, y, 682.0))
 		(GM.f_instance_destroy(self))
-	for _r374 in range(int((15.0))):
+	for _r391 in range(int((15.0))):
 		v_wee = (GM.f_instance_create((x + 239.0), (y + 43.0), 490.0))
 		GM.vsetb(v_wee, "speed", ((GM.vb(v_wee, "speed") - 2.0) + (GM.f_random(4.0))))
 	(GM.f_sound_volume(167.0, (1.0 - (((GM.f_distance_to_point(self, (GM.view_xview[0] + 400.0), (GM.view_yview[0] + 300.0))) / 3000.0)))))

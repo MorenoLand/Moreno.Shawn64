@@ -23,17 +23,17 @@ func ev_create():
 func ev_col_502():
 	(GM.f_sound_play(190.0))
 	if ((absf(v_whatwhat - 1.0) < 0.00001)):
-		for _r755 in range(int((20.0))):
+		for _r789 in range(int((20.0))):
 			v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 664.0))
 			GM.vsetb(v_wee, "direction", (50.0 + (GM.f_random(80.0))))
 			GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
 			GM.vsetb(v_wee, "depth", (depth - 1.0))
-		for _r756 in range(int((10.0))):
+		for _r790 in range(int((10.0))):
 			v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 653.0))
 			GM.vsetb(v_wee, "direction", (50.0 + (GM.f_random(80.0))))
 			GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
 			GM.vsetb(v_wee, "depth", (depth - 1.0))
-		for _r757 in range(int((10.0))):
+		for _r791 in range(int((10.0))):
 			v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 978.0))
 			GM.vsetb(v_wee, "direction", (40.0 + (GM.f_random(100.0))))
 			GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
@@ -42,30 +42,30 @@ func ev_col_502():
 			if ((absf((GM.f_instance_number(1090.0)) - 1.0) < 0.00001)):
 				GM.G["j4var11"] = GM.G["j4var11"] + 200.0
 				(GM.f_sound_play(224.0))
-				for _w758 in GM.with_list((680.0), self):
-					if _w758._dead:
+				for _w792 in GM.with_list((680.0), self):
+					if _w792._dead:
 						continue
-					_w758.other = self
-					_w758.ev_user(0.0)
-				for _w759 in GM.with_list((1090.0), self):
-					if _w759._dead:
+					_w792.other = self
+					_w792.ev_user(0.0)
+				for _w793 in GM.with_list((1090.0), self):
+					if _w793._dead:
 						continue
-					_w759.other = self
-					(GM.f_instance_destroy(_w759))
+					_w793.other = self
+					(GM.f_instance_destroy(_w793))
 			if ((absf((GM.f_instance_number(1089.0)) - 1.0) < 0.00001)):
 				GM.G["j4var11"] = GM.G["j4var11"] + 100.0
 				(GM.f_sound_play(224.0))
-				for _w760 in GM.with_list((680.0), self):
-					if _w760._dead:
+				for _w794 in GM.with_list((680.0), self):
+					if _w794._dead:
 						continue
-					_w760.other = self
-					_w760.ev_user(0.0)
-				for _w761 in GM.with_list((1089.0), self):
-					if _w761._dead:
+					_w794.other = self
+					_w794.ev_user(0.0)
+				for _w795 in GM.with_list((1089.0), self):
+					if _w795._dead:
 						continue
-					_w761.other = self
-					(GM.f_instance_create(_w761.x, _w761.y, 1090.0))
-					(GM.f_instance_destroy(_w761))
+					_w795.other = self
+					(GM.f_instance_create(_w795.x, _w795.y, 1090.0))
+					(GM.f_instance_destroy(_w795))
 		(GM.f_instance_destroy(self))
 	v_whatwhat = 1.0
 func ev_other_0():

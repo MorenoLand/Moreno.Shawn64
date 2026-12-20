@@ -11,7 +11,7 @@ func ev_alarm_0():
 	if ((v_watertoshoot > 0.0)):
 		v_watertoshoot = v_watertoshoot - 1.0
 		alarm[int(0.0)] = 1.0
-		for _r131 in range(int((10.0))):
+		for _r139 in range(int((10.0))):
 			v_set = (GM.f_instance_create((x + 12.0), (y + 16.0), 81.0))
 			GM.vsetb(v_set, "direction", (70.0 + (GM.f_random(40.0))))
 			GM.vsetb(v_set, "speed", (GM.f_random(30.0)))

@@ -7,11 +7,11 @@ func ev_create():
 	y = (GM.vb(502.0, "y") + 34.0)
 	(GM.f_action_move(self, "000100000", 3.0, 0.0))
 func ev_destroy():
-	for _w329 in GM.with_list((1869.0), self):
-		if _w329._dead:
+	for _w360 in GM.with_list((1869.0), self):
+		if _w360._dead:
 			continue
-		_w329.other = self
-		(GM.f_instance_destroy(_w329))
+		_w360.other = self
+		(GM.f_instance_destroy(_w360))
 func ev_alarm_0():
 	v_shotready = 1.0
 func ev_step():

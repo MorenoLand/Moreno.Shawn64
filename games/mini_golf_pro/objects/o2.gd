@@ -151,9 +151,10 @@ func ev_col_0():
 func ev_mouse_56():
 	alarm[int(2.0)] = 1.0
 func ev_mouse_54():
-	GM.G["shoot"] = 1.0
-	(GM.f_instance_destroy(self))
-	return
+	for _c17 in range(1):
+		GM.G["shoot"] = 1.0
+		(GM.f_instance_destroy(self))
+		break
 func ev_draw():
 	(GM.f_draw_sprite_ext(1.0, 0.0, x, y, 1.0, 1.0, v_wee2, 16777215.0, 1.0))
 	(GM.f_draw_set_color(255.0))

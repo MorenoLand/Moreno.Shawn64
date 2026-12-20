@@ -12,22 +12,22 @@ func ev_step():
 		if ((absf(GM.room - 2.0) < 0.00001)):
 			if ((GM.vb(0.0, "x") > x)):
 				(GM.f_instance_create(x, y, 217.0))
-				for _w116 in GM.with_list((266.0), self):
-					if _w116._dead:
+				for _w124 in GM.with_list((266.0), self):
+					if _w124._dead:
 						continue
-					_w116.other = self
-					_w116.ev_user(0.0)
+					_w124.other = self
+					_w124.ev_user(0.0)
 				if ((y > v_yset)):
 					gravity = 0.0
 					speed = 0.0
 func ev_other_10():
 	if ((absf(v_boom - 1.0) < 0.00001)):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 261.0))
-		for _r117 in range(int((150.0))):
+		for _r125 in range(int((150.0))):
 			v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 72.0))
 			GM.vsetb(v_wee, "hspeed", ((-10.0) + (GM.f_random(10.0))))
 			GM.vsetb(v_wee, "vspeed", (-(GM.f_random(25.0))))
-		for _r118 in range(int((50.0))):
+		for _r126 in range(int((50.0))):
 			v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 249.0))
 		vspeed = (-9.0)
 		gravity = 0.3

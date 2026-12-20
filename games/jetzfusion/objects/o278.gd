@@ -29,7 +29,7 @@ func ev_step():
 			friction = 0.5
 func ev_col_17():
 	(GM.f_sound_play(36.0))
-	for _r376 in range(int((40.0))):
+	for _r393 in range(int((40.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
 	(GM.f_instance_destroy(self))
 func ev_other_0():

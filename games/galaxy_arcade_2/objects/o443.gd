@@ -20,44 +20,44 @@ func ev_step():
 			if ((((GM.f_random(20.0)) < 1.0))):
 				(GM.f_instance_create((GM.f_random(800.0)), 600.0, 445.0))
 	if (((absf((GM.f_instance_number(446.0)) - 1.0) < 0.00001))):
-		for _w89 in GM.with_list((444.0), self):
-			if _w89._dead:
+		for _w94 in GM.with_list((444.0), self):
+			if _w94._dead:
 				continue
-			_w89.other = self
-			(GM.f_instance_destroy(_w89))
+			_w94.other = self
+			(GM.f_instance_destroy(_w94))
 		GM.background_vspeed[int(0.0)] = 0.0
 		v_makecloud = 0.0
-		for _w90 in GM.with_list((445.0), self):
-			if _w90._dead:
+		for _w95 in GM.with_list((445.0), self):
+			if _w95._dead:
 				continue
-			_w90.other = self
-			(GM.f_action_move(_w90, "010000000", 6.0, 0.0))
-		for _w91 in GM.with_list((444.0), self):
-			if _w91._dead:
+			_w95.other = self
+			(GM.f_action_move(_w95, "010000000", 6.0, 0.0))
+		for _w96 in GM.with_list((444.0), self):
+			if _w96._dead:
 				continue
-			_w91.other = self
-			(GM.f_action_move(_w91, "000010000", 0.0, 0.0))
-		for _w92 in GM.with_list((1251.0), self):
-			if _w92._dead:
+			_w96.other = self
+			(GM.f_action_move(_w96, "000010000", 0.0, 0.0))
+		for _w97 in GM.with_list((1251.0), self):
+			if _w97._dead:
 				continue
-			_w92.other = self
-			(GM.f_action_move(_w92, "010000000", 30.0, 0.0))
-		for _w93 in GM.with_list((442.0), self):
-			if _w93._dead:
+			_w97.other = self
+			(GM.f_action_move(_w97, "010000000", 30.0, 0.0))
+		for _w98 in GM.with_list((442.0), self):
+			if _w98._dead:
 				continue
-			_w93.other = self
-			(GM.f_action_move(_w93, "010000000", 30.0, 0.0))
+			_w98.other = self
+			(GM.f_action_move(_w98, "010000000", 30.0, 0.0))
 		if (((absf(v_idunno - 1.0) < 0.00001))):
-			for _w94 in GM.with_list((1252.0), self):
-				if _w94._dead:
+			for _w99 in GM.with_list((1252.0), self):
+				if _w99._dead:
 					continue
-				_w94.other = self
-				(GM.f_action_move(_w94, "010000000", 15.0, 0.0))
-			for _w95 in GM.with_list((449.0), self):
-				if _w95._dead:
+				_w99.other = self
+				(GM.f_action_move(_w99, "010000000", 15.0, 0.0))
+			for _w100 in GM.with_list((449.0), self):
+				if _w100._dead:
 					continue
-				_w95.other = self
-				(GM.f_action_move(_w95, "010000000", 15.0, 0.0))
+				_w100.other = self
+				(GM.f_action_move(_w100, "010000000", 15.0, 0.0))
 			v_idunno = 0.0
 func ev_draw():
 	(GM.f_action_draw_font("Times New Roman", 10.0, 0.0, 0.0))

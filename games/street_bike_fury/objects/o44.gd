@@ -1,13 +1,14 @@
 extends "res://games/street_bike_fury/scripts.gd"
 func ev_create():
-	if ((absf(GM.room - 2.0) < 0.00001)):
-		(GM.f_instance_destroy(self))
-		return
-	if ((absf(GM.room - 38.0) < 0.00001)):
-		(GM.f_instance_destroy(self))
-		return
-	alarm[int(0.0)] = 3.0
-	GM.G["gspeed"] = 1.0
+	for _c50 in range(1):
+		if ((absf(GM.room - 2.0) < 0.00001)):
+			(GM.f_instance_destroy(self))
+			break
+		if ((absf(GM.room - 38.0) < 0.00001)):
+			(GM.f_instance_destroy(self))
+			break
+		alarm[int(0.0)] = 3.0
+		GM.G["gspeed"] = 1.0
 func ev_alarm_0():
 	(self.script_room_saver())
 func ev_other_2():

@@ -34,7 +34,7 @@ func ev_col_0():
 func ev_other_10():
 	(GM.f_instance_create(x, y, 224.0))
 	(GM.f_sound_play(8.0))
-	for _r99 in range(int((20.0))):
+	for _r105 in range(int((20.0))):
 		v_set = (GM.f_instance_create(((x - 10.0) + (GM.f_random(20.0))), ((y - 10.0) + (GM.f_random(20.0))), 249.0))
 		GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 		GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)

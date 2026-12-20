@@ -5,18 +5,18 @@ func ev_create():
 	(GM.f_sound_play(126.0))
 func ev_alarm_0():
 	(GM.f_sound_play(129.0))
-	for _w85 in GM.with_list((443.0), self):
-		if _w85._dead:
+	for _w90 in GM.with_list((443.0), self):
+		if _w90._dead:
 			continue
-		_w85.other = self
-		GM.vset(_w85, "v_kkk", 0.0)
+		_w90.other = self
+		GM.vset(_w90, "v_kkk", 0.0)
 	x = x + (-51.0)
 	y = y + (-100.0)
-	for _w86 in GM.with_list((443.0), self):
-		if _w86._dead:
+	for _w91 in GM.with_list((443.0), self):
+		if _w91._dead:
 			continue
-		_w86.other = self
-		_w86.alarm[int(0.0)] = (_w86.alarm[int(0.0)] * 2.0)
+		_w91.other = self
+		_w91.alarm[int(0.0)] = (_w91.alarm[int(0.0)] * 2.0)
 	(GM.f_instance_change(self, 449.0, 0.0))
 func ev_col_475():
 	if (((hspeed > 0.0))):
@@ -46,18 +46,18 @@ func ev_key_38():
 	if (((absf((GM.f_instance_number(1254.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(446.0)) - 0.0) < 0.00001))):
 			(GM.f_sound_play(129.0))
-			for _w87 in GM.with_list((443.0), self):
-				if _w87._dead:
+			for _w92 in GM.with_list((443.0), self):
+				if _w92._dead:
 					continue
-				_w87.other = self
-				GM.vset(_w87, "v_kkk", 0.0)
+				_w92.other = self
+				GM.vset(_w92, "v_kkk", 0.0)
 			x = x + (-51.0)
 			y = y + (-100.0)
-			for _w88 in GM.with_list((443.0), self):
-				if _w88._dead:
+			for _w93 in GM.with_list((443.0), self):
+				if _w93._dead:
 					continue
-				_w88.other = self
-				_w88.alarm[int(0.0)] = (_w88.alarm[int(0.0)] * 2.0)
+				_w93.other = self
+				_w93.alarm[int(0.0)] = (_w93.alarm[int(0.0)] * 2.0)
 			(GM.f_instance_change(self, 449.0, 0.0))
 		if (((absf((GM.f_instance_number(446.0)) - 1.0) < 0.00001))):
 			if (((absf(v_hand - 1.0) < 0.00001))):

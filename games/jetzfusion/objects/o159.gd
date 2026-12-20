@@ -2,12 +2,12 @@ extends "res://games/jetzfusion/scripts.gd"
 func ev_col_7():
 	if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):
-			for _w157 in GM.with_list((49.0), self):
-				if _w157._dead:
+			for _w170 in GM.with_list((49.0), self):
+				if _w170._dead:
 					continue
-				_w157.other = self
-				GM.vset(_w157, "v_mytext", "Phunky Monkey:  Does the famous Jetz think he can defeat me!  Man I'm packing some serious fire power but if your up for the challenge PUSH ENTER")
-				_w157.alarm[int(0.0)] = 15.0
+				_w170.other = self
+				GM.vset(_w170, "v_mytext", "Phunky Monkey:  Does the famous Jetz think he can defeat me!  Man I'm packing some serious fire power but if your up for the challenge PUSH ENTER")
+				_w170.alarm[int(0.0)] = 15.0
 func ev_keypress_13():
 	if (((absf((GM.f_instance_number(170.0)) - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(417.0)) - 0.0) < 0.00001))):

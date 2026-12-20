@@ -10,7 +10,7 @@ func ev_alarm_0():
 		(GM.f_sound_loop(23.0))
 func ev_step():
 	v_turn = v_turn - 15.0
-	for _r27 in range(int((3.0))):
+	for _r55 in range(int((3.0))):
 		v_wee = (GM.f_instance_create(((x + 10.0) + (GM.f_random((sprite_width - 20.0)))), ((y + 10.0) + (GM.f_random((sprite_height - 20.0)))), 176.0))
 		GM.vsetb(v_wee, "direction", 90.0)
 		GM.vsetb(v_wee, "depth", (depth + 1.0))

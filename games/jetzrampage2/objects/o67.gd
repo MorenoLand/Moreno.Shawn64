@@ -1,6 +1,5 @@
 extends "res://games/jetzrampage2/scripts.gd"
 var v_blab = 0.0
-var v_bombpower = 0.0
 var v_brush_color = 0.0
 var v_cheat = 0.0
 var v_currentmoney = 0.0
@@ -67,7 +66,15 @@ func ev_other_4():
 	GM.G["bombs"] = 5.0
 func ev_draw():
 	if (((absf((GM.f_instance_number(2.0)) - 1.0) < 0.00001))):
-		if (((v_bombpower > 5.0))):
+		var l___q0 = 0.0
+		l___q0 = 1.0
+		for _w43 in GM.with_list((2.0), self):
+			if _w43._dead:
+				continue
+			_w43.other = self
+			if not ((((GM.vget(_w43, "v_bombpower") > 5.0)))):
+				l___q0 = 0.0
+		if GM.truth((l___q0)):
 			if (((GM.vb(0.0, "hspeed") > 0.0))):
 				v_pen_color = 0.0
 				v_brush_color = 32768.0
@@ -154,23 +161,23 @@ func ev_keypress_13():
 	if (((GM.keyboard_string == "amo"))):
 		GM.G["bombs"] = 100.0
 	if (((GM.keyboard_string == "flm"))):
-		for _w31 in GM.with_list((0.0), self):
-			if _w31._dead:
+		for _w44 in GM.with_list((0.0), self):
+			if _w44._dead:
 				continue
-			_w31.other = self
-			GM.vset(_w31, "v_flames", 1.0)
+			_w44.other = self
+			GM.vset(_w44, "v_flames", 1.0)
 	if (((GM.keyboard_string == "elc"))):
-		for _w32 in GM.with_list((0.0), self):
-			if _w32._dead:
+		for _w45 in GM.with_list((0.0), self):
+			if _w45._dead:
 				continue
-			_w32.other = self
-			GM.vset(_w32, "v_elect", 1.0)
+			_w45.other = self
+			GM.vset(_w45, "v_elect", 1.0)
 	if (((GM.keyboard_string == "wtr"))):
-		for _w33 in GM.with_list((0.0), self):
-			if _w33._dead:
+		for _w46 in GM.with_list((0.0), self):
+			if _w46._dead:
 				continue
-			_w33.other = self
-			GM.vset(_w33, "v_watergun", 1.0)
+			_w46.other = self
+			GM.vset(_w46, "v_watergun", 1.0)
 	GM.keyboard_string = ""
 func ev_keyrelease_67():
 	if (((absf(v_pooo - 1.0) < 0.00001))):

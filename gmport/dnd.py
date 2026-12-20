@@ -1,3 +1,6 @@
+import re
+
+
 def q(s):
     if '"' not in s:
         return '"' + s + '"'
@@ -35,11 +38,19 @@ def font_spec(spec):
 
 def n(v):
     v = v.strip()
-    return v if v else '0'
+    return balance(v) if v else '0'
 
 
 def balance(t):
     t = t.strip()
+    q = None
+    for c in t:
+        if q:
+            q = None if c == q else q
+        elif c in '"\'':
+            q = c
+    if q:
+        t += q
     while t.count(')') > t.count('(') and t.endswith(')'):
         t = t[:-1].rstrip()
     while t.count('(') > t.count(')'):
@@ -178,7 +189,7 @@ def make(ctx):
     table = {
         'action_move': lambda a: 'action_move(%s, %s, %s)' % (q(sd(a, 0)), e(a, 1), '1' if rel(a) else '0'),
         'action_set_motion': lambda a: ('motion_add(%s, %s)' if rel(a) else 'motion_set(%s, %s)') % (e(a, 0), e(a, 1)),
-        'action_move_point': lambda a: 'move_towards_point(%s, %s, %s)' % (e(a, 0), e(a, 1), e(a, 2)),
+        'action_move_point': lambda a: ('move_towards_point(x + (%s), y + (%s), %s)' if rel(a) else 'move_towards_point(%s, %s, %s)') % (e(a, 0), e(a, 1), e(a, 2)),
         'action_set_hspeed': lambda a: setv(a, 'hspeed', 0),
         'action_set_vspeed': lambda a: setv(a, 'vspeed', 0),
         'action_set_gravity': lambda a: ('gravity_direction += %s; gravity += %s' if rel(a) else 'gravity_direction = %s; gravity = %s') % (e(a, 0), e(a, 1)),
@@ -277,7 +288,8 @@ def make(ctx):
     def action_text(a):
         lib, aid, nm = a['library'], a['action_id'], a['name']
         if lib == 1 and aid == 603:
-            return '{\n%s\n}' % (a['args'][0] if a['args'] else '')
+            code = a['args'][0] if a['args'] else ''
+            return ('__codeaction {\n%s\n}' if re.search(r'\bexit\b', code) else '{\n%s\n}') % code
         if lib == 1 and aid == 611:
             return setvar(a)
         if lib == 1 and aid == 612:
@@ -299,6 +311,7 @@ def make(ctx):
 def to_gml(actions, ctx):
     action_text = make(ctx)
     n_ = len(actions)
+    qn = []
 
     def wrap(a, body):
         t = a['target']
@@ -337,6 +350,11 @@ def to_gml(actions, ctx):
                 eb, j2 = item(j + 1)
                 els = ' else ' + eb
                 j = j2
+            tested = wrap(a, 'if not (%s(%s)) __q%d = 0' % (neg, text, len(qn)))
+            if tested.startswith('with'):
+                qn.append(1)
+                v = '__q%d' % (len(qn) - 1)
+                return '{ var %s; %s = 1; %s if (%s) %s%s }' % (v, v, tested, v, body, els), j
             return 'if (%s(%s)) %s%s' % (neg, text, body, els), j
         return wrap(a, text), i + 1
 

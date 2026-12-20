@@ -187,7 +187,7 @@ def main():
     s.add_argument('--hold-from', type=int, default=0, metavar='STEP')
     s.add_argument('--spawn', action='append', default=[], metavar='STEP:OBJECT:COUNT', help='create instances of an object near the player')
     s.add_argument('--prof', action='store_true', help='print a timing summary at the end')
-    s.add_argument('--overlay', action='store_true', help='start with the F1 debug overlay')
+    s.add_argument('--overlay', action='store_true', help='start with the F3 debug overlay')
     s.add_argument('--touch', action='store_true', help='show the touch controls')
     s.add_argument('--realtime', action='store_true', help='run at the game speed instead of as fast as possible')
     s.add_argument('--report', type=int, default=0, metavar='N', help='print game state every N steps')

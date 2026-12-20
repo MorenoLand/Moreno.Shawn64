@@ -15,13 +15,13 @@ func ev_step():
 	if ((((GM.f_distance_to_object(self, 1116.0)) < 500.0))):
 		if (not ((((GM.f_sound_isplaying(348.0)))) >= 0.5)):
 			(GM.f_sound_loop(348.0))
-		for _r172 in range(int((10.0))):
+		for _r184 in range(int((10.0))):
 			(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 1196.0))
 	else:
 		(GM.f_sound_stop(348.0))
 func ev_col_1175():
 	(GM.f_sound_play(341.0))
-	for _r173 in range(int((50.0))):
+	for _r185 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1181.0))
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 1191.0))
 	(GM.f_instance_destroy(self))
@@ -31,15 +31,15 @@ func ev_col_1174():
 		gravity = 0.3
 		v_kk = 0.0
 		(GM.f_sound_play(341.0))
-		for _r174 in range(int((50.0))):
+		for _r186 in range(int((50.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1181.0))
-		for _r175 in range(int((2.0))):
+		for _r187 in range(int((2.0))):
 			(GM.f_instance_create((x + 0.0), (y + 0.0), 1190.0))
-		for _w176 in GM.with_list((self.other), self):
-			if _w176._dead:
+		for _w188 in GM.with_list((self.other), self):
+			if _w188._dead:
 				continue
-			_w176.other = self
-			(GM.f_instance_destroy(_w176))
+			_w188.other = self
+			(GM.f_instance_destroy(_w188))
 		v_nomore = 0.0
 func ev_col_1170():
 	if (((absf(v_nomore - 1.0) < 0.00001))):
@@ -47,15 +47,15 @@ func ev_col_1170():
 		gravity = 0.3
 		v_kk = 0.0
 		(GM.f_sound_play(341.0))
-		for _r177 in range(int((50.0))):
+		for _r189 in range(int((50.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1181.0))
-		for _r178 in range(int((2.0))):
+		for _r190 in range(int((2.0))):
 			(GM.f_instance_create((x + 0.0), (y + 0.0), 1190.0))
-		for _w179 in GM.with_list((self.other), self):
-			if _w179._dead:
+		for _w191 in GM.with_list((self.other), self):
+			if _w191._dead:
 				continue
-			_w179.other = self
-			(GM.f_instance_destroy(_w179))
+			_w191.other = self
+			(GM.f_instance_destroy(_w191))
 		v_nomore = 0.0
 func ev_col_1138():
 	if (((absf(v_nomore - 1.0) < 0.00001))):
@@ -63,16 +63,16 @@ func ev_col_1138():
 		gravity = 0.3
 		v_kk = 0.0
 		(GM.f_sound_play(341.0))
-		for _r180 in range(int((50.0))):
+		for _r192 in range(int((50.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1181.0))
-		for _r181 in range(int((2.0))):
+		for _r193 in range(int((2.0))):
 			(GM.f_instance_create((x + 0.0), (y + 0.0), 1190.0))
 		(GM.f_instance_destroy(self))
 		v_nomore = 0.0
 func ev_col_1137():
 	v_ham = 0.0
 	(GM.f_sound_play(341.0))
-	for _r182 in range(int((50.0))):
+	for _r194 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1181.0))
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 1191.0))
 	(GM.f_instance_destroy(self))

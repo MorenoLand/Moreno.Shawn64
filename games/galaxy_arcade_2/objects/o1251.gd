@@ -9,11 +9,11 @@ func ev_create():
 	(GM.f_sound_play(126.0))
 func ev_alarm_0():
 	(GM.f_sound_play(129.0))
-	for _w208 in GM.with_list((443.0), self):
-		if _w208._dead:
+	for _w220 in GM.with_list((443.0), self):
+		if _w220._dead:
 			continue
-		_w208.other = self
-		GM.vset(_w208, "v_kkk", 0.0)
+		_w220.other = self
+		GM.vset(_w220, "v_kkk", 0.0)
 	x = x + (-51.0)
 	y = y + (-100.0)
 	(GM.f_instance_change(self, 1252.0, 0.0))

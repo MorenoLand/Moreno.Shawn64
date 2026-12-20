@@ -15,7 +15,7 @@ func ev_col_45():
 	(GM.f_instance_create(((x + (sprite_width / 2.0)) - 75.0), ((y + (sprite_height / 2.0)) - 75.0), 14.0))
 	(GM.f_instance_create(((x + (sprite_width / 2.0)) - 40.0), ((y + (sprite_height / 2.0)) - 40.0), 193.0))
 	(GM.f_sound_play(23.0))
-	for _r350 in range(int((20.0))):
+	for _r367 in range(int((20.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 26.0))
 	(GM.f_instance_destroy(self))
 func ev_col_7():
@@ -23,7 +23,7 @@ func ev_col_7():
 	(GM.f_instance_create(((x + (sprite_width / 2.0)) - 75.0), ((y + (sprite_height / 2.0)) - 75.0), 14.0))
 	(GM.f_instance_create(((x + (sprite_width / 2.0)) - 40.0), ((y + (sprite_height / 2.0)) - 40.0), 193.0))
 	(GM.f_sound_play(23.0))
-	for _r351 in range(int((20.0))):
+	for _r368 in range(int((20.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 26.0))
 	(GM.f_instance_destroy(self))
 func ev_other_0():

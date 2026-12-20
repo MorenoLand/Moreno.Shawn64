@@ -23,9 +23,9 @@ func ev_step():
 func ev_col_7():
 	self.ev_user(0.0)
 func ev_other_10():
-	for _r437 in range(int((10.0))):
+	for _r462 in range(int((10.0))):
 		(GM.f_instance_create(((x - 2.0) + (GM.f_random(4.0))), ((y - 2.0) + (GM.f_random(4.0))), 764.0))
-	for _r438 in range(int((40.0))):
+	for _r463 in range(int((40.0))):
 		(GM.f_instance_create((x - (GM.f_random(5.0))), (y - (GM.f_random(5.0))), 767.0))
 	(GM.f_sound_play(211.0))
 	(GM.f_instance_destroy(self))

@@ -29,7 +29,7 @@ func ev_create():
 func ev_alarm_0():
 	(GM.f_instance_destroy(self))
 func ev_other_10():
-	for _r806 in range(int((2.0))):
+	for _r840 in range(int((2.0))):
 		(GM.f_instance_create(x, y, 734.0))
 	(GM.f_instance_destroy(self))
 	(GM.f_instance_create(x, y, 618.0))

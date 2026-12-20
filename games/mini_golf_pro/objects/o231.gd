@@ -22,13 +22,13 @@ func ev_mouse_4():
 	if (((absf(v_player - 0.0) < 0.00001) and (absf(GM.vget(220.0, "v_playerselect") - 1.0) < 0.00001))):
 		GM.G["player1ball"] = v_poo
 		(GM.f_sound_play(25.0))
-		for _w41 in GM.with_list((231.0), self):
-			if _w41._dead:
+		for _w73 in GM.with_list((231.0), self):
+			if _w73._dead:
 				continue
-			_w41.other = self
-			if ((absf(GM.vget(_w41, "v_player") - 1.0) < 0.00001)):
-				GM.vset(_w41, "v_player", 0.0)
-			GM.vset(_w41, "v_red", 0.0)
+			_w73.other = self
+			if ((absf(GM.vget(_w73, "v_player") - 1.0) < 0.00001)):
+				GM.vset(_w73, "v_player", 0.0)
+			GM.vset(_w73, "v_red", 0.0)
 		v_player = 1.0
 		GM.vset(220.0, "v_playerselect", 0.0)
 		if ((absf(GM.G["online"] - 1.0) < 0.00001)):
@@ -36,13 +36,13 @@ func ev_mouse_4():
 	if (((absf(v_player - 0.0) < 0.00001) and (absf(GM.vget(220.0, "v_playerselect") - 2.0) < 0.00001))):
 		GM.G["player2ball"] = v_poo
 		(GM.f_sound_play(25.0))
-		for _w42 in GM.with_list((231.0), self):
-			if _w42._dead:
+		for _w74 in GM.with_list((231.0), self):
+			if _w74._dead:
 				continue
-			_w42.other = self
-			if ((absf(GM.vget(_w42, "v_player") - 2.0) < 0.00001)):
-				GM.vset(_w42, "v_player", 0.0)
-			GM.vset(_w42, "v_red", 0.0)
+			_w74.other = self
+			if ((absf(GM.vget(_w74, "v_player") - 2.0) < 0.00001)):
+				GM.vset(_w74, "v_player", 0.0)
+			GM.vset(_w74, "v_red", 0.0)
 		v_player = 2.0
 		GM.vset(220.0, "v_playerselect", 0.0)
 		if ((absf(GM.G["online"] - 1.0) < 0.00001)):
@@ -50,13 +50,13 @@ func ev_mouse_4():
 	if (((absf(v_player - 0.0) < 0.00001) and (absf(GM.vget(220.0, "v_playerselect") - 3.0) < 0.00001))):
 		GM.G["player3ball"] = v_poo
 		(GM.f_sound_play(25.0))
-		for _w43 in GM.with_list((231.0), self):
-			if _w43._dead:
+		for _w75 in GM.with_list((231.0), self):
+			if _w75._dead:
 				continue
-			_w43.other = self
-			if ((absf(GM.vget(_w43, "v_player") - 3.0) < 0.00001)):
-				GM.vset(_w43, "v_player", 0.0)
-			GM.vset(_w43, "v_red", 0.0)
+			_w75.other = self
+			if ((absf(GM.vget(_w75, "v_player") - 3.0) < 0.00001)):
+				GM.vset(_w75, "v_player", 0.0)
+			GM.vset(_w75, "v_red", 0.0)
 		v_player = 3.0
 		GM.vset(220.0, "v_playerselect", 0.0)
 		if ((absf(GM.G["online"] - 1.0) < 0.00001)):
@@ -64,13 +64,13 @@ func ev_mouse_4():
 	if (((absf(v_player - 0.0) < 0.00001) and (absf(GM.vget(220.0, "v_playerselect") - 4.0) < 0.00001))):
 		GM.G["player4ball"] = v_poo
 		(GM.f_sound_play(25.0))
-		for _w44 in GM.with_list((231.0), self):
-			if _w44._dead:
+		for _w76 in GM.with_list((231.0), self):
+			if _w76._dead:
 				continue
-			_w44.other = self
-			if ((absf(GM.vget(_w44, "v_player") - 4.0) < 0.00001)):
-				GM.vset(_w44, "v_player", 0.0)
-			GM.vset(_w44, "v_red", 0.0)
+			_w76.other = self
+			if ((absf(GM.vget(_w76, "v_player") - 4.0) < 0.00001)):
+				GM.vset(_w76, "v_player", 0.0)
+			GM.vset(_w76, "v_red", 0.0)
 		v_player = 4.0
 		GM.vset(220.0, "v_playerselect", 0.0)
 		if ((absf(GM.G["online"] - 1.0) < 0.00001)):
@@ -78,13 +78,13 @@ func ev_mouse_4():
 	if (((absf(v_player - 0.0) < 0.00001) and (absf(GM.vget(220.0, "v_playerselect") - 5.0) < 0.00001))):
 		GM.G["player5ball"] = v_poo
 		(GM.f_sound_play(25.0))
-		for _w45 in GM.with_list((231.0), self):
-			if _w45._dead:
+		for _w77 in GM.with_list((231.0), self):
+			if _w77._dead:
 				continue
-			_w45.other = self
-			if ((absf(GM.vget(_w45, "v_player") - 5.0) < 0.00001)):
-				GM.vset(_w45, "v_player", 0.0)
-			GM.vset(_w45, "v_red", 0.0)
+			_w77.other = self
+			if ((absf(GM.vget(_w77, "v_player") - 5.0) < 0.00001)):
+				GM.vset(_w77, "v_player", 0.0)
+			GM.vset(_w77, "v_red", 0.0)
 		v_player = 5.0
 		GM.vset(220.0, "v_playerselect", 0.0)
 		if ((absf(GM.G["online"] - 1.0) < 0.00001)):

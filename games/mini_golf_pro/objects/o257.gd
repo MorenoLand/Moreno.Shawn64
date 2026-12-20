@@ -51,16 +51,17 @@ func ev_create():
 	(GM.f_sound_replace(54.0, GM.add(GM.working_directory, "\\Sounds\\taunt8.wav"), 0.0, 0.0))
 	(GM.f_sound_replace(55.0, GM.add(GM.working_directory, "\\Sounds\\taunt9.wav"), 0.0, 0.0))
 func ev_alarm_0():
-	if (GM.eq(GM.G["player1shots"], 10.0)):
-		if not ((((GM.f_keyboard_check(17.0)))) >= 0.5):
-			(GM.f_window_set_fullscreen(1.0))
-			(GM.f_display_set_all(1024.0, 768.0, (-1.0), 32.0))
-		(GM.f_room_goto(25.0))
-		return
-	else:
-		(GM.f_game_end())
-		return
-	(GM.f_sound_play(35.0))
+	for _c116 in range(1):
+		if (GM.eq(GM.G["player1shots"], 10.0)):
+			if not ((((GM.f_keyboard_check(17.0)))) >= 0.5):
+				(GM.f_window_set_fullscreen(1.0))
+				(GM.f_display_set_all(1024.0, 768.0, (-1.0), 32.0))
+			(GM.f_room_goto(25.0))
+			break
+		else:
+			(GM.f_game_end())
+			break
+		(GM.f_sound_play(35.0))
 func ev_step():
 	if (((GM.f_position_meeting(GM.mouse_x, GM.mouse_y, self)))) >= 0.5:
 		if ((absf(v_psound - 1.0) < 0.00001)):

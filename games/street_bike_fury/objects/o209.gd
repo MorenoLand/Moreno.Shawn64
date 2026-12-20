@@ -12,11 +12,11 @@ func ev_alarm_1():
 	v_set = (GM.f_instance_create(x, y, 241.0))
 	GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 	GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
-	for _w94 in GM.with_list((v_set), self):
-		if _w94._dead:
+	for _w100 in GM.with_list((v_set), self):
+		if _w100._dead:
 			continue
-		_w94.other = self
-		(GM.f_motion_add(_w94, 90.0, 10.0))
+		_w100.other = self
+		(GM.f_motion_add(_w100, 90.0, 10.0))
 	alarm[int(1.0)] = (20.0 + (GM.f_random(30.0)))
 	image_index = 1.0
 	alarm[int(0.0)] = 10.0
@@ -45,11 +45,11 @@ func ev_other_10():
 	GM.vsetb(v_wee, "hspeed", GM.vb(v_wee, "hspeed") + hspeed)
 	GM.vsetb(v_wee, "vspeed", GM.vb(v_wee, "vspeed") + vspeed)
 	GM.vsetb(v_wee, "depth", depth)
-	for _w95 in GM.with_list((v_wee), self):
-		if _w95._dead:
+	for _w101 in GM.with_list((v_wee), self):
+		if _w101._dead:
 			continue
-		_w95.other = self
-		(GM.f_motion_add(_w95, (GM.f_random(360.0)), (2.0 + (GM.f_random(2.0)))))
+		_w101.other = self
+		(GM.f_motion_add(_w101, (GM.f_random(360.0)), (2.0 + (GM.f_random(2.0)))))
 	(GM.f_instance_create(x, y, 224.0))
 	(self.script_addmessage("HELI RIDER DIE!! +10", 65535.0, 10.0))
 	(GM.f_instance_destroy(self))

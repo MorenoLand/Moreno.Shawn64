@@ -15,28 +15,28 @@ func ev_step():
 			(GM.f_sound_play(60.0))
 	if (((v_noobstokill > 59.0))):
 		(self.script_missionscript2(0.0, 0.0, 0.0, 0.0, 0.0))
-		for _w393 in GM.with_list((7.0), self):
-			if _w393._dead:
+		for _w411 in GM.with_list((7.0), self):
+			if _w411._dead:
 				continue
-			_w393.other = self
-			(GM.f_instance_create((_w393.x + 0.0), (_w393.y + (-40.0)), 248.0))
-		for _w394 in GM.with_list((286.0), self):
-			if _w394._dead:
+			_w411.other = self
+			(GM.f_instance_create((_w411.x + 0.0), (_w411.y + (-40.0)), 248.0))
+		for _w412 in GM.with_list((286.0), self):
+			if _w412._dead:
 				continue
-			_w394.other = self
-			(GM.f_instance_destroy(_w394))
+			_w412.other = self
+			(GM.f_instance_destroy(_w412))
 		GM.G["money"] = GM.G["money"] + 400.0
-		for _w395 in GM.with_list((295.0), self):
-			if _w395._dead:
+		for _w413 in GM.with_list((295.0), self):
+			if _w413._dead:
 				continue
-			_w395.other = self
-			(GM.f_instance_destroy(_w395))
+			_w413.other = self
+			(GM.f_instance_destroy(_w413))
 		(GM.f_sound_play(48.0))
-		for _w396 in GM.with_list((170.0), self):
-			if _w396._dead:
+		for _w414 in GM.with_list((170.0), self):
+			if _w414._dead:
 				continue
-			_w396.other = self
-			(GM.f_instance_destroy(_w396))
+			_w414.other = self
+			(GM.f_instance_destroy(_w414))
 		(GM.f_instance_destroy(self))
 func ev_draw():
 	(GM.f_action_draw_font("Dot-Matrix", 22.0, 0.0, 0.0))

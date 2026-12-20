@@ -24,26 +24,27 @@ func ev_step():
 		else:
 			GM.view_xview[0] = 0.0
 func ev_other_4():
-	if ((absf(GM.G["intro"] - 1.0) < 0.00001)):
-		(GM.f_instance_destroy(self))
-		return
-	if ((((((absf(GM.room - 18.0) < 0.00001) or (absf(GM.room - 30.0) < 0.00001)) or (absf(GM.room - 32.0) < 0.00001)) or (absf(GM.room - 31.0) < 0.00001)) or (absf(GM.room - 57.0) < 0.00001))):
-		(GM.f_instance_destroy(self))
-		return
-	if ((GM.eq(GM.G["players"], 1.0) or (absf(GM.G["online"] - 1.0) < 0.00001))):
-		if not (((absf(GM.G["holeon"] - 1.0) < 0.00001))):
-			(GM.f_instance_create(x, y, 182.0))
-	if (GM.eq(GM.G["levelset"], 4.0)):
-		if (((absf(GM.room - 19.0) < 0.00001) or (absf(GM.room - 36.0) < 0.00001))):
-			(GM.f_instance_create(x, y, 182.0))
-	if not (((absf(GM.room - 58.0) < 0.00001))):
-		if not ((GM.eq(GM.G["levelset"], 10.0))):
-			(GM.f_instance_create((-100.0), (-100.0), 265.0))
-	if (GM.eq(GM.G["levelset"], 4.0)):
-		if not (((absf(GM.room - 29.0) < 0.00001))):
-			return
-	if (((((((((absf(GM.room - 53.0) < 0.00001) or (absf(GM.room - 54.0) < 0.00001)) or (absf(GM.room - 58.0) < 0.00001)) or (absf(GM.room - 29.0) < 0.00001)) or (absf(GM.room - 19.0) < 0.00001)) or (absf(GM.room - 36.0) < 0.00001)) or (absf(GM.room - 60.0) < 0.00001)) or (absf(GM.room - 61.0) < 0.00001))):
-		(GM.f_instance_create(0.0, 0.0, 302.0))
+	for _c42 in range(1):
+		if ((absf(GM.G["intro"] - 1.0) < 0.00001)):
+			(GM.f_instance_destroy(self))
+			break
+		if ((((((absf(GM.room - 18.0) < 0.00001) or (absf(GM.room - 30.0) < 0.00001)) or (absf(GM.room - 32.0) < 0.00001)) or (absf(GM.room - 31.0) < 0.00001)) or (absf(GM.room - 57.0) < 0.00001))):
+			(GM.f_instance_destroy(self))
+			break
+		if ((GM.eq(GM.G["players"], 1.0) or (absf(GM.G["online"] - 1.0) < 0.00001))):
+			if not (((absf(GM.G["holeon"] - 1.0) < 0.00001))):
+				(GM.f_instance_create(x, y, 182.0))
+		if (GM.eq(GM.G["levelset"], 4.0)):
+			if (((absf(GM.room - 19.0) < 0.00001) or (absf(GM.room - 36.0) < 0.00001))):
+				(GM.f_instance_create(x, y, 182.0))
+		if not (((absf(GM.room - 58.0) < 0.00001))):
+			if not ((GM.eq(GM.G["levelset"], 10.0))):
+				(GM.f_instance_create((-100.0), (-100.0), 265.0))
+		if (GM.eq(GM.G["levelset"], 4.0)):
+			if not (((absf(GM.room - 29.0) < 0.00001))):
+				break
+		if (((((((((absf(GM.room - 53.0) < 0.00001) or (absf(GM.room - 54.0) < 0.00001)) or (absf(GM.room - 58.0) < 0.00001)) or (absf(GM.room - 29.0) < 0.00001)) or (absf(GM.room - 19.0) < 0.00001)) or (absf(GM.room - 36.0) < 0.00001)) or (absf(GM.room - 60.0) < 0.00001)) or (absf(GM.room - 61.0) < 0.00001))):
+			(GM.f_instance_create(0.0, 0.0, 302.0))
 func ev_draw():
 	(GM.f_draw_set_font(1.0))
 	(GM.f_draw_set_halign(1.0))

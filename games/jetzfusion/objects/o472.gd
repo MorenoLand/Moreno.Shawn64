@@ -1,6 +1,6 @@
 extends "res://games/jetzfusion/objects/o57.gd"
 func ev_create():
-	for _r686 in range(int((5.0))):
+	for _r730 in range(int((5.0))):
 		(GM.f_instance_create((x + (GM.f_random((sprite_width - 1.0)))), (y + (GM.f_random((sprite_height - 1.0)))), 22.0))
 	if (((GM.vb(464.0, "hspeed") > 0.0))):
 		direction = 0.0

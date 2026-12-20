@@ -17,7 +17,7 @@ func ev_step():
 	(GM.f_motion_add(self, v_poo, 0.3))
 	if (((v_mypower < 1.0))):
 		(GM.f_sound_play(2.0))
-		for _r53 in range(int((100.0))):
+		for _r75 in range(int((100.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 25.0))
 		(GM.f_instance_destroy(self))
 func ev_col_52():

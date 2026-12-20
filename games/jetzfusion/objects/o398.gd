@@ -72,7 +72,7 @@ func ev_step():
 			(self.script_dosound(v_Chainsawwav))
 		if ((((GM.view_xview[0] - sprite_width) < x))):
 			if ((((GM.view_xview[0] + 800.0) > x))):
-				for _r651 in range(int((3.0))):
+				for _r681 in range(int((3.0))):
 					(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 18.0))
 	if ((((GM.f_distance_to_object(self, 7.0)) < 50.0))):
 		if ((((GM.f_random(2.0)) < 1.0))):
@@ -83,7 +83,7 @@ func ev_col_384():
 	if (((absf(v_dienow - 0.0) < 0.00001))):
 		if (((absf((GM.f_instance_number(395.0)) - 0.0) < 0.00001))):
 			v_mypower = v_mypower - 0.1
-			for _r652 in range(int((2.0))):
+			for _r682 in range(int((2.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
 			(GM.f_sound_play(68.0))
 			(GM.f_motion_add(self, (GM.f_random(360.0)), (3.0 + (GM.f_random(3.0)))))
@@ -94,9 +94,9 @@ func ev_col_384():
 		if (((v_mypower < 1.0))):
 			gravity_direction = 270.0
 			gravity = 0.3
-			for _r653 in range(int((15.0))):
+			for _r683 in range(int((15.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-			for _r654 in range(int((25.0))):
+			for _r684 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 			(GM.f_sound_play(41.0))
 			(GM.f_sound_play(36.0))
@@ -104,26 +104,26 @@ func ev_col_384():
 func ev_col_17():
 	if (((absf(v_dienow - 1.0) < 0.00001))):
 		(GM.f_instance_create(2080.0, 422.0, 454.0))
-		for _w655 in GM.with_list((397.0), self):
-			if _w655._dead:
+		for _w685 in GM.with_list((397.0), self):
+			if _w685._dead:
 				continue
-			_w655.other = self
-			(GM.f_instance_destroy(_w655))
+			_w685.other = self
+			(GM.f_instance_destroy(_w685))
 		GM.G["money"] = GM.G["money"] + 200.0
 		(GM.f_sound_play(48.0))
-		for _w656 in GM.with_list((170.0), self):
-			if _w656._dead:
+		for _w686 in GM.with_list((170.0), self):
+			if _w686._dead:
 				continue
-			_w656.other = self
-			(GM.f_instance_destroy(_w656))
+			_w686.other = self
+			(GM.f_instance_destroy(_w686))
 		(GM.f_instance_create(((x + (sprite_width / 2.0)) - 40.0), ((y + (sprite_height / 2.0)) - 40.0), 13.0))
 		(GM.f_instance_create(((x + (sprite_width / 2.0)) - 75.0), ((y + (sprite_height / 2.0)) - 75.0), 14.0))
 		(GM.f_sound_play(23.0))
-		for _r657 in range(int((10.0))):
+		for _r687 in range(int((10.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
-		for _r658 in range(int((20.0))):
+		for _r688 in range(int((20.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-		for _r659 in range(int((3.0))):
+		for _r689 in range(int((3.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
 		(GM.f_instance_destroy(self))
 	vspeed = 0.0

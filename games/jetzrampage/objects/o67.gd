@@ -44,11 +44,11 @@ func ev_step():
 	if (((GM.G["lives"] > 60.0))):
 		if (((absf(v_wow2 - 1.0) < 0.00001))):
 			(GM.f_sound_play(39.0))
-			for _w33 in GM.with_list((120.0), self):
-				if _w33._dead:
+			for _w37 in GM.with_list((120.0), self):
+				if _w37._dead:
 					continue
-				_w33.other = self
-				GM.vset(_w33, "v_bombs", 1.0)
+				_w37.other = self
+				GM.vset(_w37, "v_bombs", 1.0)
 			v_wow2 = 0.0
 	if (((GM.G["lives"] > 20.0))):
 		if (((absf(v_wow3 - 1.0) < 0.00001))):
@@ -128,7 +128,39 @@ func ev_keypress_27():
 	(GM.f_sound_loop(35.0))
 	(GM.f_room_goto(8.0))
 func ev_keypress_13():
-	pass
+	(GM.f_sound_play(7.0))
+	if (((GM.keyboard_string == "bzoka"))):
+		GM.vset(0.0, "v_bazooka", GM.vget(0.0, "v_bazooka") + 1.0)
+	if (((GM.keyboard_string == "crimax"))):
+		GM.vset(0.0, "v_crimax", GM.vget(0.0, "v_crimax") + 1.0)
+	if (((GM.keyboard_string == "s64000"))):
+		GM.G["poop"] = GM.G["poop"] + 1000.0
+	if (((GM.keyboard_string == "grany"))):
+		GM.G["lives"] = 100.0
+	if (((GM.keyboard_string == "grnad"))):
+		GM.G["bombs"] = 100.0
+	if (((GM.keyboard_string == "flms"))):
+		for _w38 in GM.with_list((0.0), self):
+			if _w38._dead:
+				continue
+			_w38.other = self
+			GM.vset(_w38, "v_flames", 1.0)
+	if (((GM.keyboard_string == "elctrc"))):
+		for _w39 in GM.with_list((0.0), self):
+			if _w39._dead:
+				continue
+			_w39.other = self
+			GM.vset(_w39, "v_elect", 1.0)
+	if (((GM.keyboard_string == "wtrgn"))):
+		for _w40 in GM.with_list((0.0), self):
+			if _w40._dead:
+				continue
+			_w40.other = self
+			GM.vset(_w40, "v_watergun", 1.0)
+	if (((GM.keyboard_string == "klmrppl"))):
+		for _r41 in range(int((15.0))):
+			(GM.f_instance_create((GM.f_random(GM.room_width)), 1220.0, 85.0))
+	GM.keyboard_string = ""
 func ev_keyrelease_67():
 	if (((absf(v_pooo - 1.0) < 0.00001))):
 		(GM.f_sound_play(7.0))

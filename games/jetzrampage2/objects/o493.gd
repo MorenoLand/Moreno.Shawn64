@@ -1,8 +1,7 @@
 extends "res://games/jetzrampage2/scripts.gd"
-var v_image_single = 0.0
 func ev_create():
 	(GM.f_action_move(self, "000100000", 15.0, 0.0))
-	v_image_single = (GM.f_random(3.0))
+	image_single = (GM.f_random(3.0))
 func ev_alarm_0():
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 233.0))
 	alarm[int(0.0)] = 4.0

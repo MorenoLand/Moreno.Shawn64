@@ -17,21 +17,21 @@ func ev_step():
 	if (GM.eq(v_wow, 2.0)):
 		(GM.f_sound_play(146.0))
 func ev_col_7():
-	for _w715 in GM.with_list((489.0), self):
-		if _w715._dead:
+	for _w746 in GM.with_list((489.0), self):
+		if _w746._dead:
 			continue
-		_w715.other = self
-		(GM.f_instance_destroy(_w715))
-	for _w716 in GM.with_list((551.0), self):
-		if _w716._dead:
+		_w746.other = self
+		(GM.f_instance_destroy(_w746))
+	for _w747 in GM.with_list((551.0), self):
+		if _w747._dead:
 			continue
-		_w716.other = self
-		(GM.f_instance_destroy(_w716))
-	for _w717 in GM.with_list((1051.0), self):
-		if _w717._dead:
+		_w747.other = self
+		(GM.f_instance_destroy(_w747))
+	for _w748 in GM.with_list((1051.0), self):
+		if _w748._dead:
 			continue
-		_w717.other = self
-		(GM.f_instance_destroy(_w717))
+		_w748.other = self
+		(GM.f_instance_destroy(_w748))
 	v_wee = (GM.f_instance_create(x, y, 1057.0))
 	GM.vset(v_wee, "v_oops", direction)
 	(GM.f_instance_destroy(self))

@@ -1,6 +1,14 @@
 extends "res://games/galaxy_arcade_2/scripts.gd"
 func ev_create():
-	if (((alarm[int(0.0)] > 200.0))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w101 in GM.with_list((443.0), self):
+		if _w101._dead:
+			continue
+		_w101.other = self
+		if not ((((_w101.alarm[int(0.0)] > 200.0)))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		if ((((GM.f_random(4.0)) < 1.0))):
 			sprite_index = 437.0
 			image_speed = 1.0

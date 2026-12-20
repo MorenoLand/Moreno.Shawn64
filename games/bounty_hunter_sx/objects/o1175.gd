@@ -1,5 +1,4 @@
 extends "res://games/bounty_hunter_sx/scripts.gd"
-var v_image_single = 0.0
 var v_my_direction = 0.0
 func ev_create():
 	(GM.f_sound_play(314.0))
@@ -14,7 +13,7 @@ func ev_step():
 	v_my_direction = (GM.f_point_direction((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), (GM.vb(482.0, "x") + (GM.vb(482.0, "sprite_width") / 2.0)), (GM.vb(482.0, "y") + (GM.vb(482.0, "sprite_height") / 2.0))))
 	(GM.f_motion_add(self, v_my_direction, 1.0))
 	speed = (GM.f_min(speed, 15.0))
-	v_image_single = (GM.f_floor(((fmod(((v_my_direction + 5.625)), 360.0)) / 11.25)))
+	image_single = (GM.f_floor(((fmod(((v_my_direction + 5.625)), 360.0)) / 11.25)))
 	(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1176.0))
 func ev_col_1219():
 	(GM.f_instance_create(((x + (sprite_width / 2.0)) - 26.0), ((y + (sprite_height / 2.0)) - 26.0), 1169.0))

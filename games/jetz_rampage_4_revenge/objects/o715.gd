@@ -10,11 +10,11 @@ func ev_create():
 func ev_alarm_0():
 	(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 722.0))
 	(GM.f_instance_create(x, y, 498.0))
-	for _r409 in range(int((25.0))):
+	for _r430 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
-	for _r410 in range(int((25.0))):
+	for _r431 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-	for _r411 in range(int((6.0))):
+	for _r432 in range(int((6.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 717.0))
 	if not (((absf(sprite_index - 738.0) < 0.00001))):
 		v_weezing = (GM.f_instance_create(x, y, 721.0))

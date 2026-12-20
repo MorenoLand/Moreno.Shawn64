@@ -8,6 +8,6 @@ func ev_alarm_0():
 	if (((x > GM.view_xview[0]))):
 		if (((x < (GM.view_xview[0] + 800.0)))):
 			(GM.f_sound_play(198.0))
-			for _r320 in range(int((100.0))):
+			for _r349 in range(int((100.0))):
 				(GM.f_instance_create((x + 0.0), (y + 0.0), 604.0))
 	(GM.f_instance_destroy(self))

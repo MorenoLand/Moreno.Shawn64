@@ -13,28 +13,28 @@ func ev_col_656():
 	(GM.f_sound_play(122.0))
 func ev_col_502():
 	if ((v_mypower > 0.0)):
-		for _r812 in range(int((15.0))):
+		for _r846 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(40.0))), (y + (GM.f_random(40.0))), 599.0))
 		v_mypower = v_mypower - 1.0
 	else:
-		for _r813 in range(int((15.0))):
+		for _r847 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(40.0))), (y + (GM.f_random(40.0))), 599.0))
-		for _r814 in range(int((15.0))):
+		for _r848 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(40.0))), (y + (GM.f_random(40.0))), 608.0))
 		(GM.f_instance_create(x, y, 688.0))
 		v_weez = (GM.f_instance_create(x, (y - 4.0), 686.0))
 		GM.vsetb(v_weez, "direction", (10.0 + (GM.f_random(160.0))))
 		(GM.f_instance_destroy(self))
 	(GM.f_sound_play(169.0))
-	for _w815 in GM.with_list((self.other), self):
-		if _w815._dead:
+	for _w849 in GM.with_list((self.other), self):
+		if _w849._dead:
 			continue
-		_w815.other = self
-		(GM.f_instance_destroy(_w815))
+		_w849.other = self
+		(GM.f_instance_destroy(_w849))
 func ev_other_10():
-	for _r816 in range(int((15.0))):
+	for _r850 in range(int((15.0))):
 		(GM.f_instance_create((x + (GM.f_random(40.0))), (y + (GM.f_random(40.0))), 599.0))
-	for _r817 in range(int((15.0))):
+	for _r851 in range(int((15.0))):
 		(GM.f_instance_create((x + (GM.f_random(40.0))), (y + (GM.f_random(40.0))), 608.0))
 	(GM.f_instance_create(x, y, 688.0))
 	v_weez = (GM.f_instance_create(x, (y - 4.0), 686.0))

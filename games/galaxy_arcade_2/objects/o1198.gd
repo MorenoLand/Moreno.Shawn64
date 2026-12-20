@@ -13,20 +13,20 @@ func ev_create():
 func ev_col_1174():
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 1191.0))
 	(GM.f_sound_play(346.0))
-	for _w183 in GM.with_list((self.other), self):
-		if _w183._dead:
+	for _w195 in GM.with_list((self.other), self):
+		if _w195._dead:
 			continue
-		_w183.other = self
-		(GM.f_instance_destroy(_w183))
+		_w195.other = self
+		(GM.f_instance_destroy(_w195))
 	(GM.f_instance_destroy(self))
 func ev_col_1170():
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 1191.0))
 	(GM.f_sound_play(341.0))
-	for _w184 in GM.with_list((self.other), self):
-		if _w184._dead:
+	for _w196 in GM.with_list((self.other), self):
+		if _w196._dead:
 			continue
-		_w184.other = self
-		(GM.f_instance_destroy(_w184))
+		_w196.other = self
+		(GM.f_instance_destroy(_w196))
 	(GM.f_instance_destroy(self))
 func ev_col_1138():
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 1191.0))

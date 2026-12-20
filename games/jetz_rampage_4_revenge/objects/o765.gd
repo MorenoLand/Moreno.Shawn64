@@ -6,7 +6,7 @@ func ev_create():
 func ev_alarm_0():
 	(GM.f_instance_destroy(self))
 func ev_step():
-	for _r439 in range(int((2.0))):
+	for _r464 in range(int((2.0))):
 		(GM.f_instance_create((GM.vb(7.0, "x") + (GM.f_random(GM.vb(7.0, "sprite_width")))), (GM.vb(7.0, "y") + (GM.f_random(GM.vb(7.0, "sprite_height")))), 691.0))
 	(GM.f_instance_create((GM.vb(7.0, "x") + (GM.f_random((GM.vb(7.0, "sprite_width") - 5.0)))), (GM.vb(7.0, "y") + (GM.f_random((GM.vb(7.0, "sprite_height") - 5.0)))), 734.0))
 	v_wow = (GM.f_round((GM.f_random(1.0))))

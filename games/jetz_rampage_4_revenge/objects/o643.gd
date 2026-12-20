@@ -12,34 +12,34 @@ var v_woot3 = 0.0
 var v_xxx = 0.0
 var v_yyy = 0.0
 func ev_create():
-	for _w274 in GM.with_list((self.other), self):
-		if _w274._dead:
+	for _w291 in GM.with_list((self.other), self):
+		if _w291._dead:
 			continue
-		_w274.other = self
-		_w274.gravity_direction = 270.0
-		_w274.gravity = 0.5
-		GM.vset(_w274, "v_spurtdirection", (20.0 + (GM.f_random(140.0))))
-		GM.vset(_w274, "v_xxx", (GM.f_random(20.0)))
-		GM.vset(_w274, "v_yyy", (GM.f_random(20.0)))
-		GM.vset(_w274, "v_hittarget", 1.0)
+		_w291.other = self
+		_w291.gravity_direction = 270.0
+		_w291.gravity = 0.5
+		GM.vset(_w291, "v_spurtdirection", (20.0 + (GM.f_random(140.0))))
+		GM.vset(_w291, "v_xxx", (GM.f_random(20.0)))
+		GM.vset(_w291, "v_yyy", (GM.f_random(20.0)))
+		GM.vset(_w291, "v_hittarget", 1.0)
 		if ((absf(GM.room - 1.0) < 0.00001)):
 			GM.G["j4var14"] = GM.G["j4var14"] + 1.0
 		if ((absf(GM.room - 16.0) < 0.00001)):
 			GM.G["j4var15"] = GM.G["j4var15"] + 1.0
 		if (((GM.G["j4var14"] > 6000.0) and (absf(GM.G["j4var20"] - 0.0) < 0.00001))):
-			GM.vset(_w274, "v_wee", (GM.f_instance_create(_w274.x, _w274.y, 974.0)))
-			GM.vset(GM.vget(_w274, "v_wee"), "v_powerupz", "the Fire Cannon for 3000 kills!")
+			GM.vset(_w291, "v_wee", (GM.f_instance_create(_w291.x, _w291.y, 974.0)))
+			GM.vset(GM.vget(_w291, "v_wee"), "v_powerupz", "the Fire Cannon for 3000 kills!")
 			GM.G["j4var20"] = 1.0
 		if (((GM.G["j4var15"] > 6000.0) and (absf(GM.G["j4var21"] - 0.0) < 0.00001))):
-			GM.vset(_w274, "v_wee", (GM.f_instance_create(_w274.x, _w274.y, 974.0)))
-			GM.vset(GM.vget(_w274, "v_wee"), "v_powerupz", "Power Grenades for 3000 kills!")
+			GM.vset(_w291, "v_wee", (GM.f_instance_create(_w291.x, _w291.y, 974.0)))
+			GM.vset(GM.vget(_w291, "v_wee"), "v_powerupz", "Power Grenades for 3000 kills!")
 			GM.G["j4var21"] = 1.0
 	alarm[int(0.0)] = 100.0
 func ev_alarm_0():
 	(GM.f_instance_destroy(self))
 func ev_step():
 	if ((absf(v_spurt - 1.0) < 0.00001)):
-		for _r275 in range(int((3.0))):
+		for _r292 in range(int((3.0))):
 			v_wee = (GM.f_instance_create((((x + (sprite_width / 2.0)) - 10.0) + v_xxx), (((y + (sprite_height / 2.0)) - 10.0) + v_yyy), 654.0))
 			GM.vsetb(v_wee, "direction", ((v_spurtdirection - 5.0) + (GM.f_random(10.0))))
 			GM.vsetb(v_wee, "depth", (depth - 0.001))
@@ -87,7 +87,7 @@ func ev_col_489():
 				(GM.f_sound_play(190.0))
 			if ((speed > 5.0)):
 				(GM.f_instance_create(x, y, 545.0))
-				for _r276 in range(int((50.0))):
+				for _r293 in range(int((50.0))):
 					v_shot = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 654.0))
 					GM.vsetb(v_shot, "direction", (20.0 + (GM.f_random(140.0))))
 					GM.vsetb(v_shot, "depth", (depth - 1.0))

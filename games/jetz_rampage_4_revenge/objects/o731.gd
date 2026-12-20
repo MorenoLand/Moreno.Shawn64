@@ -40,7 +40,7 @@ func ev_step():
 	v_wow = (GM.f_round((GM.f_random(15.0))))
 	if ((GM.eq(v_wow, 0.0) and (absf(v_shotr - 1.0) < 0.00001))):
 		(GM.f_sound_play(202.0))
-		for _r427 in range(int((15.0))):
+		for _r448 in range(int((15.0))):
 			v_weez = (GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 714.0))
 			GM.vsetb(v_weez, "speed", (18.0 + (GM.f_random(5.0))))
 			GM.vsetb(v_weez, "direction", (((GM.f_point_direction((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), (GM.vb(7.0, "x") + (GM.vb(7.0, "sprite_width") / 2.0)), (GM.vb(7.0, "y") + (GM.vb(7.0, "sprite_height") / 2.0)))) - 15.0) + (GM.f_random(30.0))))

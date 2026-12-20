@@ -10,30 +10,30 @@ func ev_destroy():
 	pass
 func ev_step():
 	if ((y > (GM.view_yview[0] + 280.0))):
-		for _w678 in GM.with_list((1011.0), self):
-			if _w678._dead:
+		for _w707 in GM.with_list((1011.0), self):
+			if _w707._dead:
 				continue
-			_w678.other = self
-			(GM.f_instance_destroy(_w678))
+			_w707.other = self
+			(GM.f_instance_destroy(_w707))
 		GM.view_hborder[0] = (400.0 - 33.0)
 		GM.view_vborder[0] = (300.0 - 33.0)
 func ev_col_531():
 	if ((GM.vb(self.other, "y") > 1000.0)):
-		for _w679 in GM.with_list((1009.0), self):
-			if _w679._dead:
+		for _w708 in GM.with_list((1009.0), self):
+			if _w708._dead:
 				continue
-			_w679.other = self
-			GM.vset(_w679, "v_smashlimit", GM.vget(_w679, "v_smashlimit") + 1.0)
+			_w708.other = self
+			GM.vset(_w708, "v_smashlimit", GM.vget(_w708, "v_smashlimit") + 1.0)
 		self.ev_user(0.0)
 func ev_col_489():
 	self.ev_user(0.0)
 func ev_other_10():
 	(GM.f_instance_create(x, y, 1011.0))
-	for _r680 in range(int((40.0))):
+	for _r709 in range(int((40.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
-	for _r681 in range(int((60.0))):
+	for _r710 in range(int((60.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-	for _r682 in range(int((20.0))):
+	for _r711 in range(int((20.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 637.0))
 	v_wow = (GM.f_round((GM.f_random(1.0))))
 	if (GM.eq(v_wow, 0.0)):

@@ -14,14 +14,14 @@ func ev_col_962():
 func ev_col_531():
 	pass
 func ev_other_10():
-	for _w936 in GM.with_list((979.0), self):
-		if _w936._dead:
+	for _w970 in GM.with_list((979.0), self):
+		if _w970._dead:
 			continue
-		_w936.other = self
-		for _r937 in range(int((10.0))):
-			(GM.f_instance_create((_w936.x + (GM.f_random(_w936.sprite_width))), (_w936.y + (GM.f_random(_w936.sprite_height))), 599.0))
-		for _r938 in range(int((5.0))):
-			(GM.f_instance_create((_w936.x + (GM.f_random(_w936.sprite_width))), (_w936.y + (GM.f_random(_w936.sprite_height))), 599.0))
-		for _r939 in range(int((3.0))):
-			(GM.f_instance_create((_w936.x + (GM.f_random(_w936.sprite_width))), (_w936.y + (GM.f_random(_w936.sprite_height))), 490.0))
+		_w970.other = self
+		for _r971 in range(int((10.0))):
+			(GM.f_instance_create((_w970.x + (GM.f_random(_w970.sprite_width))), (_w970.y + (GM.f_random(_w970.sprite_height))), 599.0))
+		for _r972 in range(int((5.0))):
+			(GM.f_instance_create((_w970.x + (GM.f_random(_w970.sprite_width))), (_w970.y + (GM.f_random(_w970.sprite_height))), 599.0))
+		for _r973 in range(int((3.0))):
+			(GM.f_instance_create((_w970.x + (GM.f_random(_w970.sprite_width))), (_w970.y + (GM.f_random(_w970.sprite_height))), 490.0))
 	(GM.f_instance_destroy(self))

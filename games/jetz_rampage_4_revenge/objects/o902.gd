@@ -31,13 +31,13 @@ func ev_step():
 		GM.vsetb(v_woot, "vspeed", vspeed)
 		GM.vsetb(v_woot, "hspeed", hspeed)
 		GM.vsetb(v_woot, "depth", depth)
-		for _w538 in GM.with_list((v_woot), self):
-			if _w538._dead:
+		for _w567 in GM.with_list((v_woot), self):
+			if _w567._dead:
 				continue
-			_w538.other = self
-			GM.vset(_w538, "v_mypower", (-1.0))
-			_w538.ev_user(0.0)
-			_w538.ev_user(1.0)
+			_w567.other = self
+			GM.vset(_w567, "v_mypower", (-1.0))
+			_w567.ev_user(0.0)
+			_w567.ev_user(1.0)
 		(GM.f_instance_destroy(self))
 	v_wow = (GM.f_round((GM.f_random(20.0))))
 	if (GM.eq(v_wow, 0.0)):

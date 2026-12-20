@@ -114,7 +114,7 @@ func ev_step():
 		hspeed = ((-35.0) * GM.G["gspeed"])
 func ev_col_0():
 	if ((((((GM.f_place_meeting(self, x, y, 0.0))) >= 0.5 and (absf(depth - (-18.0)) < 0.00001)) and (absf(v_die - 0.0) < 0.00001)) and (absf(GM.vget(self.other, "v_die") - 0.0) < 0.00001))):
-		for _r156 in range(int((5.0))):
+		for _r164 in range(int((5.0))):
 			v_wee = (GM.f_instance_create(x, y, 72.0))
 			GM.vsetb(v_wee, "direction", (GM.f_random(360.0)))
 			GM.vsetb(v_wee, "speed", (GM.f_random(5.0)))
@@ -140,11 +140,11 @@ func ev_other_13():
 		GM.vsetb(v_wee, "hspeed", GM.vb(v_wee, "hspeed") + hspeed)
 		GM.vsetb(v_wee, "vspeed", GM.vb(v_wee, "vspeed") + vspeed)
 		GM.vsetb(v_wee, "depth", depth)
-		for _w157 in GM.with_list((v_wee), self):
-			if _w157._dead:
+		for _w165 in GM.with_list((v_wee), self):
+			if _w165._dead:
 				continue
-			_w157.other = self
-			(GM.f_motion_add(_w157, (GM.f_random(360.0)), (10.0 + (GM.f_random(3.0)))))
+			_w165.other = self
+			(GM.f_motion_add(_w165, (GM.f_random(360.0)), (10.0 + (GM.f_random(3.0)))))
 		(GM.f_instance_create(x, y, 224.0))
 		v_xxx = (x + (GM.f_lengthdir_x(35.0, (v_rotate + 199.0))))
 		v_yyy = (y + (GM.f_lengthdir_y(35.0, (v_rotate + 199.0))))
@@ -157,19 +157,19 @@ func ev_other_13():
 		GM.vsetb(v_set2, "vspeed", GM.vb(v_set2, "vspeed") + vspeed)
 		GM.vsetb(v_set2, "hspeed", GM.vb(v_set2, "hspeed") + hspeed)
 		(GM.f_instance_create(x, y, 140.0))
-		for _r158 in range(int((20.0))):
+		for _r166 in range(int((20.0))):
 			v_set = (GM.f_instance_create(((x - 30.0) + (GM.f_random(60.0))), ((y - 20.0) + (GM.f_random(40.0))), 249.0))
 			GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 			GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
-		for _r159 in range(int((20.0))):
+		for _r167 in range(int((20.0))):
 			v_set = (GM.f_instance_create(((x - 30.0) + (GM.f_random(60.0))), ((y - 20.0) + (GM.f_random(40.0))), 229.0))
 			GM.vsetb(v_set, "hspeed", GM.vb(v_set, "hspeed") + hspeed)
 			GM.vsetb(v_set, "vspeed", GM.vb(v_set, "vspeed") + vspeed)
-			for _w160 in GM.with_list((v_set), self):
-				if _w160._dead:
+			for _w168 in GM.with_list((v_set), self):
+				if _w168._dead:
 					continue
-				_w160.other = self
-				(GM.f_motion_add(_w160, (GM.f_random(360.0)), (GM.f_random(20.0))))
+				_w168.other = self
+				(GM.f_motion_add(_w168, (GM.f_random(360.0)), (GM.f_random(20.0))))
 func ev_draw():
 	v_temp3 = v_dir
 	(GM.f_texture_set_interpolation(1.0))

@@ -219,11 +219,11 @@ func script_copcreate(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argumen
 		if ((absf(GM.G["red"] - 0.0) < 0.00001)):
 			(self.script_addred())
 	if (((GM.G["warning"] > 50.0) and (GM.G["warning"] <= 60.0))):
-		for _w940 in GM.with_list((725.0), self):
-			if _w940._dead:
+		for _w974 in GM.with_list((725.0), self):
+			if _w974._dead:
 				continue
-			_w940.other = self
-			_w940.ev_user(5.0)
+			_w974.other = self
+			_w974.ev_user(5.0)
 		if ((GM.G["silver"] <= 1.0)):
 			(self.script_addsilver())
 		if ((absf(GM.G["yellow"] - 0.0) < 0.00001)):
@@ -234,25 +234,25 @@ func script_copcreate(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argumen
 			(self.script_addblue())
 	if (((GM.G["warning"] > 60.0) and (GM.G["warning"] <= 70.0))):
 		GM.vsetb(7.0, "friction", 0.1)
-		for _w941 in GM.with_list((732.0), self):
-			if _w941._dead:
+		for _w975 in GM.with_list((732.0), self):
+			if _w975._dead:
 				continue
-			_w941.other = self
-			_w941.ev_user(5.0)
-		for _w942 in GM.with_list((733.0), self):
-			if _w942._dead:
+			_w975.other = self
+			_w975.ev_user(5.0)
+		for _w976 in GM.with_list((733.0), self):
+			if _w976._dead:
 				continue
-			_w942.other = self
-			_w942.ev_user(5.0)
-		for _r943 in range(int((3.0))):
+			_w976.other = self
+			_w976.ev_user(5.0)
+		for _r977 in range(int((3.0))):
 			if ((GM.G["purple"] <= 4.0)):
 				(self.script_addpurple())
 	if (((GM.G["warning"] > 70.0) and (GM.G["warning"] <= 80.0))):
-		for _w944 in GM.with_list((741.0), self):
-			if _w944._dead:
+		for _w978 in GM.with_list((741.0), self):
+			if _w978._dead:
 				continue
-			_w944.other = self
-			_w944.ev_user(5.0)
+			_w978.other = self
+			_w978.ev_user(5.0)
 		if ((GM.G["bluegreen"] <= 1.0)):
 			(self.script_addbluegreen())
 		if ((absf(GM.G["purple"] - 0.0) < 0.00001)):
@@ -260,11 +260,11 @@ func script_copcreate(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argumen
 		if ((absf(GM.G["blue"] - 0.0) < 0.00001)):
 			(self.script_addblue())
 	if (((GM.G["warning"] > 80.0) and (GM.G["warning"] <= 90.0))):
-		for _w945 in GM.with_list((929.0), self):
-			if _w945._dead:
+		for _w979 in GM.with_list((929.0), self):
+			if _w979._dead:
 				continue
-			_w945.other = self
-			_w945.ev_user(5.0)
+			_w979.other = self
+			_w979.ev_user(5.0)
 		if ((absf(GM.G["bluegreen"] - 0.0) < 0.00001)):
 			(self.script_addbluegreen())
 		if ((GM.G["black"] <= 1.0)):
@@ -272,21 +272,21 @@ func script_copcreate(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argumen
 		if ((absf(GM.G["blue"] - 0.0) < 0.00001)):
 			(self.script_addblue())
 	if ((GM.G["warning"] > 90.0)):
-		for _w946 in GM.with_list((925.0), self):
-			if _w946._dead:
+		for _w980 in GM.with_list((925.0), self):
+			if _w980._dead:
 				continue
-			_w946.other = self
-			_w946.ev_user(5.0)
-		for _w947 in GM.with_list((757.0), self):
-			if _w947._dead:
+			_w980.other = self
+			_w980.ev_user(5.0)
+		for _w981 in GM.with_list((757.0), self):
+			if _w981._dead:
 				continue
-			_w947.other = self
-			_w947.ev_user(5.0)
-		for _w948 in GM.with_list((758.0), self):
-			if _w948._dead:
+			_w981.other = self
+			_w981.ev_user(5.0)
+		for _w982 in GM.with_list((758.0), self):
+			if _w982._dead:
 				continue
-			_w948.other = self
-			_w948.ev_user(5.0)
+			_w982.other = self
+			_w982.ev_user(5.0)
 		if (((absf((GM.f_instance_number(946.0)) - 0.0) < 0.00001) and (absf((GM.f_instance_number(957.0)) - 0.0) < 0.00001))):
 			(GM.f_sound_play(252.0))
 			(GM.f_sound_loop(229.0))
@@ -374,20 +374,20 @@ func script_addblack(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument
 	GM.vset(GM.vget(self, "v_shizzeds"), "v_mypower", 10.0)
 	return 0.0
 func script_takedamagejetz(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
-	for _w949 in GM.with_list((7.0), self):
-		if _w949._dead:
+	for _w983 in GM.with_list((7.0), self):
+		if _w983._dead:
 			continue
-		_w949.other = self
-		GM.vset(_w949, "v_myhealth", GM.vget(_w949, "v_myhealth") - 0.1)
-		if ((GM.vget(_w949, "v_myhealth") < 1.0)):
+		_w983.other = self
+		GM.vset(_w983, "v_myhealth", GM.vget(_w983, "v_myhealth") - 0.1)
+		if ((GM.vget(_w983, "v_myhealth") < 1.0)):
 			if ((absf((GM.f_instance_number(900.0)) - 0.0) < 0.00001)):
-				(GM.f_instance_create(_w949.x, _w949.y, 900.0))
-		if (((GM.vget(_w949, "v_myhealth") < 66.0) and (absf(GM.vget(_w949, "v_damagelevel") - 0.0) < 0.00001))):
-			_w949.ev_user(1.0)
-			GM.vset(_w949, "v_damagelevel", 1.0)
-		if (((GM.vget(_w949, "v_myhealth") < 33.0) and (absf(GM.vget(_w949, "v_damagelevel") - 1.0) < 0.00001))):
-			_w949.ev_user(1.0)
-			GM.vset(_w949, "v_damagelevel", 2.0)
+				(GM.f_instance_create(_w983.x, _w983.y, 900.0))
+		if (((GM.vget(_w983, "v_myhealth") < 66.0) and (absf(GM.vget(_w983, "v_damagelevel") - 0.0) < 0.00001))):
+			_w983.ev_user(1.0)
+			GM.vset(_w983, "v_damagelevel", 1.0)
+		if (((GM.vget(_w983, "v_myhealth") < 33.0) and (absf(GM.vget(_w983, "v_damagelevel") - 1.0) < 0.00001))):
+			_w983.ev_user(1.0)
+			GM.vset(_w983, "v_damagelevel", 2.0)
 	return 0.0
 func script_addbigcar(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
 	if (((GM.view_yview[0] + 600.0) < 800.0)):
@@ -445,14 +445,14 @@ func script_addpurple(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argumen
 	GM.vset(GM.vget(self, "v_shizzeds"), "v_mypower", 5.0)
 	return 0.0
 func script_copdestroy(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
-	for _r950 in range(int((50.0))):
+	for _r984 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 488.0))
 	(GM.f_instance_destroy(self))
 	return 0.0
 func script_waydirection4(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
-	for _r951 in range(int((35.0))):
+	for _r985 in range(int((35.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-	for _r952 in range(int((35.0))):
+	for _r986 in range(int((35.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 637.0))
 	visible = 1.0
 	image_single = 0.0
@@ -463,9 +463,9 @@ func script_waydirection4(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, arg
 	return 0.0
 func script_bosscrash(argument0 = 0.0, argument1 = 0.0, argument2 = 0.0, argument3 = 0.0, argument4 = 0.0, argument5 = 0.0, argument6 = 0.0, argument7 = 0.0, argument8 = 0.0, argument9 = 0.0, argument10 = 0.0, argument11 = 0.0, argument12 = 0.0, argument13 = 0.0, argument14 = 0.0, argument15 = 0.0):
 	if ((vspeed > 4.0)):
-		for _r953 in range(int((15.0))):
+		for _r987 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 608.0))
-		for _r954 in range(int((15.0))):
+		for _r988 in range(int((15.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 637.0))
 		(GM.f_sound_play(122.0))
 	if ((vspeed > 1.0)):

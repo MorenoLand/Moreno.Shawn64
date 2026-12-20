@@ -61,11 +61,11 @@ func ev_col_502():
 	else:
 		(GM.f_motion_add(self, GM.vb(self.other, "direction"), 3.0))
 		(GM.f_sound_play(151.0))
-	for _w432 in GM.with_list((self.other), self):
-		if _w432._dead:
+	for _w455 in GM.with_list((self.other), self):
+		if _w455._dead:
 			continue
-		_w432.other = self
-		(GM.f_instance_destroy(_w432))
+		_w455.other = self
+		(GM.f_instance_destroy(_w455))
 func ev_col_494():
 	v_onelectric = 1.0
 	(self.script_personscream())
@@ -75,42 +75,43 @@ func ev_col_491():
 	(self.script_personscream())
 	self.ev_user(0.0)
 func ev_other_10():
-	if ((hspeed > 0.0)):
-		v_wows = (GM.f_instance_create(x, (y + 28.0), 751.0))
-	else:
-		v_wows = (GM.f_instance_create((x + 24.0), (y + 28.0), 751.0))
-	GM.vsetb(v_wows, "hspeed", GM.vb(v_wows, "hspeed") + hspeed)
-	GM.vsetb(v_wows, "vspeed", GM.vb(v_wows, "vspeed") + vspeed)
-	GM.vsetb(v_wows, "speed", GM.vb(v_wows, "speed") - (GM.f_random(1.0)))
-	if ((hspeed > 0.0)):
-		GM.vsetb(v_wows, "image_single", 0.0)
-	else:
-		GM.vsetb(v_wows, "image_single", 1.0)
-	v_woot = (GM.f_instance_create(x, y, 711.0))
-	if ((absf(v_persond - 1.0) < 0.00001)):
-		GM.vsetb(v_woot, "sprite_index", 504.0)
-	if ((absf(v_persond - 6.0) < 0.00001)):
-		GM.vsetb(v_woot, "sprite_index", 683.0)
-	if ((absf(v_persond - 7.0) < 0.00001)):
-		GM.vsetb(v_woot, "sprite_index", 688.0)
-	if ((absf(v_persond - 8.0) < 0.00001)):
-		GM.vsetb(v_woot, "sprite_index", 692.0)
-	GM.vset(v_woot, "v_persond", v_persond)
-	GM.vsetb(v_woot, "vspeed", vspeed)
-	GM.vsetb(v_woot, "hspeed", hspeed)
-	if ((absf(v_onfire - 1.0) < 0.00001)):
-		GM.vset(v_woot, "v_onfire", 1.0)
-	if ((absf(v_onelectric - 1.0) < 0.00001)):
-		GM.vset(v_woot, "v_onelectric", 1.0)
-	for _w433 in GM.with_list((v_woot), self):
-		if _w433._dead:
-			continue
-		_w433.other = self
-		GM.vset(_w433, "v_mypower", (-1.0))
-		_w433.ev_user(0.0)
-		_w433.ev_user(1.0)
-	(GM.f_instance_destroy(self))
-	return
+	for _c457 in range(1):
+		if ((hspeed > 0.0)):
+			v_wows = (GM.f_instance_create(x, (y + 28.0), 751.0))
+		else:
+			v_wows = (GM.f_instance_create((x + 24.0), (y + 28.0), 751.0))
+		GM.vsetb(v_wows, "hspeed", GM.vb(v_wows, "hspeed") + hspeed)
+		GM.vsetb(v_wows, "vspeed", GM.vb(v_wows, "vspeed") + vspeed)
+		GM.vsetb(v_wows, "speed", GM.vb(v_wows, "speed") - (GM.f_random(1.0)))
+		if ((hspeed > 0.0)):
+			GM.vsetb(v_wows, "image_single", 0.0)
+		else:
+			GM.vsetb(v_wows, "image_single", 1.0)
+		v_woot = (GM.f_instance_create(x, y, 711.0))
+		if ((absf(v_persond - 1.0) < 0.00001)):
+			GM.vsetb(v_woot, "sprite_index", 504.0)
+		if ((absf(v_persond - 6.0) < 0.00001)):
+			GM.vsetb(v_woot, "sprite_index", 683.0)
+		if ((absf(v_persond - 7.0) < 0.00001)):
+			GM.vsetb(v_woot, "sprite_index", 688.0)
+		if ((absf(v_persond - 8.0) < 0.00001)):
+			GM.vsetb(v_woot, "sprite_index", 692.0)
+		GM.vset(v_woot, "v_persond", v_persond)
+		GM.vsetb(v_woot, "vspeed", vspeed)
+		GM.vsetb(v_woot, "hspeed", hspeed)
+		if ((absf(v_onfire - 1.0) < 0.00001)):
+			GM.vset(v_woot, "v_onfire", 1.0)
+		if ((absf(v_onelectric - 1.0) < 0.00001)):
+			GM.vset(v_woot, "v_onelectric", 1.0)
+		for _w458 in GM.with_list((v_woot), self):
+			if _w458._dead:
+				continue
+			_w458.other = self
+			GM.vset(_w458, "v_mypower", (-1.0))
+			_w458.ev_user(0.0)
+			_w458.ev_user(1.0)
+		(GM.f_instance_destroy(self))
+		break
 func ev_draw():
 	if ((absf(v_persond - 1.0) < 0.00001)):
 		if ((hspeed > 0.0)):

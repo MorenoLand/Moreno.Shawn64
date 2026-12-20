@@ -6,7 +6,7 @@ func ev_col_56():
 		image_single = 3.0
 		(GM.f_sound_play(36.0))
 		(GM.f_sound_play(46.0))
-		for _r55 in range(int((15.0))):
+		for _r67 in range(int((15.0))):
 			(GM.f_instance_create((x + 26.0), (y + 82.0), 27.0))
 		(GM.f_instance_create(x, y, 65.0))
 		(GM.f_instance_destroy(self))
@@ -17,7 +17,7 @@ func ev_col_53():
 		(GM.f_instance_create(x, y, 65.0))
 		(GM.f_instance_destroy(self))
 	if ((image_single < 3.0)):
-		for _r56 in range(int((15.0))):
+		for _r68 in range(int((15.0))):
 			(GM.f_instance_create((x + 26.0), (y + 82.0), 27.0))
 		image_single = image_single + 1.0
 		(GM.f_sound_play(34.0))

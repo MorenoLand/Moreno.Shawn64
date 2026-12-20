@@ -35,55 +35,56 @@ func ev_alarm_1():
 func ev_alarm_0():
 	v_go = 1.0
 func ev_step():
-	image_speed = (speed / 15.0)
-	if ((absf(vspeed - 0.0) < 0.00001)):
-		v_poom = (GM.f_round((GM.f_random(5.0))))
-		friction = 0.2
-		if ((((absf(v_poom - 2.0) < 0.00001) and (x > (GM.view_xview[0] + 100.0))) and (x < (GM.view_xview[0] + 660.0)))):
-			(GM.f_sound_play(201.0))
-			var l_iii = 0.0
-			var l_dX = 0.0
-			var l_dY = 0.0
-			var l_ang = 0.0
-			l_dX = (GM.vb(7.0, "x") - x)
-			l_dY = (GM.vb(7.0, "y") - y)
-			l_ang = ((((GM.f_arctan2((-l_dY), l_dX)) + (GM.f_degtorad(90.0)))) / 2.0)
-			if ((not GM.eq(l_ang, (3.141592653589793 / 2.0)))):
-				speed = (l_dX / (((GM.f_cos(l_ang)) * (GM.f_sqrt(((2.0 * (GM.add(l_dY, ((GM.f_tan(l_ang)) * l_dX)))) / GM.G["grav"]))))))
-				direction = (GM.f_radtodeg(l_ang))
-				hspeed = hspeed + ((GM.vb(7.0, "hspeed") - 2.0) + (GM.f_random(4.0)))
-				vspeed = vspeed + ((GM.vb(7.0, "vspeed") - 2.0) + (GM.f_random(4.0)))
-				return
-		if (((GM.f_distance_to_object(self, 7.0)) > 200.0)):
-			if ((absf(v_go - 1.0) < 0.00001)):
-				if ((GM.vb(7.0, "x") > x)):
-					(GM.f_motion_add(self, 0.0, (1.0 + (GM.f_random(10.0)))))
-				else:
-					(GM.f_motion_add(self, 180.0, (1.0 + (GM.f_random(10.0)))))
-				alarm[int(0.0)] = 15.0
-				v_go = 0.0
-		if (((((absf(v_poom - 2.0) < 0.00001) and (x > (GM.view_xview[0] + 100.0))) and (x < (GM.view_xview[0] + 660.0))) and (GM.vb(7.0, "y") < y))):
-			(GM.f_sound_play(201.0))
-			var l_iii = 0.0
-			var l_dX = 0.0
-			var l_dY = 0.0
-			var l_ang = 0.0
-			l_dX = (GM.vb(7.0, "x") - x)
-			l_dY = (GM.vb(7.0, "y") - y)
-			l_ang = ((((GM.f_arctan2((-l_dY), l_dX)) + (GM.f_degtorad(90.0)))) / 2.0)
-			if ((not GM.eq(l_ang, (3.141592653589793 / 2.0)))):
-				speed = (l_dX / (((GM.f_cos(l_ang)) * (GM.f_sqrt(((2.0 * (GM.add(l_dY, ((GM.f_tan(l_ang)) * l_dX)))) / GM.G["grav"]))))))
-				direction = (GM.f_radtodeg(l_ang))
-				hspeed = hspeed + GM.vb(7.0, "hspeed")
-				vspeed = vspeed + GM.vb(7.0, "vspeed")
-	else:
-		friction = 0.0
-	if ((vspeed < (-20.0))):
-		vspeed = (-20.0)
-	if ((hspeed > 15.0)):
-		hspeed = 15.0
-	if ((hspeed < (-15.0))):
-		hspeed = (-15.0)
+	for _c450 in range(1):
+		image_speed = (speed / 15.0)
+		if ((absf(vspeed - 0.0) < 0.00001)):
+			v_poom = (GM.f_round((GM.f_random(5.0))))
+			friction = 0.2
+			if ((((absf(v_poom - 2.0) < 0.00001) and (x > (GM.view_xview[0] + 100.0))) and (x < (GM.view_xview[0] + 660.0)))):
+				(GM.f_sound_play(201.0))
+				var l_iii = 0.0
+				var l_dX = 0.0
+				var l_dY = 0.0
+				var l_ang = 0.0
+				l_dX = (GM.vb(7.0, "x") - x)
+				l_dY = (GM.vb(7.0, "y") - y)
+				l_ang = ((((GM.f_arctan2((-l_dY), l_dX)) + (GM.f_degtorad(90.0)))) / 2.0)
+				if ((not GM.eq(l_ang, (3.141592653589793 / 2.0)))):
+					speed = (l_dX / (((GM.f_cos(l_ang)) * (GM.f_sqrt(((2.0 * (GM.add(l_dY, ((GM.f_tan(l_ang)) * l_dX)))) / GM.G["grav"]))))))
+					direction = (GM.f_radtodeg(l_ang))
+					hspeed = hspeed + ((GM.vb(7.0, "hspeed") - 2.0) + (GM.f_random(4.0)))
+					vspeed = vspeed + ((GM.vb(7.0, "vspeed") - 2.0) + (GM.f_random(4.0)))
+					break
+			if (((GM.f_distance_to_object(self, 7.0)) > 200.0)):
+				if ((absf(v_go - 1.0) < 0.00001)):
+					if ((GM.vb(7.0, "x") > x)):
+						(GM.f_motion_add(self, 0.0, (1.0 + (GM.f_random(10.0)))))
+					else:
+						(GM.f_motion_add(self, 180.0, (1.0 + (GM.f_random(10.0)))))
+					alarm[int(0.0)] = 15.0
+					v_go = 0.0
+			if (((((absf(v_poom - 2.0) < 0.00001) and (x > (GM.view_xview[0] + 100.0))) and (x < (GM.view_xview[0] + 660.0))) and (GM.vb(7.0, "y") < y))):
+				(GM.f_sound_play(201.0))
+				var l_iii = 0.0
+				var l_dX = 0.0
+				var l_dY = 0.0
+				var l_ang = 0.0
+				l_dX = (GM.vb(7.0, "x") - x)
+				l_dY = (GM.vb(7.0, "y") - y)
+				l_ang = ((((GM.f_arctan2((-l_dY), l_dX)) + (GM.f_degtorad(90.0)))) / 2.0)
+				if ((not GM.eq(l_ang, (3.141592653589793 / 2.0)))):
+					speed = (l_dX / (((GM.f_cos(l_ang)) * (GM.f_sqrt(((2.0 * (GM.add(l_dY, ((GM.f_tan(l_ang)) * l_dX)))) / GM.G["grav"]))))))
+					direction = (GM.f_radtodeg(l_ang))
+					hspeed = hspeed + GM.vb(7.0, "hspeed")
+					vspeed = vspeed + GM.vb(7.0, "vspeed")
+		else:
+			friction = 0.0
+		if ((vspeed < (-20.0))):
+			vspeed = (-20.0)
+		if ((hspeed > 15.0)):
+			hspeed = 15.0
+		if ((hspeed < (-15.0))):
+			hspeed = (-15.0)
 func ev_col_656():
 	if ((absf(GM.vget(self.other, "v_hitcop") - 0.0) < 0.00001)):
 		v_wowza = (GM.f_instance_create(x, y, 715.0))

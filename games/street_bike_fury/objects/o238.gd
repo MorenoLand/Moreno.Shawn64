@@ -5,7 +5,7 @@ func ev_create():
 	(GM.f_sound_play(30.0))
 	(GM.f_sound_play(70.0))
 	GM.G["flipmeter"] = 0.0
-	for _r98 in range(int((10.0))):
+	for _r104 in range(int((10.0))):
 		(GM.f_instance_create(GM.vb(0.0, "x"), GM.vb(0.0, "y"), 239.0))
 	(GM.f_instance_create(x, y, 217.0))
 func ev_destroy():

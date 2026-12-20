@@ -4,11 +4,11 @@ func ev_alarm_0():
 func ev_col_40():
 	if (((absf((GM.f_instance_number(40.0)) - 1.0) < 0.00001))):
 		GM.lives = GM.lives + (-1.0)
-		for _w83 in GM.with_list((self.other), self):
-			if _w83._dead:
+		for _w88 in GM.with_list((self.other), self):
+			if _w88._dead:
 				continue
-			_w83.other = self
-			(GM.f_instance_destroy(_w83))
+			_w88.other = self
+			(GM.f_instance_destroy(_w88))
 		if (((GM.lives > 0.0))):
 			alarm[int(0.0)] = 50.0
 		else:
@@ -16,8 +16,8 @@ func ev_col_40():
 				GM.G["zzhigh"] = GM.score
 			(GM.f_room_goto(1.0))
 	else:
-		for _w84 in GM.with_list((self.other), self):
-			if _w84._dead:
+		for _w89 in GM.with_list((self.other), self):
+			if _w89._dead:
 				continue
-			_w84.other = self
-			(GM.f_instance_destroy(_w84))
+			_w89.other = self
+			(GM.f_instance_destroy(_w89))

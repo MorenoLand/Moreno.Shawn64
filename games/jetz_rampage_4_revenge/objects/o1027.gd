@@ -9,9 +9,9 @@ func ev_create():
 	alarm[int(0.0)] = (5.0 + (GM.f_random(5.0)))
 func ev_alarm_0():
 	v_wee = (GM.f_instance_create(x, y, 655.0))
-	for _w683 in GM.with_list((v_wee), self):
-		if _w683._dead:
+	for _w712 in GM.with_list((v_wee), self):
+		if _w712._dead:
 			continue
-		_w683.other = self
-		_w683.ev_user(0.0)
+		_w712.other = self
+		_w712.ev_user(0.0)
 	(GM.f_instance_destroy(self))

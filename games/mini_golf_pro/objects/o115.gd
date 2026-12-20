@@ -22,7 +22,7 @@ func ev_step():
 	if ((vspeed > 0.0)):
 		vspeed = vspeed - 0.2
 func ev_other_10():
-	for _r12 in range(int((100.0))):
+	for _r34 in range(int((100.0))):
 		(GM.f_instance_create(((x - 6.0) + (GM.f_random(5.0))), ((y - 6.0) + (GM.f_random(5.0))), 118.0))
 func ev_other_0():
 	if ((absf(v_implayer - 1.0) < 0.00001)):

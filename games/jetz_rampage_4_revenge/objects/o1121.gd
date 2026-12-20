@@ -9,31 +9,31 @@ func ev_step():
 		if (((GM.f_instance_number(1098.0)) > 0.0)):
 			GM.G["j4var11"] = GM.G["j4var11"] + 400.0
 			(GM.f_sound_play(224.0))
-			for _w768 in GM.with_list((1098.0), self):
-				if _w768._dead:
+			for _w802 in GM.with_list((1098.0), self):
+				if _w802._dead:
 					continue
-				_w768.other = self
-				(GM.f_instance_destroy(_w768))
-			for _w769 in GM.with_list((680.0), self):
-				if _w769._dead:
+				_w802.other = self
+				(GM.f_instance_destroy(_w802))
+			for _w803 in GM.with_list((680.0), self):
+				if _w803._dead:
 					continue
-				_w769.other = self
-				_w769.ev_user(0.0)
+				_w803.other = self
+				_w803.ev_user(0.0)
 			(GM.f_instance_destroy(self))
 		if (((GM.f_instance_number(1097.0)) > 0.0)):
 			GM.G["j4var11"] = GM.G["j4var11"] + 300.0
 			(GM.f_sound_play(224.0))
-			for _w770 in GM.with_list((1097.0), self):
-				if _w770._dead:
+			for _w804 in GM.with_list((1097.0), self):
+				if _w804._dead:
 					continue
-				_w770.other = self
-				(GM.f_instance_create(_w770.x, _w770.y, 1098.0))
-				(GM.f_instance_destroy(_w770))
-			for _w771 in GM.with_list((680.0), self):
-				if _w771._dead:
+				_w804.other = self
+				(GM.f_instance_create(_w804.x, _w804.y, 1098.0))
+				(GM.f_instance_destroy(_w804))
+			for _w805 in GM.with_list((680.0), self):
+				if _w805._dead:
 					continue
-				_w771.other = self
-				_w771.ev_user(0.0)
+				_w805.other = self
+				_w805.ev_user(0.0)
 			(GM.f_instance_destroy(self))
 	GM.G["warning"] = v_holdit
 func ev_draw():

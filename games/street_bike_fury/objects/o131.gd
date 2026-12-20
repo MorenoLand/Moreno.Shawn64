@@ -15,21 +15,21 @@ func ev_step():
 		v_mouseonme = 0.0
 func ev_mouse_53():
 	if ((GM.eq(v_set, 0.3))):
-		for _w145 in GM.with_list((127.0), self):
-			if _w145._dead:
+		for _w153 in GM.with_list((127.0), self):
+			if _w153._dead:
 				continue
-			_w145.other = self
-			(GM.f_instance_destroy(_w145))
-		for _w146 in GM.with_list((128.0), self):
-			if _w146._dead:
+			_w153.other = self
+			(GM.f_instance_destroy(_w153))
+		for _w154 in GM.with_list((128.0), self):
+			if _w154._dead:
 				continue
-			_w146.other = self
-			(GM.f_instance_destroy(_w146))
-		for _w147 in GM.with_list((132.0), self):
-			if _w147._dead:
+			_w154.other = self
+			(GM.f_instance_destroy(_w154))
+		for _w155 in GM.with_list((132.0), self):
+			if _w155._dead:
 				continue
-			_w147.other = self
-			(GM.f_instance_destroy(_w147))
+			_w155.other = self
+			(GM.f_instance_destroy(_w155))
 		(GM.f_instance_create(x, y, 301.0))
 		(GM.f_sound_play(16.0))
 		(GM.f_instance_destroy(self))

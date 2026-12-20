@@ -4,11 +4,11 @@ func ev_create():
 	v_shadowon = 0.0
 func ev_alarm_0():
 	v_shadowon = 0.0
-	for _w14 in GM.with_list((137.0), self):
-		if _w14._dead:
+	for _w40 in GM.with_list((137.0), self):
+		if _w40._dead:
 			continue
-		_w14.other = self
-		(GM.f_instance_destroy(_w14))
+		_w40.other = self
+		(GM.f_instance_destroy(_w40))
 	(GM.f_sound_stop(7.0))
 func ev_col_0():
 	v_shadowon = 1.0

@@ -16,10 +16,10 @@ func ev_other_7():
 			else:
 				(GM.f_instance_create(((GM.vb(7.0, "x") - 450.0) - (GM.f_random(400.0))), 480.0, 113.0))
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 134.0))
-	for _r140 in range(int((20.0))):
+	for _r153 in range(int((20.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-	for _r141 in range(int((3.0))):
+	for _r154 in range(int((3.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
-	for _r142 in range(int((20.0))):
+	for _r155 in range(int((20.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 	(GM.f_instance_destroy(self))

@@ -10,15 +10,15 @@ func ev_create():
 func ev_col_531():
 	pass
 func ev_other_10():
-	for _w886 in GM.with_list((7.0), self):
-		if _w886._dead:
+	for _w920 in GM.with_list((7.0), self):
+		if _w920._dead:
 			continue
-		_w886.other = self
-		(GM.f_motion_add(_w886, (GM.f_random(360.0)), 0.4))
-	for _r887 in range(int((10.0))):
+		_w920.other = self
+		(GM.f_motion_add(_w920, (GM.f_random(360.0)), 0.4))
+	for _r921 in range(int((10.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
-	for _r888 in range(int((5.0))):
+	for _r922 in range(int((5.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 599.0))
-	for _r889 in range(int((3.0))):
+	for _r923 in range(int((3.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 490.0))
 	(GM.f_instance_destroy(self))

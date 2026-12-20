@@ -1,5 +1,4 @@
 extends "res://games/holiday_hunting/scripts.gd"
-var v_image_single = 0.0
 var v_weee = 0.0
 var v_who = 0.0
 var v_whoo = 0.0
@@ -53,19 +52,19 @@ func ev_mouse_4():
 			GM.vsetb(v_who, "vspeed", GM.vb(v_who, "vspeed") + vspeed)
 		if ((GM.G["combotime"] > 0.0)):
 			GM.G["combototal"] = GM.G["combototal"] + 1.0
-		if ((absf(v_image_single - 0.0) < 0.00001)):
+		if ((absf(image_single - 0.0) < 0.00001)):
 			(GM.f_sound_volume(9.0, 1.0))
 			(GM.f_sound_volume(11.0, 1.0))
 			(GM.f_sound_volume(12.0, 1.0))
 			(GM.f_sound_volume(13.0, 1.0))
 			GM.G["currentscore"] = GM.G["currentscore"] + 100.0
-		if ((absf(v_image_single - 1.0) < 0.00001)):
+		if ((absf(image_single - 1.0) < 0.00001)):
 			(GM.f_sound_volume(9.0, 0.9))
 			(GM.f_sound_volume(11.0, 0.9))
 			(GM.f_sound_volume(12.0, 0.9))
 			(GM.f_sound_volume(13.0, 0.9))
 			GM.G["currentscore"] = GM.G["currentscore"] + 200.0
-		if ((absf(v_image_single - 2.0) < 0.00001)):
+		if ((absf(image_single - 2.0) < 0.00001)):
 			(GM.f_sound_volume(9.0, 0.8))
 			(GM.f_sound_volume(11.0, 0.8))
 			(GM.f_sound_volume(12.0, 0.8))
@@ -87,7 +86,7 @@ func ev_other_7():
 		v_weee = (GM.f_instance_create((x + (sprite_width / 2.0)), (y + sprite_height), 33.0))
 		GM.vsetb(v_weee, "hspeed", GM.vb(v_weee, "hspeed") + hspeed)
 		GM.vsetb(v_weee, "vspeed", GM.vb(v_weee, "vspeed") + vspeed)
-	v_image_single = (image_number - 1.0)
+	image_single = (image_number - 1.0)
 func ev_other_0():
 	if (((x > GM.room_width))):
 		(GM.f_instance_destroy(self))

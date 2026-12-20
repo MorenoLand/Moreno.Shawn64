@@ -6,36 +6,36 @@ func ev_step():
 	if ((v_targethit > 5.0)):
 		GM.G["j4var11"] = GM.G["j4var11"] + 200.0
 		(GM.f_sound_play(224.0))
-		for _w469 in GM.with_list((796.0), self):
-			if _w469._dead:
+		for _w498 in GM.with_list((796.0), self):
+			if _w498._dead:
 				continue
-			_w469.other = self
-			(GM.f_instance_destroy(_w469))
-		for _w470 in GM.with_list((680.0), self):
-			if _w470._dead:
+			_w498.other = self
+			(GM.f_instance_destroy(_w498))
+		for _w499 in GM.with_list((680.0), self):
+			if _w499._dead:
 				continue
-			_w470.other = self
-			(GM.f_instance_destroy(_w470))
-		for _w471 in GM.with_list((798.0), self):
-			if _w471._dead:
+			_w499.other = self
+			(GM.f_instance_destroy(_w499))
+		for _w500 in GM.with_list((798.0), self):
+			if _w500._dead:
 				continue
-			_w471.other = self
-			(GM.f_instance_destroy(_w471))
-		for _w472 in GM.with_list((800.0), self):
-			if _w472._dead:
+			_w500.other = self
+			(GM.f_instance_destroy(_w500))
+		for _w501 in GM.with_list((800.0), self):
+			if _w501._dead:
 				continue
-			_w472.other = self
-			(GM.f_instance_destroy(_w472))
-		for _w473 in GM.with_list((801.0), self):
-			if _w473._dead:
+			_w501.other = self
+			(GM.f_instance_destroy(_w501))
+		for _w502 in GM.with_list((801.0), self):
+			if _w502._dead:
 				continue
-			_w473.other = self
-			(GM.f_instance_destroy(_w473))
-		for _w474 in GM.with_list((794.0), self):
-			if _w474._dead:
+			_w502.other = self
+			(GM.f_instance_destroy(_w502))
+		for _w503 in GM.with_list((794.0), self):
+			if _w503._dead:
 				continue
-			_w474.other = self
-			(GM.f_instance_destroy(_w474))
+			_w503.other = self
+			(GM.f_instance_destroy(_w503))
 		(GM.f_instance_destroy(self))
 func ev_draw():
 	(GM.f_action_draw_font("Times New Roman", 36.0, 0.0, 0.0))

@@ -30,23 +30,23 @@ func ev_step():
 		else:
 			v_blab = 0.0
 func ev_col_1195():
-	for _r144 in range(int((50.0))):
+	for _r156 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1181.0))
 	(GM.f_instance_create(0.0, 0.0, 1173.0))
 	(GM.f_instance_destroy(self))
 func ev_col_1187():
-	for _r145 in range(int((50.0))):
+	for _r157 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1181.0))
 	(GM.f_instance_create(0.0, 0.0, 1173.0))
 	(GM.f_instance_destroy(self))
 func ev_col_1186():
 	(GM.f_sound_play(341.0))
-	for _r146 in range(int((50.0))):
+	for _r158 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1181.0))
 	(GM.f_instance_create(0.0, 0.0, 1173.0))
 	(GM.f_instance_destroy(self))
 func ev_col_1175():
-	for _r147 in range(int((50.0))):
+	for _r159 in range(int((50.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1181.0))
 	(GM.f_instance_create(0.0, 0.0, 1173.0))
 	(GM.f_instance_destroy(self))
@@ -55,7 +55,7 @@ func ev_col_1137():
 	if ((GM.eq(v_blah, 0.0))):
 		vspeed = 0.0
 	else:
-		for _r148 in range(int((50.0))):
+		for _r160 in range(int((50.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 1181.0))
 		(GM.f_instance_create(0.0, 0.0, 1173.0))
 		(GM.f_instance_destroy(self))
@@ -70,7 +70,7 @@ func ev_key_39():
 func ev_key_38():
 	if (speed < 15.0):
 		speed = speed + 0.2
-	for _r149 in range(int((10.0))):
+	for _r161 in range(int((10.0))):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 1169.0))
 	if (((absf((GM.f_instance_number(1172.0)) - 0.0) < 0.00001))):
 		(GM.f_instance_create(0.0, 0.0, 1172.0))

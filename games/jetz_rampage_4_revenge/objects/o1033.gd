@@ -13,18 +13,18 @@ func ev_alarm_1():
 func ev_col_770():
 	if (((GM.f_instance_number(1040.0)) > 0.0)):
 		if ((GM.vb(self.other, "speed") < 2.0)):
-			for _w688 in GM.with_list((self.other), self):
-				if _w688._dead:
+			for _w717 in GM.with_list((self.other), self):
+				if _w717._dead:
 					continue
-				_w688.other = self
-				(GM.f_instance_destroy(_w688))
+				_w717.other = self
+				(GM.f_instance_destroy(_w717))
 			GM.G["j4var11"] = GM.G["j4var11"] + 300.0
 			(GM.f_sound_play(224.0))
-			for _w689 in GM.with_list((680.0), self):
-				if _w689._dead:
+			for _w718 in GM.with_list((680.0), self):
+				if _w718._dead:
 					continue
-				_w689.other = self
-				_w689.ev_user(0.0)
+				_w718.other = self
+				_w718.ev_user(0.0)
 			(GM.f_instance_create(x, y, 1034.0))
 			(GM.f_instance_destroy(self))
 func ev_col_7():

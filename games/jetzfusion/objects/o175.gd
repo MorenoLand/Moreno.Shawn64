@@ -1,35 +1,35 @@
 extends "res://games/jetzfusion/scripts.gd"
 func ev_create():
-	for _w225 in GM.with_list((113.0), self):
-		if _w225._dead:
+	for _w239 in GM.with_list((113.0), self):
+		if _w239._dead:
 			continue
-		_w225.other = self
-		(GM.f_instance_create(_w225.x, 0.0, 114.0))
-		(GM.f_instance_destroy(_w225))
-	for _w226 in GM.with_list((118.0), self):
-		if _w226._dead:
+		_w239.other = self
+		(GM.f_instance_create(_w239.x, 0.0, 114.0))
+		(GM.f_instance_destroy(_w239))
+	for _w240 in GM.with_list((118.0), self):
+		if _w240._dead:
 			continue
-		_w226.other = self
-		(GM.f_instance_create(_w226.x, 0.0, 114.0))
-		(GM.f_instance_destroy(_w226))
-	for _w227 in GM.with_list((129.0), self):
-		if _w227._dead:
+		_w240.other = self
+		(GM.f_instance_create(_w240.x, 0.0, 114.0))
+		(GM.f_instance_destroy(_w240))
+	for _w241 in GM.with_list((129.0), self):
+		if _w241._dead:
 			continue
-		_w227.other = self
-		(GM.f_instance_create(_w227.x, 0.0, 114.0))
-		(GM.f_instance_destroy(_w227))
-	for _w228 in GM.with_list((120.0), self):
-		if _w228._dead:
+		_w241.other = self
+		(GM.f_instance_create(_w241.x, 0.0, 114.0))
+		(GM.f_instance_destroy(_w241))
+	for _w242 in GM.with_list((120.0), self):
+		if _w242._dead:
 			continue
-		_w228.other = self
-		(GM.f_instance_create(_w228.x, 0.0, 114.0))
-		(GM.f_instance_destroy(_w228))
-	for _w229 in GM.with_list((127.0), self):
-		if _w229._dead:
+		_w242.other = self
+		(GM.f_instance_create(_w242.x, 0.0, 114.0))
+		(GM.f_instance_destroy(_w242))
+	for _w243 in GM.with_list((127.0), self):
+		if _w243._dead:
 			continue
-		_w229.other = self
-		(GM.f_instance_create(_w229.x, 0.0, 114.0))
-		(GM.f_instance_destroy(_w229))
+		_w243.other = self
+		(GM.f_instance_create(_w243.x, 0.0, 114.0))
+		(GM.f_instance_destroy(_w243))
 	(GM.f_sound_loop(38.0))
 func ev_step():
 	if ((((GM.f_random(15.0)) < 1.0))):

@@ -93,7 +93,7 @@ func ev_step():
 			(self.script_dosound(v_Chainsawwav))
 		if ((((GM.view_xview[0] - sprite_width) < x))):
 			if ((((GM.view_xview[0] + 800.0) > x))):
-				for _r480 in range(int((3.0))):
+				for _r501 in range(int((3.0))):
 					(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 18.0))
 		if ((((GM.f_random(15.0)) < 1.0))):
 			if ((hspeed > 0.0)):
@@ -108,7 +108,7 @@ func ev_step():
 				(GM.f_instance_create((x + 23.0), (y + 21.0), 258.0))
 		if ((((GM.f_random(75.0)) < 1.0))):
 			(GM.f_sound_play(46.0))
-			for _r481 in range(int(((10.0 + (GM.f_random(10.0)))))):
+			for _r502 in range(int(((10.0 + (GM.f_random(10.0)))))):
 				if (((hspeed > 0.0) and (GM.vb(7.0, "x") > x))):
 					(GM.f_instance_create((x + 45.0), (y + 30.0), 342.0))
 				else:
@@ -119,18 +119,18 @@ func ev_col_345():
 	(GM.f_instance_destroy(self))
 func ev_col_250():
 	if (((absf(v_dienow - 1.0) < 0.00001))):
-		for _r482 in range(int((10.0))):
+		for _r503 in range(int((10.0))):
 			(GM.f_instance_create(((x + (-8.0)) + (GM.f_random(sprite_width))), ((y + (-8.0)) + (GM.f_random(sprite_height))), 23.0))
-		for _w483 in GM.with_list((250.0), self):
-			if _w483._dead:
+		for _w504 in GM.with_list((250.0), self):
+			if _w504._dead:
 				continue
-			_w483.other = self
-			(GM.f_instance_create((_w483.x + 0.0), (_w483.y + 0.0), 256.0))
-		for _w484 in GM.with_list((self.other), self):
-			if _w484._dead:
+			_w504.other = self
+			(GM.f_instance_create((_w504.x + 0.0), (_w504.y + 0.0), 256.0))
+		for _w505 in GM.with_list((self.other), self):
+			if _w505._dead:
 				continue
-			_w484.other = self
-			(GM.f_instance_destroy(_w484))
+			_w505.other = self
+			(GM.f_instance_destroy(_w505))
 		(GM.f_instance_destroy(self))
 func ev_col_166():
 	if (((absf(v_dienow - 0.0) < 0.00001))):
@@ -140,11 +140,11 @@ func ev_col_166():
 		if (((v_mypower < 1.0))):
 			if (((absf(GM.G["photoncannon"] - 0.0) < 0.00001))):
 				(GM.f_instance_create((x + 0.0), (y + 0.0), 412.0))
-			for _r485 in range(int((3.0))):
+			for _r506 in range(int((3.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
-			for _r486 in range(int((15.0))):
+			for _r507 in range(int((15.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-			for _r487 in range(int((25.0))):
+			for _r508 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 			(GM.f_instance_create(((GM.room_width / 2.0) - 20.0), 0.0, 345.0))
 			(GM.f_sound_play(36.0))
@@ -157,11 +157,11 @@ func ev_col_53():
 		if (((v_mypower < 1.0))):
 			if (((absf(GM.G["photoncannon"] - 0.0) < 0.00001))):
 				(GM.f_instance_create((x + 0.0), (y + 0.0), 412.0))
-			for _r488 in range(int((3.0))):
+			for _r509 in range(int((3.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
-			for _r489 in range(int((15.0))):
+			for _r510 in range(int((15.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-			for _r490 in range(int((25.0))):
+			for _r511 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 			(GM.f_instance_create(((GM.room_width / 2.0) - 20.0), 0.0, 345.0))
 			(GM.f_sound_play(36.0))
@@ -174,11 +174,11 @@ func ev_col_14():
 		if (((v_mypower < 1.0))):
 			if (((absf(GM.G["photoncannon"] - 0.0) < 0.00001))):
 				(GM.f_instance_create((x + 0.0), (y + 0.0), 412.0))
-			for _r491 in range(int((3.0))):
+			for _r512 in range(int((3.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 15.0))
-			for _r492 in range(int((15.0))):
+			for _r513 in range(int((15.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 47.0))
-			for _r493 in range(int((25.0))):
+			for _r514 in range(int((25.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 27.0))
 			(GM.f_instance_create(((GM.room_width / 2.0) - 20.0), 0.0, 345.0))
 			(GM.f_sound_play(36.0))

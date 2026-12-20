@@ -5,11 +5,11 @@ func ev_create():
 	v_countdown = 4.0
 func ev_alarm_3():
 	(GM.f_sound_play(61.0))
-	for _w27 in GM.with_list((0.0), self):
-		if _w27._dead:
+	for _w31 in GM.with_list((0.0), self):
+		if _w31._dead:
 			continue
-		_w27.other = self
-		GM.vset(_w27, "v_start", 1.0)
+		_w31.other = self
+		GM.vset(_w31, "v_start", 1.0)
 	(GM.f_instance_destroy(self))
 func ev_alarm_2():
 	(GM.f_sound_play(7.0))

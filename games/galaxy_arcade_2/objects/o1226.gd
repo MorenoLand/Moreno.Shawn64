@@ -25,17 +25,17 @@ func ev_step():
 	if (((x > GM.room_width))):
 		x = xstart
 		y = ystart
-	for _r190 in range(int((10.0))):
+	for _r202 in range(int((10.0))):
 		(GM.f_instance_create((x + 30.0), (y + 35.0), 1240.0))
 	if (((speed > 20.0))):
 		speed = 19.9
 	if (not ((((GM.f_keyboard_check(37.0)))) >= 0.5)):
 		if (not ((((GM.f_keyboard_check(39.0)))) >= 0.5)):
-			for _w191 in GM.with_list((1229.0), self):
-				if _w191._dead:
+			for _w203 in GM.with_list((1229.0), self):
+				if _w203._dead:
 					continue
-				_w191.other = self
-				(GM.f_instance_destroy(_w191))
+				_w203.other = self
+				(GM.f_instance_destroy(_w203))
 	v_woopy = direction
 	if ((((GM.f_random(50.0)) < 1.0))):
 		(GM.f_instance_create((800.0 + GM.view_xview[int(0.0)]), (GM.f_random(477.0)), 1235.0))
@@ -45,10 +45,10 @@ func ev_step():
 		(GM.f_instance_create((900.0 + GM.view_xview[int(0.0)]), (GM.f_random(518.0)), 1238.0))
 func ev_col_1237():
 	if (((absf(v_invis - 0.0) < 0.00001))):
-		for _w192 in GM.with_list((1241.0), self):
-			if _w192._dead:
+		for _w204 in GM.with_list((1241.0), self):
+			if _w204._dead:
 				continue
-			_w192.other = self
+			_w204.other = self
 			GM.health = GM.health + (-20.0)
 		(GM.f_sound_play(360.0))
 		if ((((GM.f_random(2.0)) < 1.0))):
@@ -61,11 +61,11 @@ func ev_col_1235():
 	v_invis = 0.0
 	(GM.f_motion_add(self, 90.0, 3.5))
 func ev_col_1232():
-	for _w193 in GM.with_list((1229.0), self):
-		if _w193._dead:
+	for _w205 in GM.with_list((1229.0), self):
+		if _w205._dead:
 			continue
-		_w193.other = self
-		(GM.f_instance_destroy(_w193))
+		_w205.other = self
+		(GM.f_instance_destroy(_w205))
 	(GM.f_instance_create((x + 0.0), (y + 59.0), 1230.0))
 	v_woopy = direction
 	v_wow = 0.0
@@ -80,14 +80,14 @@ func ev_key_39():
 		direction = direction - ((360.0 / image_number) / 2.0)
 	else:
 		direction = (360.0 - (360.0 / image_number))
-	for _r194 in range(int((5.0))):
+	for _r206 in range(int((5.0))):
 		(GM.f_instance_create((x + 30.0), (y + 30.0), 1228.0))
 	if (((absf((GM.f_instance_number(1229.0)) - 0.0) < 0.00001))):
 		(GM.f_instance_create(0.0, 0.0, 1229.0))
 func ev_key_37():
 	if (((absf((GM.f_instance_number(1229.0)) - 0.0) < 0.00001))):
 		(GM.f_instance_create(0.0, 0.0, 1229.0))
-	for _r195 in range(int((5.0))):
+	for _r207 in range(int((5.0))):
 		(GM.f_instance_create((x + 30.0), (y + 30.0), 1227.0))
 	direction = direction + ((360.0 / image_number) / 2.0)
 func ev_draw():

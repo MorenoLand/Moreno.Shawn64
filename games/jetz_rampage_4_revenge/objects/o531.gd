@@ -220,21 +220,21 @@ func ev_col_1086():
 		v_mypower = v_mypower - 5.0
 		self.ev_user(0.0)
 		self.ev_user(1.0)
-		for _w102 in GM.with_list((self.other), self):
-			if _w102._dead:
+		for _w119 in GM.with_list((self.other), self):
+			if _w119._dead:
 				continue
-			_w102.other = self
-			_w102.ev_user(0.0)
+			_w119.other = self
+			_w119.ev_user(0.0)
 func ev_col_1010():
 	if ((y > 1000.0)):
 		v_mypower = v_mypower - 5.0
 		self.ev_user(0.0)
 		self.ev_user(1.0)
-		for _w103 in GM.with_list((self.other), self):
-			if _w103._dead:
+		for _w120 in GM.with_list((self.other), self):
+			if _w120._dead:
 				continue
-			_w103.other = self
-			_w103.ev_user(0.0)
+			_w120.other = self
+			_w120.ev_user(0.0)
 func ev_col_976():
 	if ((absf((GM.f_instance_number(977.0)) - 0.0) < 0.00001)):
 		(self.script_personscream())
@@ -263,11 +263,11 @@ func ev_col_791():
 		(GM.f_sound_play(190.0))
 		self.ev_user(0.0)
 		self.ev_user(1.0)
-		for _w104 in GM.with_list((self.other), self):
-			if _w104._dead:
+		for _w121 in GM.with_list((self.other), self):
+			if _w121._dead:
 				continue
-			_w104.other = self
-			_w104.ev_user(0.0)
+			_w121.other = self
+			_w121.ev_user(0.0)
 func ev_col_772():
 	if (((absf(v_onfire - 0.0) < 0.00001) and (absf(v_onelectric - 0.0) < 0.00001))):
 		if (((x + (sprite_width / 2.0)) > (GM.vb(self.other, "x") + (GM.vb(self.other, "sprite_width") / 2.0)))):
@@ -347,11 +347,11 @@ func ev_col_770():
 		self.ev_user(1.0)
 func ev_col_717():
 	self.ev_user(4.0)
-	for _w105 in GM.with_list((self.other), self):
-		if _w105._dead:
+	for _w122 in GM.with_list((self.other), self):
+		if _w122._dead:
 			continue
-		_w105.other = self
-		(GM.f_instance_destroy(_w105))
+		_w122.other = self
+		(GM.f_instance_destroy(_w122))
 func ev_col_656():
 	if (((absf(v_onfire - 0.0) < 0.00001))):
 		if ((((GM.f_instance_number(660.0)) < 3.0))):
@@ -374,17 +374,17 @@ func ev_col_656():
 					(GM.f_sound_play(151.0))
 					(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 545.0))
 					(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 663.0))
-					for _r106 in range(int((20.0))):
+					for _r123 in range(int((20.0))):
 						v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 978.0))
 						GM.vsetb(v_wee, "direction", (40.0 + (GM.f_random(100.0))))
 						GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
 						GM.vsetb(v_wee, "depth", (depth - 1.0))
-					for _r107 in range(int((25.0))):
+					for _r124 in range(int((25.0))):
 						v_sett = (GM.f_instance_create((x + (GM.f_random((sprite_width - 2.0)))), (y + (GM.f_random(20.0))), 653.0))
 						GM.vsetb(v_sett, "direction", (20.0 + (GM.f_random(140.0))))
 						GM.vset(v_sett, "v_yyy", ((y + sprite_height) - 6.0))
 						GM.vsetb(v_sett, "depth", depth)
-					for _r108 in range(int((25.0))):
+					for _r125 in range(int((25.0))):
 						v_sett = (GM.f_instance_create((x + (GM.f_random((sprite_width - 2.0)))), (y + (GM.f_random(20.0))), 664.0))
 						v_fluh = GM.vget(self.other, "v_wooper")
 						GM.vsetb(v_sett, "direction", ((((GM.f_point_direction((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), GM.vb(v_fluh, "x"), GM.vb(v_fluh, "y"))) - 180.0) - 30.0) + (GM.f_random(60.0))))
@@ -492,11 +492,11 @@ func ev_col_592():
 		v_mypower = v_mypower - 5.0
 		self.ev_user(0.0)
 		self.ev_user(1.0)
-		for _w109 in GM.with_list((self.other), self):
-			if _w109._dead:
+		for _w126 in GM.with_list((self.other), self):
+			if _w126._dead:
 				continue
-			_w109.other = self
-			_w109.ev_user(0.0)
+			_w126.other = self
+			_w126.ev_user(0.0)
 func ev_col_545():
 	if (((absf(v_onfire - 0.0) < 0.00001) and (absf(v_onelectric - 0.0) < 0.00001))):
 		if (((GM.f_instance_number(7.0)) > 0.0)):
@@ -591,11 +591,11 @@ func ev_col_502():
 		self.ev_user(1.0)
 		if ((v_mypower < 1.0)):
 			self.ev_user(0.0)
-		for _w110 in GM.with_list((self.other), self):
-			if _w110._dead:
+		for _w127 in GM.with_list((self.other), self):
+			if _w127._dead:
 				continue
-			_w110.other = self
-			(GM.f_instance_destroy(_w110))
+			_w127.other = self
+			(GM.f_instance_destroy(_w127))
 func ev_col_494():
 	self.ev_user(3.0)
 func ev_col_491():
@@ -609,17 +609,17 @@ func ev_other_15():
 		speed = 6.0
 	(GM.f_instance_create(v_xxx, 1080.0, 546.0))
 	(GM.f_sound_play(190.0))
-	for _r111 in range(int((20.0))):
+	for _r128 in range(int((20.0))):
 		v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 664.0))
 		GM.vsetb(v_wee, "direction", (50.0 + (GM.f_random(80.0))))
 		GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
 		GM.vsetb(v_wee, "depth", (depth - 1.0))
-	for _r112 in range(int((10.0))):
+	for _r129 in range(int((10.0))):
 		v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 653.0))
 		GM.vsetb(v_wee, "direction", (50.0 + (GM.f_random(80.0))))
 		GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))
 		GM.vsetb(v_wee, "depth", (depth - 1.0))
-	for _r113 in range(int((10.0))):
+	for _r130 in range(int((10.0))):
 		v_wee = (GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 978.0))
 		GM.vsetb(v_wee, "direction", (40.0 + (GM.f_random(100.0))))
 		GM.vset(v_wee, "v_yyy", ((y + sprite_height) - 6.0))

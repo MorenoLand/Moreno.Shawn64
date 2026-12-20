@@ -33,7 +33,7 @@ func ev_step():
 	else:
 		GM.background_hspeed[int(1.0)] = 0.0
 		GM.background_hspeed[int(0.0)] = 0.0
-	for _r353 in range(int((5.0))):
+	for _r370 in range(int((5.0))):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 269.0))
 	if ((((absf((GM.f_keyboard_check(17.0)) - 1.0) < 0.00001) and ((GM.f_place_meeting(self, x, (y + 5.0), 45.0))) >= 0.5) and ((GM.f_keyboard_check(38.0))) >= 0.5)):
 		v_wheelie = 1.0

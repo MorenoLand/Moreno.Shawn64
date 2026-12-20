@@ -24,11 +24,11 @@ func ev_col_63():
 	if (((absf(sprite_index - 77.0) < 0.00001))):
 		sprite_index = 50.0
 		image_speed = 1.0
-	for _w79 in GM.with_list((self.other), self):
-		if _w79._dead:
+	for _w84 in GM.with_list((self.other), self):
+		if _w84._dead:
 			continue
-		_w79.other = self
-		(GM.f_instance_destroy(_w79))
+		_w84.other = self
+		(GM.f_instance_destroy(_w84))
 func ev_col_61():
 	(GM.f_sound_play(28.0))
 	if (((absf(sprite_index - 77.0) < 0.00001))):
@@ -37,11 +37,11 @@ func ev_col_61():
 	if (((absf(sprite_index - 50.0) < 0.00001))):
 		sprite_index = 77.0
 		image_speed = 1.0
-	for _w80 in GM.with_list((self.other), self):
-		if _w80._dead:
+	for _w85 in GM.with_list((self.other), self):
+		if _w85._dead:
 			continue
-		_w80.other = self
-		(GM.f_instance_destroy(_w80))
+		_w85.other = self
+		(GM.f_instance_destroy(_w85))
 func ev_col_40():
 	(GM.f_sound_play(21.0))
 	if ((GM.vb(self.other, "x") < x)):

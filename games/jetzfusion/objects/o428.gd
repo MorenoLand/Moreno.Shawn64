@@ -3,23 +3,23 @@ func ev_create():
 	v_grinded = 0.0
 func ev_step():
 	if (((v_grinded > 3.0))):
-		for _w671 in GM.with_list((419.0), self):
-			if _w671._dead:
+		for _w702 in GM.with_list((419.0), self):
+			if _w702._dead:
 				continue
-			_w671.other = self
+			_w702.other = self
 			(GM.f_instance_create(800.0, 91.0, 420.0))
-		for _w672 in GM.with_list((419.0), self):
-			if _w672._dead:
+		for _w703 in GM.with_list((419.0), self):
+			if _w703._dead:
 				continue
-			_w672.other = self
-			(GM.f_instance_destroy(_w672))
+			_w703.other = self
+			(GM.f_instance_destroy(_w703))
 		(GM.f_sound_play(48.0))
 		v_money = v_money + 100.0
-		for _w673 in GM.with_list((170.0), self):
-			if _w673._dead:
+		for _w704 in GM.with_list((170.0), self):
+			if _w704._dead:
 				continue
-			_w673.other = self
-			(GM.f_instance_destroy(_w673))
+			_w704.other = self
+			(GM.f_instance_destroy(_w704))
 		(GM.f_instance_destroy(self))
 func ev_draw():
 	(GM.f_action_draw_font("Dot-Matrix", 22.0, 0.0, 0.0))

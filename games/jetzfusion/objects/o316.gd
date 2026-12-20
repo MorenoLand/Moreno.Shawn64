@@ -6,7 +6,7 @@ func ev_create():
 	timeline_speed = 1.0
 	(GM.f_action_move(self, "000000010", 1.5, 0.0))
 	(GM.f_sound_play(55.0))
-	for _r440 in range(int((100.0))):
+	for _r459 in range(int((100.0))):
 		(GM.f_instance_create(0.0, 0.0, 88.0))
 func ev_step():
 	if (not ((((GM.f_sound_isplaying(55.0)))) >= 0.5)):

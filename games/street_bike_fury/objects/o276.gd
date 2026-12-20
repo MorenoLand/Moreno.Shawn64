@@ -8,7 +8,7 @@ func ev_create():
 	if (GM.eq(v_wee, 0.0)):
 		(GM.f_instance_destroy(self))
 func ev_col_278():
-	for _r127 in range(int((40.0))):
+	for _r135 in range(int((40.0))):
 		v_wee = (GM.f_instance_create(((x - 10.0) + (GM.f_random(20.0))), ((y - 20.0) + (GM.f_random(40.0))), 67.0))
 		GM.vsetb(v_wee, "direction", (GM.f_random(360.0)))
 		GM.vsetb(v_wee, "speed", (1.0 + (GM.f_random(4.0))))

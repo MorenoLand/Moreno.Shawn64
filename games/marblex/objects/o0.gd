@@ -2,7 +2,6 @@ extends "res://games/marblex/scripts.gd"
 var v_bdooropen = 0.0
 var v_billy = 0.0
 var v_hak = 0.0
-var v_open = 0.0
 func ev_create():
 	v_bdooropen = 0.0
 	v_hak = 1.0
@@ -172,95 +171,103 @@ func ev_col_5():
 	GM.lives = GM.lives + (-1.0)
 	(GM.f_instance_change(self, 6.0, 0.0))
 func ev_col_3():
-	if (((absf(v_open - 0.0) < 0.00001))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w21 in GM.with_list((self.other), self):
+		if _w21._dead:
+			continue
+		_w21.other = self
+		if not ((((absf(GM.vget(_w21, "v_open") - 0.0) < 0.00001)))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_move_bounce_solid(self, 0.0))
-		for _w21 in GM.with_list((77.0), self):
-			if _w21._dead:
-				continue
-			_w21.other = self
-			GM.vset(_w21, "v_ham", 2.0)
-		for _w22 in GM.with_list((72.0), self):
+		for _w22 in GM.with_list((77.0), self):
 			if _w22._dead:
 				continue
 			_w22.other = self
 			GM.vset(_w22, "v_ham", 2.0)
-		for _w23 in GM.with_list((28.0), self):
+		for _w23 in GM.with_list((72.0), self):
 			if _w23._dead:
 				continue
 			_w23.other = self
 			GM.vset(_w23, "v_ham", 2.0)
-		for _w24 in GM.with_list((8.0), self):
+		for _w24 in GM.with_list((28.0), self):
 			if _w24._dead:
 				continue
 			_w24.other = self
 			GM.vset(_w24, "v_ham", 2.0)
-		for _w25 in GM.with_list((37.0), self):
+		for _w25 in GM.with_list((8.0), self):
 			if _w25._dead:
 				continue
 			_w25.other = self
 			GM.vset(_w25, "v_ham", 2.0)
-		for _w26 in GM.with_list((47.0), self):
+		for _w26 in GM.with_list((37.0), self):
 			if _w26._dead:
 				continue
 			_w26.other = self
 			GM.vset(_w26, "v_ham", 2.0)
-		for _w27 in GM.with_list((54.0), self):
+		for _w27 in GM.with_list((47.0), self):
 			if _w27._dead:
 				continue
 			_w27.other = self
 			GM.vset(_w27, "v_ham", 2.0)
-		for _w28 in GM.with_list((56.0), self):
+		for _w28 in GM.with_list((54.0), self):
 			if _w28._dead:
 				continue
 			_w28.other = self
 			GM.vset(_w28, "v_ham", 2.0)
-		for _w29 in GM.with_list((8.0), self):
+		for _w29 in GM.with_list((56.0), self):
 			if _w29._dead:
 				continue
 			_w29.other = self
-			_w29.alarm[int(0.0)] = 50.0
-		for _w30 in GM.with_list((28.0), self):
+			GM.vset(_w29, "v_ham", 2.0)
+		for _w30 in GM.with_list((8.0), self):
 			if _w30._dead:
 				continue
 			_w30.other = self
 			_w30.alarm[int(0.0)] = 50.0
-		for _w31 in GM.with_list((37.0), self):
+		for _w31 in GM.with_list((28.0), self):
 			if _w31._dead:
 				continue
 			_w31.other = self
 			_w31.alarm[int(0.0)] = 50.0
-		for _w32 in GM.with_list((47.0), self):
+		for _w32 in GM.with_list((37.0), self):
 			if _w32._dead:
 				continue
 			_w32.other = self
 			_w32.alarm[int(0.0)] = 50.0
-		for _w33 in GM.with_list((56.0), self):
+		for _w33 in GM.with_list((47.0), self):
 			if _w33._dead:
 				continue
 			_w33.other = self
 			_w33.alarm[int(0.0)] = 50.0
-		for _w34 in GM.with_list((72.0), self):
+		for _w34 in GM.with_list((56.0), self):
 			if _w34._dead:
 				continue
 			_w34.other = self
 			_w34.alarm[int(0.0)] = 50.0
-		for _w35 in GM.with_list((54.0), self):
+		for _w35 in GM.with_list((72.0), self):
 			if _w35._dead:
 				continue
 			_w35.other = self
 			_w35.alarm[int(0.0)] = 50.0
-		for _w36 in GM.with_list((77.0), self):
+		for _w36 in GM.with_list((54.0), self):
 			if _w36._dead:
 				continue
 			_w36.other = self
 			_w36.alarm[int(0.0)] = 50.0
-	else:
-		(GM.f_sound_play(3.0))
-		for _w37 in GM.with_list((self.other), self):
+		for _w37 in GM.with_list((77.0), self):
 			if _w37._dead:
 				continue
 			_w37.other = self
-			(GM.f_instance_destroy(_w37))
+			_w37.alarm[int(0.0)] = 50.0
+	else:
+		(GM.f_sound_play(3.0))
+		for _w38 in GM.with_list((self.other), self):
+			if _w38._dead:
+				continue
+			_w38.other = self
+			(GM.f_instance_destroy(_w38))
 func ev_col_1():
 	(GM.f_sound_play(1.0))
 	(GM.f_move_bounce_solid(self, 0.0))

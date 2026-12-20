@@ -20,14 +20,30 @@ func ev_col_362():
 	(GM.f_instance_create((x + (-150.0)), (y + (-150.0)), 59.0))
 	self.ev_user(0.0)
 func ev_col_356():
-	if (((absf(v_alive - 1.0) < 0.00001))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w715 in GM.with_list((self.other), self):
+		if _w715._dead:
+			continue
+		_w715.other = self
+		if not ((((absf(GM.vget(_w715, "v_alive") - 1.0) < 0.00001)))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_instance_create((x + (-150.0)), (y + (-150.0)), 59.0))
 		self.ev_user(0.0)
 func ev_col_338():
 	(GM.f_instance_create((x + (-150.0)), (y + (-150.0)), 59.0))
 	self.ev_user(0.0)
 func ev_col_330():
-	if (not (((absf(image_single - 4.0) < 0.00001)))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w716 in GM.with_list((self.other), self):
+		if _w716._dead:
+			continue
+		_w716.other = self
+		if not ((not (((absf(_w716.image_single - 4.0) < 0.00001))))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_instance_create((x + (-150.0)), (y + (-150.0)), 59.0))
 		self.ev_user(0.0)
 func ev_col_284():
@@ -40,7 +56,15 @@ func ev_col_224():
 	(GM.f_instance_create((x + (-150.0)), (y + (-150.0)), 59.0))
 	self.ev_user(0.0)
 func ev_col_223():
-	if (not (((absf(image_single - 4.0) < 0.00001)))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w717 in GM.with_list((self.other), self):
+		if _w717._dead:
+			continue
+		_w717.other = self
+		if not ((not (((absf(_w717.image_single - 4.0) < 0.00001))))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_instance_create((x + (-150.0)), (y + (-150.0)), 59.0))
 		self.ev_user(0.0)
 func ev_col_222():
@@ -71,15 +95,39 @@ func ev_col_80():
 	(GM.f_instance_create((x + (-150.0)), (y + (-150.0)), 59.0))
 	self.ev_user(0.0)
 func ev_col_78():
-	if (((absf(v_alive - 1.0) < 0.00001))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w718 in GM.with_list((self.other), self):
+		if _w718._dead:
+			continue
+		_w718.other = self
+		if not ((((absf(GM.vget(_w718, "v_alive") - 1.0) < 0.00001)))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_instance_create((x + (-150.0)), (y + (-150.0)), 59.0))
 		self.ev_user(0.0)
 func ev_col_77():
-	if (not (((absf(image_single - 4.0) < 0.00001)))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w719 in GM.with_list((self.other), self):
+		if _w719._dead:
+			continue
+		_w719.other = self
+		if not ((not (((absf(_w719.image_single - 4.0) < 0.00001))))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_instance_create((x + (-150.0)), (y + (-150.0)), 59.0))
 		self.ev_user(0.0)
 func ev_col_71():
-	if (not (((absf(image_single - 10.0) < 0.00001)))):
+	var l___q0 = 0.0
+	l___q0 = 1.0
+	for _w720 in GM.with_list((self.other), self):
+		if _w720._dead:
+			continue
+		_w720.other = self
+		if not ((not (((absf(_w720.image_single - 10.0) < 0.00001))))):
+			l___q0 = 0.0
+	if GM.truth((l___q0)):
 		(GM.f_instance_create((x + (-150.0)), (y + (-150.0)), 59.0))
 		self.ev_user(0.0)
 func ev_col_70():
@@ -92,6 +140,6 @@ func ev_col_64():
 	(GM.f_instance_create((x + (-150.0)), (y + (-150.0)), 59.0))
 	self.ev_user(0.0)
 func ev_other_10():
-	for _r678 in range(int((25.0))):
+	for _r721 in range(int((25.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 26.0))
 	(GM.f_instance_destroy(self))

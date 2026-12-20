@@ -17,16 +17,16 @@ func ev_col_965():
 func ev_col_656():
 	v_wee = (GM.f_floor((GM.f_random(10.9999))))
 	if (GM.eq(v_wee, 0.0)):
-		for _w599 in GM.with_list((946.0), self):
-			if _w599._dead:
+		for _w628 in GM.with_list((946.0), self):
+			if _w628._dead:
 				continue
-			_w599.other = self
-			_w599.ev_user(0.0)
+			_w628.other = self
+			_w628.ev_user(0.0)
 func ev_col_502():
-	for _w600 in GM.with_list((946.0), self):
-		if _w600._dead:
+	for _w629 in GM.with_list((946.0), self):
+		if _w629._dead:
 			continue
-		_w600.other = self
-		_w600.ev_user(0.0)
+		_w629.other = self
+		_w629.ev_user(0.0)
 func ev_col_489():
 	(self.script_bosscrash())

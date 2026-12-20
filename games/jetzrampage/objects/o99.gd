@@ -10,7 +10,7 @@ func ev_col_103():
 		(GM.f_sound_play(18.0))
 		(GM.f_instance_create(0.0, 0.0, 132.0))
 		(GM.f_instance_create((x + 0.0), (y + 0.0), 107.0))
-		for _r51 in range(int((100.0))):
+		for _r59 in range(int((100.0))):
 			(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 90.0))
 		sprite_index = 103.0
 		if ((1.0 >= 0.0)):
@@ -27,7 +27,7 @@ func ev_col_10():
 			(GM.f_sound_play(18.0))
 			(GM.f_instance_create(0.0, 0.0, 132.0))
 			(GM.f_instance_create((x + 0.0), (y + 0.0), 107.0))
-			for _r52 in range(int((50.0))):
+			for _r60 in range(int((50.0))):
 				(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 90.0))
 			sprite_index = 103.0
 			if ((1.0 >= 0.0)):

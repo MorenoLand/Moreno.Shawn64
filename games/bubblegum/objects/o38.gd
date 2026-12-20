@@ -1,6 +1,5 @@
 extends "res://games/bubblegum/scripts.gd"
 var v_beary = 0.0
-var v_image_single = 0.0
 var v_shoot = 0.0
 var v_shotready = 0.0
 func ev_create():
@@ -22,7 +21,7 @@ func ev_alarm_0():
 	alarm[int(1.0)] = 25.0
 func ev_step():
 	(GM.f_action_move(self, "000010000", 8.0, 0.0))
-	v_image_single = 1.0
+	image_single = 1.0
 	if ((((GM.f_random(2.0)) < 1.0))):
 		if (((absf(v_shoot - 1.0) < 0.00001))):
 			if (((absf(v_shotready - 1.0) < 0.00001))):

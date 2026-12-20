@@ -17,7 +17,7 @@ func ev_col_108():
 	gravity_direction = 270.0
 	gravity = 0.3
 func ev_col_103():
-	for _r27 in range(int((3.0))):
+	for _r39 in range(int((3.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 90.0))
 	if (((absf(v_hitme - 1.0) < 0.00001))):
 		v_mypower = (-1.0)
@@ -61,13 +61,13 @@ func ev_col_103():
 func ev_col_101():
 	(self.script_lives_add(0.0, 0.0, 0.0, 0.0, 0.0))
 	(GM.f_sound_play(15.0))
-	for _r28 in range(int((3.0))):
+	for _r40 in range(int((3.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 func ev_col_17():
 	(self.script_lives_add(0.0, 0.0, 0.0, 0.0, 0.0))
 	(GM.f_instance_create((x + 20.0), (y + 20.0), 233.0))
 	(GM.f_sound_play(15.0))
-	for _r29 in range(int((3.0))):
+	for _r41 in range(int((3.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 	(GM.f_instance_destroy(self))
 func ev_col_16():
@@ -75,6 +75,6 @@ func ev_col_16():
 	(GM.f_sound_play(15.0))
 	(GM.f_instance_create(0.0, 0.0, 132.0))
 	(GM.f_instance_create((x + 0.0), (y + 0.0), 106.0))
-	for _r30 in range(int((3.0))):
+	for _r42 in range(int((3.0))):
 		(GM.f_instance_create((x + (GM.f_random(sprite_width))), (y + (GM.f_random(sprite_height))), 68.0))
 	(GM.f_instance_destroy(self))

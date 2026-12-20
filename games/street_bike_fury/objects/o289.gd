@@ -7,7 +7,7 @@ func ev_create():
 	(GM.f_sound_play(91.0))
 func ev_alarm_0():
 	(GM.f_sound_play(88.0))
-	for _r129 in range(int((60.0))):
+	for _r137 in range(int((60.0))):
 		v_set = (GM.f_instance_create(((x - 10.0) + (GM.f_random(20.0))), ((y - 10.0) + (GM.f_random(20.0))), 81.0))
 		GM.vsetb(v_set, "direction", (60.0 + (GM.f_random(60.0))))
 		GM.vsetb(v_set, "speed", (GM.f_random(30.0)))

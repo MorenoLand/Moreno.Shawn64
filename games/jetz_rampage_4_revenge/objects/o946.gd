@@ -24,126 +24,126 @@ func ev_create():
 	(GM.f_instance_create(x, y, 955.0))
 	v_mypower = 100.0
 	alarm[int(0.0)] = 400.0
-	for _w556 in GM.with_list((674.0), self):
-		if _w556._dead:
+	for _w585 in GM.with_list((674.0), self):
+		if _w585._dead:
 			continue
-		_w556.other = self
-		(GM.f_instance_destroy(_w556))
-	for _w557 in GM.with_list((675.0), self):
-		if _w557._dead:
+		_w585.other = self
+		(GM.f_instance_destroy(_w585))
+	for _w586 in GM.with_list((675.0), self):
+		if _w586._dead:
 			continue
-		_w557.other = self
-		(GM.f_instance_destroy(_w557))
-	for _w558 in GM.with_list((669.0), self):
-		if _w558._dead:
+		_w586.other = self
+		(GM.f_instance_destroy(_w586))
+	for _w587 in GM.with_list((669.0), self):
+		if _w587._dead:
 			continue
-		_w558.other = self
-		(GM.f_instance_destroy(_w558))
-	for _w559 in GM.with_list((676.0), self):
-		if _w559._dead:
+		_w587.other = self
+		(GM.f_instance_destroy(_w587))
+	for _w588 in GM.with_list((676.0), self):
+		if _w588._dead:
 			continue
-		_w559.other = self
-		(GM.f_instance_destroy(_w559))
-	for _w560 in GM.with_list((677.0), self):
-		if _w560._dead:
+		_w588.other = self
+		(GM.f_instance_destroy(_w588))
+	for _w589 in GM.with_list((677.0), self):
+		if _w589._dead:
 			continue
-		_w560.other = self
-		(GM.f_instance_destroy(_w560))
-	for _w561 in GM.with_list((984.0), self):
-		if _w561._dead:
+		_w589.other = self
+		(GM.f_instance_destroy(_w589))
+	for _w590 in GM.with_list((984.0), self):
+		if _w590._dead:
 			continue
-		_w561.other = self
-		(GM.f_instance_destroy(_w561))
-	for _w562 in GM.with_list((787.0), self):
-		if _w562._dead:
+		_w590.other = self
+		(GM.f_instance_destroy(_w590))
+	for _w591 in GM.with_list((787.0), self):
+		if _w591._dead:
 			continue
-		_w562.other = self
-		(GM.f_instance_destroy(_w562))
-	for _w563 in GM.with_list((814.0), self):
-		if _w563._dead:
+		_w591.other = self
+		(GM.f_instance_destroy(_w591))
+	for _w592 in GM.with_list((814.0), self):
+		if _w592._dead:
 			continue
-		_w563.other = self
-		(GM.f_instance_destroy(_w563))
-	for _w564 in GM.with_list((798.0), self):
-		if _w564._dead:
+		_w592.other = self
+		(GM.f_instance_destroy(_w592))
+	for _w593 in GM.with_list((798.0), self):
+		if _w593._dead:
 			continue
-		_w564.other = self
-		(GM.f_instance_destroy(_w564))
-	for _w565 in GM.with_list((989.0), self):
-		if _w565._dead:
+		_w593.other = self
+		(GM.f_instance_destroy(_w593))
+	for _w594 in GM.with_list((989.0), self):
+		if _w594._dead:
 			continue
-		_w565.other = self
-		(GM.f_instance_destroy(_w565))
-	for _w566 in GM.with_list((997.0), self):
-		if _w566._dead:
+		_w594.other = self
+		(GM.f_instance_destroy(_w594))
+	for _w595 in GM.with_list((997.0), self):
+		if _w595._dead:
 			continue
-		_w566.other = self
-		(GM.f_instance_destroy(_w566))
-	for _w567 in GM.with_list((988.0), self):
-		if _w567._dead:
+		_w595.other = self
+		(GM.f_instance_destroy(_w595))
+	for _w596 in GM.with_list((988.0), self):
+		if _w596._dead:
 			continue
-		_w567.other = self
-		(GM.f_instance_destroy(_w567))
-	for _w568 in GM.with_list((999.0), self):
-		if _w568._dead:
+		_w596.other = self
+		(GM.f_instance_destroy(_w596))
+	for _w597 in GM.with_list((999.0), self):
+		if _w597._dead:
 			continue
-		_w568.other = self
-		(GM.f_instance_destroy(_w568))
-	for _w569 in GM.with_list((1004.0), self):
-		if _w569._dead:
+		_w597.other = self
+		(GM.f_instance_destroy(_w597))
+	for _w598 in GM.with_list((1004.0), self):
+		if _w598._dead:
 			continue
-		_w569.other = self
-		(GM.f_instance_destroy(_w569))
-	for _w570 in GM.with_list((1007.0), self):
-		if _w570._dead:
+		_w598.other = self
+		(GM.f_instance_destroy(_w598))
+	for _w599 in GM.with_list((1007.0), self):
+		if _w599._dead:
 			continue
-		_w570.other = self
-		(GM.f_instance_destroy(_w570))
-	for _w571 in GM.with_list((1029.0), self):
-		if _w571._dead:
+		_w599.other = self
+		(GM.f_instance_destroy(_w599))
+	for _w600 in GM.with_list((1029.0), self):
+		if _w600._dead:
 			continue
-		_w571.other = self
-		(GM.f_instance_destroy(_w571))
-	for _w572 in GM.with_list((1030.0), self):
-		if _w572._dead:
+		_w600.other = self
+		(GM.f_instance_destroy(_w600))
+	for _w601 in GM.with_list((1030.0), self):
+		if _w601._dead:
 			continue
-		_w572.other = self
-		(GM.f_instance_destroy(_w572))
-	for _w573 in GM.with_list((1033.0), self):
-		if _w573._dead:
+		_w601.other = self
+		(GM.f_instance_destroy(_w601))
+	for _w602 in GM.with_list((1033.0), self):
+		if _w602._dead:
 			continue
-		_w573.other = self
-		(GM.f_instance_destroy(_w573))
-	for _w574 in GM.with_list((1000.0), self):
-		if _w574._dead:
+		_w602.other = self
+		(GM.f_instance_destroy(_w602))
+	for _w603 in GM.with_list((1000.0), self):
+		if _w603._dead:
 			continue
-		_w574.other = self
-		(GM.f_instance_destroy(_w574))
-	for _w575 in GM.with_list((1005.0), self):
-		if _w575._dead:
+		_w603.other = self
+		(GM.f_instance_destroy(_w603))
+	for _w604 in GM.with_list((1005.0), self):
+		if _w604._dead:
 			continue
-		_w575.other = self
-		(GM.f_instance_destroy(_w575))
-	for _w576 in GM.with_list((1008.0), self):
-		if _w576._dead:
+		_w604.other = self
+		(GM.f_instance_destroy(_w604))
+	for _w605 in GM.with_list((1008.0), self):
+		if _w605._dead:
 			continue
-		_w576.other = self
-		(GM.f_instance_destroy(_w576))
-	for _w577 in GM.with_list((1032.0), self):
-		if _w577._dead:
+		_w605.other = self
+		(GM.f_instance_destroy(_w605))
+	for _w606 in GM.with_list((1032.0), self):
+		if _w606._dead:
 			continue
-		_w577.other = self
-		(GM.f_instance_destroy(_w577))
-	for _w578 in GM.with_list((1031.0), self):
-		if _w578._dead:
+		_w606.other = self
+		(GM.f_instance_destroy(_w606))
+	for _w607 in GM.with_list((1031.0), self):
+		if _w607._dead:
 			continue
-		_w578.other = self
-		(GM.f_instance_destroy(_w578))
-	for _w579 in GM.with_list((1034.0), self):
-		if _w579._dead:
+		_w607.other = self
+		(GM.f_instance_destroy(_w607))
+	for _w608 in GM.with_list((1034.0), self):
+		if _w608._dead:
 			continue
-		_w579.other = self
-		(GM.f_instance_destroy(_w579))
+		_w608.other = self
+		(GM.f_instance_destroy(_w608))
 func ev_alarm_0():
 	alarm[int(0.0)] = 75.0
 	if (((GM.vb(7.0, "x") + (GM.vb(7.0, "sprite_width") / 2.0)) > (x + (sprite_width / 2.0)))):
@@ -173,68 +173,68 @@ func ev_col_965():
 func ev_col_656():
 	v_wee = (GM.f_floor((GM.f_random(10.9999))))
 	if (GM.eq(v_wee, 0.0)):
-		for _w580 in GM.with_list((946.0), self):
-			if _w580._dead:
+		for _w609 in GM.with_list((946.0), self):
+			if _w609._dead:
 				continue
-			_w580.other = self
-			_w580.ev_user(0.0)
+			_w609.other = self
+			_w609.ev_user(0.0)
 func ev_col_502():
-	for _w581 in GM.with_list((946.0), self):
-		if _w581._dead:
+	for _w610 in GM.with_list((946.0), self):
+		if _w610._dead:
 			continue
-		_w581.other = self
-		_w581.ev_user(0.0)
+		_w610.other = self
+		_w610.ev_user(0.0)
 func ev_other_11():
 	v_alive = 0.0
 	(GM.f_sound_play(146.0))
 	(GM.f_sound_play(154.0))
-	for _w582 in GM.with_list((948.0), self):
-		if _w582._dead:
+	for _w611 in GM.with_list((948.0), self):
+		if _w611._dead:
 			continue
-		_w582.other = self
-		(_w582.script_waydirection4())
-	for _w583 in GM.with_list((949.0), self):
-		if _w583._dead:
+		_w611.other = self
+		(_w611.script_waydirection4())
+	for _w612 in GM.with_list((949.0), self):
+		if _w612._dead:
 			continue
-		_w583.other = self
-		(_w583.script_waydirection4())
-	for _w584 in GM.with_list((950.0), self):
-		if _w584._dead:
+		_w612.other = self
+		(_w612.script_waydirection4())
+	for _w613 in GM.with_list((950.0), self):
+		if _w613._dead:
 			continue
-		_w584.other = self
-		(_w584.script_waydirection4())
-	for _w585 in GM.with_list((951.0), self):
-		if _w585._dead:
+		_w613.other = self
+		(_w613.script_waydirection4())
+	for _w614 in GM.with_list((951.0), self):
+		if _w614._dead:
 			continue
-		_w585.other = self
-		(_w585.script_waydirection4())
-	for _w586 in GM.with_list((953.0), self):
-		if _w586._dead:
+		_w614.other = self
+		(_w614.script_waydirection4())
+	for _w615 in GM.with_list((953.0), self):
+		if _w615._dead:
 			continue
-		_w586.other = self
-		(GM.f_instance_destroy(_w586))
+		_w615.other = self
+		(GM.f_instance_destroy(_w615))
 	(GM.f_instance_create(x, y, 957.0))
-	for _w587 in GM.with_list((957.0), self):
-		if _w587._dead:
+	for _w616 in GM.with_list((957.0), self):
+		if _w616._dead:
 			continue
-		_w587.other = self
-		(_w587.script_waydirection4())
+		_w616.other = self
+		(_w616.script_waydirection4())
 	(GM.f_instance_create((x + 10.0), (y + 236.0), 958.0))
-	for _w588 in GM.with_list((958.0), self):
-		if _w588._dead:
+	for _w617 in GM.with_list((958.0), self):
+		if _w617._dead:
 			continue
-		_w588.other = self
-		(_w588.script_waydirection4())
-	for _w589 in GM.with_list((954.0), self):
-		if _w589._dead:
+		_w617.other = self
+		(_w617.script_waydirection4())
+	for _w618 in GM.with_list((954.0), self):
+		if _w618._dead:
 			continue
-		_w589.other = self
-		(GM.f_instance_destroy(_w589))
-	for _w590 in GM.with_list((955.0), self):
-		if _w590._dead:
+		_w618.other = self
+		(GM.f_instance_destroy(_w618))
+	for _w619 in GM.with_list((955.0), self):
+		if _w619._dead:
 			continue
-		_w590.other = self
-		(GM.f_instance_destroy(_w590))
+		_w619.other = self
+		(GM.f_instance_destroy(_w619))
 	(GM.f_instance_destroy(self))
 func ev_other_10():
 	v_mypower = v_mypower - 0.1

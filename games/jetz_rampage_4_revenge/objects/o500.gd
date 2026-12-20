@@ -10,13 +10,13 @@ func ev_create():
 		vspeed = GM.vb(7.0, "vspeed")
 		hspeed = (GM.vb(7.0, "hspeed") - 25.0)
 	alarm[int(0.0)] = 25.0
-	for _r807 in range(int((25.0))):
+	for _r841 in range(int((25.0))):
 		(GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 501.0))
-	for _r808 in range(int((15.0))):
+	for _r842 in range(int((15.0))):
 		v_sheesh = (GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 493.0))
 		GM.vsetb(v_sheesh, "vspeed", GM.vb(v_sheesh, "vspeed") + GM.vb(7.0, "vspeed"))
 		GM.vsetb(v_sheesh, "hspeed", GM.vb(v_sheesh, "hspeed") + GM.vb(7.0, "hspeed"))
-	for _r809 in range(int((3.0))):
+	for _r843 in range(int((3.0))):
 		v_sheesh = (GM.f_instance_create((x + (sprite_width / 2.0)), (y + (sprite_height / 2.0)), 494.0))
 	(GM.f_instance_create(0.0, 0.0, 497.0))
 func ev_alarm_0():
